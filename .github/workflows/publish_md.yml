@@ -224,6 +224,9 @@ jobs:
         working-directory: web
         env:
           VITE_BASE_PATH: /${{ github.event.repository.name }}/
+          # Git Bash on the Windows runner rewrites env values that look like POSIX
+          # paths, turning the base into /Program Files/Git/<repo>/ and breaking every asset URL.
+          MSYS2_ENV_CONV_EXCL: VITE_BASE_PATH
         shell: bash
         run: |
           npm run build
