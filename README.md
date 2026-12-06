@@ -1,24 +1,27 @@
 # Daily-ArXiv-Assistant
 
-## Introduction
+English | [简体中文](README_CN.md)
 
-Two daily pipelines, published as one static site. The first scans new arXiv papers and keeps
-the ones worth reading; the second gathers AI news from papers, lab blogs, model hubs, GitHub,
-Hacker News, X and Reddit, and writes a short digest of what mattered that day.
+Publish a daily arXiv digest tailored to your research interests and an AI news digest on one static site.
 
-每日两条流水线，产出同一个静态站点。一条筛选当天的 arXiv 论文，一条汇总来自论文、实验室博客、
-模型仓库、GitHub、Hacker News、X 与 Reddit 的 AI 资讯，分享以供交流。
+Choose arXiv categories and describe the topics you follow. The paper digest scores new papers
+for relevance and novelty. The news digest groups reports about the same story from lab blogs,
+model hubs, GitHub and other sources. [Read the Daily Digests](https://daizedong.github.io/Daily-ArXiv-Assistant/)
 
-No model API key is needed. Every model call goes through one gateway that prefers the keyless
-[llmcall](https://github.com/DaizeDong/llmcall) chain and falls back to the local `claude` CLI. Local automatic selection keeps this fallback. Scheduled workflows explicitly require `llmcall`: `scripts/bootstrap_llmcall.py` prepares the selected Python interpreter and exports the CLI paths for subsequent steps through `GITHUB_PATH`. Set `LLMCALL_SRC` to an installable checkout when the package is not installed already. A missing package or invalid explicit source fails initialization rather than silently selecting another backend. `--probe` additionally checks a live reply.
+On September 29, 2026, the paper filter scanned 403 papers and selected 12.
+[See the Archived Digest](https://github.com/DaizeDong/Daily-ArXiv-Assistant/blob/auto_update/out/md/2026-09/2026-09-29-latest.md)
 
-**Site:** [Daily papers and hotspots](https://daizedong.github.io/Daily-ArXiv-Assistant/)
+## Related Tools
 
-**Upstream:** [GPT paper assistant](https://github.com/tatsu-lab/gpt_paper_assistant)
+| Tool | How You Use It |
+| --- | --- |
+| Daily-ArXiv-Assistant | Read a topic-filtered paper list alongside a digest of AI news. |
+| [GPT Paper Assistant](https://github.com/tatsu-lab/gpt_paper_assistant) (upstream) | Follow papers by topic or author on GitHub Pages or in Slack. |
+| [arxiv-sanity-lite](https://github.com/karpathy/arxiv-sanity-lite) | Tag papers you like and browse recommendations based on their abstracts. |
 
 ## Arrangement
 
-| Path | What it is |
+| Path | What It Is |
 | --- | --- |
 | `main.py` | The daily paper run: fetch, filter, render, publish. |
 | `arxiv_assistant/apis/` | Paper sources: arXiv, the OAI harvest, a local corpus, Semantic Scholar. |
@@ -36,11 +39,19 @@ No model API key is needed. Every model call goes through one gateway that prefe
 
 ## Usage
 
-1. Copy both halves of the config: `configs/templates/config.template.ini` to `configs/config.ini`,
-   and `hotspot.template.ini` to `configs/hotspot.ini`. Set `arxiv_category`.
-2. Copy `configs/templates/authors.template.txt` to `configs/authors.txt` if you want author matching.
-3. Write `prompts/paper/paper_topics.txt`: the topics to keep, and the ones to filter out.
-4. Run `main.py` for papers, `scripts/generate_daily_hotspots.py` for the feed.
+1. Install the Python dependencies with `python -m pip install -r requirements.txt`.
+2. Copy `config.template.ini` and `hotspot.template.ini` from `configs/templates/` to
+   `configs/config.ini` and `configs/hotspot.ini` respectively. Set `arxiv_category` in the first file.
+3. To match authors, fill in `configs/authors.txt` from `configs/templates/authors.template.txt`
+   and enable `run_author_match`.
+4. Edit `prompts/paper/paper_topics.txt` to describe which topics to keep or filter out.
+5. Run `python main.py` for papers or `python scripts/generate_daily_hotspots.py` for news.
+
+For local scoring without a model API key, the default gateway uses
+[llmcall](https://github.com/DaizeDong/llmcall) or a signed-in `claude` CLI.
+Scheduled workflows use `scripts/bootstrap_llmcall.py` to prepare the selected Python interpreter
+and export CLI paths through `GITHUB_PATH`. Set `LLMCALL_SRC` to an installable checkout if the
+package is missing. Use `--probe` to check for a live model reply.
 
 Results are pushed to the `auto_update` branch; `main` stays code only. On GitHub Actions the
 runs are scheduled by `.github/workflows/`.
@@ -49,7 +60,7 @@ runs are scheduled by `.github/workflows/`.
 
 ## Documentation
 
-| File | What it is |
+| File | What It Is |
 | --- | --- |
 | [docs/SETUP.md](docs/SETUP.md) | Run modes, quickstart, backfilling, the weekly digest, how filtering works. |
 | [docs/DAILY_AI_HOTSPOTS.md](docs/DAILY_AI_HOTSPOTS.md) | How the feed picks and ranks stories. |
