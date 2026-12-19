@@ -29,6 +29,40 @@ class TestHotspotTwitterapiSource(unittest.TestCase):
     # Task 1: key gate
     # -----------------------------------------------------------------------
 
+    def test_blipbird_timeline_uses_paired_credentials_and_usage_label(self) -> None:
+        from arxiv_assistant.hotspot.sources import twitterapi as mod
+
+        with patch.dict(os.environ, {"BLIPBIRD_API_KEY": "new-key", "TWITTERAPI_IO_KEY": "old"}, clear=True):
+            auth = mod._timeline_auth()
+        self.assertNotIn("new-key", repr(auth))
+        with patch.object(mod.requests, "get") as get, patch.object(mod, "record_api_usage") as usage:
+            get.return_value.status_code = 200
+            get.return_value.json.return_value = {"data": self._OPENAI_PAYLOAD}
+            rows = mod._fetch_last_tweets_rest(
+                user_id=None, handle="openai", auth=auth, since=datetime(2026, 3, 20, tzinfo=UTC),
+            )
+        self.assertTrue(rows)
+        self.assertEqual(get.call_args.args[0], "https://api.blipbird.com/twitter/user/last_tweets")
+        self.assertEqual(get.call_args.kwargs["headers"], {"X-API-Key": "new-key"})
+        self.assertFalse(get.call_args.kwargs["allow_redirects"])
+        usage.assert_called_once_with(source_id=mod.SOURCE_ID, provider="blipbird")
+
+    def test_legacy_key_never_follows_a_redirect(self) -> None:
+        from arxiv_assistant.hotspot.sources import twitterapi as mod
+
+        for name in mod.TWITTERAPI_IO_ENV_KEYS:
+            with patch.dict(os.environ, {name: "legacy", "BLIPBIRD_API_KEY": "  "}, clear=True):
+                auth = mod._timeline_auth()
+            with patch.object(mod.requests, "get") as get, patch.object(mod, "record_api_usage") as usage:
+                get.return_value.status_code = 302
+                with self.assertRaises(mod.requests.HTTPError):
+                    mod._twitterapi_get({"userName": "openai"}, auth=auth)
+                get.assert_called_once()
+                self.assertEqual(get.call_args.args[0], mod.TWITTERAPI_IO_URL)
+                self.assertEqual(get.call_args.kwargs["headers"]["X-API-Key"], "legacy")
+                self.assertFalse(get.call_args.kwargs["allow_redirects"])
+                usage.assert_not_called()
+
     def test_returns_empty_when_no_twitterapi_key_configured(self) -> None:
         from arxiv_assistant.hotspot.sources.twitterapi import fetch_hotspot_items
 
@@ -97,7 +131,7 @@ class TestHotspotTwitterapiSource(unittest.TestCase):
             rows = mod._fetch_last_tweets_rest(
                 user_id=None,
                 handle="openai",
-                api_key="k",
+                auth=mod._TimelineAuth("k"),
                 since=datetime(2026, 3, 20, tzinfo=UTC),
                 max_results=10,
             )
@@ -130,7 +164,7 @@ class TestHotspotTwitterapiSource(unittest.TestCase):
             rows = mod._fetch_last_tweets_rest(
                 user_id="1",
                 handle="openai",
-                api_key="k",
+                auth=mod._TimelineAuth("k"),
                 since=datetime(2026, 3, 20, tzinfo=UTC),
                 max_results=10,
             )
@@ -211,7 +245,7 @@ class TestHotspotTwitterapiSource(unittest.TestCase):
         ]
     }
 
-    def _fake_twitterapi_get(self, params, *, api_key):
+    def _fake_twitterapi_get(self, params, *, auth):
         handle = (params.get("userName") or "").lower()
         if handle == "openai" or params.get("userId") == "openai":
             return self._OPENAI_PAYLOAD
@@ -258,7 +292,7 @@ class TestHotspotTwitterapiSource(unittest.TestCase):
             ]
         }
 
-        def _stale_get(params, *, api_key):
+        def _stale_get(params, *, auth):
             if (params.get("userName") or "").lower() == "openai":
                 return stale_payload
             return {"tweets": []}
@@ -357,7 +391,7 @@ class TestHotspotTwitterapiSource(unittest.TestCase):
         ]
     }
 
-    def _fake_three_account_get(self, params, *, api_key):
+    def _fake_three_account_get(self, params, *, auth):
         handle = (params.get("userName") or "").lower()
         if handle == "openai":
             return self._OPENAI_PAYLOAD
@@ -397,7 +431,7 @@ class TestHotspotTwitterapiSource(unittest.TestCase):
 
         call_count = {"n": 0}
 
-        def _fault_tolerant_get(params, *, api_key):
+        def _fault_tolerant_get(params, *, auth):
             handle = (params.get("userName") or "").lower()
             if handle == "anthropicai":
                 raise RuntimeError("simulated network error for anthropicai")
@@ -445,7 +479,7 @@ class TestHotspotTwitterapiSource(unittest.TestCase):
             ]
         }
 
-        def _dedup_get(params, *, api_key):
+        def _dedup_get(params, *, auth):
             handle = (params.get("userName") or "").lower()
             if handle == "openai":
                 return self._OPENAI_PAYLOAD
