@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import os
 import time
+from dataclasses import dataclass, field
 from datetime import UTC, datetime, timedelta
 from pathlib import Path
 from typing import Any
@@ -24,17 +25,31 @@ from arxiv_assistant.hotspot.support.x_authority_registry import (
 SOURCE_ID = "x_twitterapi"
 PROVENANCE = "native:x_twitterapi"
 TWITTERAPI_IO_URL = "https://api.twitterapi.io/twitter/user/last_tweets"
+BLIPBIRD_URL = "https://api.blipbird.com/twitter/user/last_tweets"
 TWITTERAPI_IO_ENV_KEYS = ("TWITTERAPI_IO_KEY", "TWITTERAPI_KEY")
 X_HOSTS = {"x.com", "twitter.com", "mobile.twitter.com", "www.x.com", "www.twitter.com", "pic.x.com"}
 _RATE_LIMIT_MAX_RETRIES = 2
 _RATE_LIMIT_WAIT_SECONDS = 16
 
 
-def _get_twitterapi_key() -> str | None:
+@dataclass(frozen=True)
+class _TimelineAuth:
+    key: str = field(repr=False)
+    blipbird: bool = False
+
+    @property
+    def provider(self) -> str:
+        return "blipbird" if self.blipbird else "twitterapi.io"
+
+
+def _timeline_auth() -> _TimelineAuth | None:
+    blipbird_key = clean_text(os.getenv("BLIPBIRD_API_KEY"))
+    if blipbird_key:
+        return _TimelineAuth(blipbird_key, blipbird=True)
     for key in TWITTERAPI_IO_ENV_KEYS:
         value = clean_text(os.getenv(key))
         if value:
-            return value
+            return _TimelineAuth(value)
     return None
 
 
@@ -80,20 +95,23 @@ def _map_twitterapi_tweet(tw: dict[str, Any], *, handle: str, user_id: str | Non
     }
 
 
-def _twitterapi_get(params: dict[str, Any], *, api_key: str) -> dict[str, Any]:
-    headers = {"X-API-Key": api_key}
+def _twitterapi_get(params: dict[str, Any], *, auth: _TimelineAuth) -> dict[str, Any]:
+    url = BLIPBIRD_URL if auth.blipbird else TWITTERAPI_IO_URL
+    headers = {"X-API-Key": auth.key}
     for attempt in range(_RATE_LIMIT_MAX_RETRIES + 1):
-        response = requests.get(TWITTERAPI_IO_URL, headers=headers, params=params, timeout=30)
+        response = requests.get(url, headers=headers, params=params, timeout=30, allow_redirects=False)
+        if 300 <= response.status_code < 400:
+            raise requests.HTTPError(f"Unexpected redirect from {auth.provider}")
         if response.status_code == 429:
             if attempt < _RATE_LIMIT_MAX_RETRIES:
                 wait = _RATE_LIMIT_WAIT_SECONDS * (attempt + 1)
-                print(f"twitterapi.io rate limited (429). Waiting {wait}s before retry {attempt + 1}...")
+                print(f"{auth.provider} rate limited (429). Waiting {wait}s before retry {attempt + 1}...")
                 time.sleep(wait)
                 continue
-            print("twitterapi.io rate limit exceeded after retries. Stopping.")
+            print(f"{auth.provider} rate limit exceeded after retries. Stopping.")
             return {}
         response.raise_for_status()
-        record_api_usage(source_id=SOURCE_ID, provider="twitterapi.io")
+        record_api_usage(source_id=SOURCE_ID, provider=auth.provider)
         return response.json()
     return {}
 
@@ -102,7 +120,7 @@ def _fetch_last_tweets_rest(
     *,
     user_id: str | None,
     handle: str,
-    api_key: str,
+    auth: _TimelineAuth,
     since: datetime,
     max_results: int = 10,
 ) -> list[dict[str, Any]]:
@@ -114,9 +132,9 @@ def _fetch_last_tweets_rest(
     else:
         params["userName"] = handle
     try:
-        payload = _twitterapi_get(params, api_key=api_key)
+        payload = _twitterapi_get(params, auth=auth)
     except Exception as ex:  # network/HTTP errors degrade to empty, never crash the pipeline
-        print(f"Warning: twitterapi.io timeline fetch failed for @{handle}: {ex}")
+        print(f"Warning: {auth.provider} timeline fetch failed for @{handle}: {ex}")
         return []
     # tolerate both flat {tweets:[...]} and wrapped {data:{tweets:[...]}} shapes
     container = payload.get("data") if isinstance(payload.get("data"), dict) else payload
@@ -265,7 +283,7 @@ def _tweet_to_item(row: dict[str, Any], *, authority: dict[str, Any]) -> Hotspot
 def _collect_timelines(
     accounts: list[dict[str, Any]],
     *,
-    api_key: str,
+    auth: _TimelineAuth,
     since: datetime,
     tweets_per_user: int,
     result_limit: int,
@@ -283,7 +301,7 @@ def _collect_timelines(
         rows = _fetch_last_tweets_rest(
             user_id=user_id,
             handle=handle,
-            api_key=api_key,
+            auth=auth,
             since=since,
             max_results=tweets_per_user,
         )
@@ -317,10 +335,10 @@ def fetch_hotspot_items(
     researcher_account_limit: int = 18,
     tweets_per_user: int = 10,
 ) -> list[HotspotItem]:
-    api_key = _get_twitterapi_key()
-    if not api_key:
+    auth = _timeline_auth()
+    if not auth:
         print(
-            "Warning: no twitterapi.io key configured. Set one of "
+            "Warning: no X timeline key configured. Set BLIPBIRD_API_KEY or one of "
             f"{TWITTERAPI_IO_ENV_KEYS} to enable the x_twitterapi source. Skipping."
         )
         return []
@@ -341,7 +359,7 @@ def fetch_hotspot_items(
     seen_urls: set[str] = set()
     items = _collect_timelines(
         official_accounts,
-        api_key=api_key,
+        auth=auth,
         since=since,
         tweets_per_user=tweets_per_user,
         result_limit=result_limit,
@@ -351,7 +369,7 @@ def fetch_hotspot_items(
     items.extend(
         _collect_timelines(
             researcher_accounts,
-            api_key=api_key,
+            auth=auth,
             since=since,
             tweets_per_user=tweets_per_user,
             result_limit=max(0, result_limit // 3),
