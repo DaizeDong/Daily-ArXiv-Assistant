@@ -1,0 +1,260 @@
+{
+    "schema_version": 1,
+    "meta": {
+        "date": "2026-12-31",
+        "total_candidates": 125,
+        "total_spotlight_papers": 5,
+        "thresholds": {
+            "daily_hot_score_cutoff": 15,
+            "daily_hot_relevance_cutoff": 7,
+            "new_frontier_score_cutoff": 15,
+            "new_frontier_novelty_cutoff": 8
+        },
+        "caps": {
+            "max_daily_hot": 6,
+            "max_new_frontier": 4
+        }
+    },
+    "diagnostics": {
+        "candidate_count_by_kind": {
+            "new_frontier": 1,
+            "daily_hot": 4
+        },
+        "selected_count_by_kind": {
+            "new_frontier": 1,
+            "daily_hot": 4
+        }
+    },
+    "papers": {
+        "2612.49276": {
+            "ARXIVID": "2612.49276",
+            "COMMENT": "Replaces backpropagation with local predictive-coding updates and pretrains Qwen3-0.6B on 1B tokens to backprop-level perplexity.",
+            "RELEVANCE": 8,
+            "NOVELTY": 8,
+            "EVIDENCE": 7,
+            "LOAD": 7,
+            "PROXIMITY": 6,
+            "PRIMARY_TOPIC_ID": "architecture_training",
+            "MATCHED_TOPIC_IDS": [
+                "architecture_training",
+                "training_systems"
+            ],
+            "TOPIC_MATCH_COMMENT": "The contribution is a learning rule plus the convergence and precision fixes (layer weighting, momentum settling, separate nudge responses) needed to train deep transformers with it.",
+            "HOTSPOT_PAPER_TAGS": [
+                "new_frontier"
+            ],
+            "HOTSPOT_PAPER_COMMENT": "Takes predictive coding from two-layer toy transformers to language-model pretraining, an early but distinct alternative way to train.",
+            "SCORE": 16,
+            "READ_SCORE": 17.5,
+            "authors": [
+                "Matteo Forasassi",
+                "Chang Qi",
+                "Tommaso Salvatori"
+            ],
+            "title": "Scaling Predictive Coding to Large Language Models",
+            "abstract": "Predictive coding (PC) is a brain-inspired learning algorithm that approximates gradients by letting the activities of a neural network settle to a minimum of an energy, using only local computations. In deep models, however, this relaxation does not converge in practical time, making predictive coding-based transformers limited to two-layer toy models. We address this by noting that (i) the prediction error of every layer can be weighted by any positive factor without changing the update at convergence, allowing us to set these factors from how much the network amplifies the signal up to each layer, computed with local information; and (ii) heavy-ball momentum allows settling to converge with a number of steps that grows at most linearly with depth, making convergence feasible. However, in single precision, the small changes reaching early layers are still lost to rounding. To this end, we show that (iii) storing the response of each layer to the nudge separately from its activity avoids this, either by solving the linearized problem directly (TanPC) or online, without a frozen copy of the forward pass ($\u00ce\u0094$PC). Both allow the use of PC to pretrain a Qwen3-0.6B language model on 1B tokens to the perplexity of backpropagation, and to train a vision transformer on ImageNet to the same accuracy: by far the largest transformer models trained with PC to date. We also study the performance under hardware non-idealities, and show that this settling also tolerates asynchronous updates, device mismatch, saturation and 3-bit weights.",
+            "arxiv_id": "2612.49276",
+            "PRIMARY_TOPIC_LABEL": "Architecture and Training Dynamics",
+            "MATCHED_TOPIC_LABELS": [
+                "Architecture and Training Dynamics",
+                "Training Algorithms That Change What Is Possible"
+            ],
+            "TOPIC_ASSIGNMENT_SOURCE": "llm_exact",
+            "HOTSPOT_PAPER_LABELS": [
+                "New Frontier Papers"
+            ],
+            "HOTSPOT_PAPER_PRIMARY_KIND": "new_frontier",
+            "HOTSPOT_PAPER_PRIMARY_LABEL": "New Frontier Papers",
+            "HOTSPOT_PAPER_ASSIGNMENT_SOURCE": "llm_exact"
+        },
+        "2604.09258": {
+            "ARXIVID": "2604.09258",
+            "COMMENT": "Pretraining optimizer that holds pretraining loss fixed while downstream generalization improves, by pulling source-specific minima together through gradient similarity.",
+            "RELEVANCE": 10,
+            "NOVELTY": 9,
+            "EVIDENCE": 8,
+            "LOAD": 5,
+            "PROXIMITY": 9,
+            "PRIMARY_TOPIC_ID": "architecture_training",
+            "MATCHED_TOPIC_IDS": [
+                "architecture_training"
+            ],
+            "TOPIC_MATCH_COMMENT": "An optimizer and implicit-bias study of language-model pretraining, tested from 130M to 3B parameters across data mixtures and schedules.",
+            "HOTSPOT_PAPER_TAGS": [
+                "daily_hot"
+            ],
+            "HOTSPOT_PAPER_COMMENT": "Directly questions pretraining loss as the sole proxy for model quality, with evidence up to 3B parameters.",
+            "SCORE": 19,
+            "READ_SCORE": 24.5,
+            "authors": [
+                "Huanran Chen",
+                "Huaqing Zhang",
+                "Xiao Li",
+                "Yinpeng Dong",
+                "Ke Shen",
+                "Jun Zhu"
+            ],
+            "title": "Nexus: Same Pretraining Loss, Better Downstream Generalization via Common Minima",
+            "abstract": "The foundational capabilities of large language models are acquired during pretraining on internet-scale, highly heterogeneous data mixtures. In this work, we investigate an interesting geometric question regarding the converged state of pretraining: Does the model converge to a common minimizer across all data sources (e.g., Fig. 2b), or merely a minimizer of the summed loss (e.g., Fig. 2a)? We hypothesize that the geometric \"closeness\" of task-specific minima is intrinsically linked to downstream generalization. We reveal that standard optimizers (e.g., AdamW) often converge to points where task-specific minima are distant from each other. To address this, we propose the Nexus optimizer, which encourages the closeness of these minima by maximizing gradient similarity during optimization. Experiments across models ranging from 130M to 3B parameters, various data mixtures and hyperparameter schedules, show that Nexus significantly boosts downstream performance, despite achieving the same pretraining loss (see Fig. 1). Notably, on the 3B model, Nexus reduces the out-of-distribution loss by 0.012 and yields up to a 15.0% accuracy improvement on complex reasoning tasks (e.g., GSM8k). This finding challenges the reliance on pretraining loss as the sole proxy for model evaluation and demonstrates the importance of implicit biases in unlocking downstream generalization.",
+            "arxiv_id": "2604.09258",
+            "PRIMARY_TOPIC_LABEL": "Architecture and Training Dynamics",
+            "MATCHED_TOPIC_LABELS": [
+                "Architecture and Training Dynamics"
+            ],
+            "TOPIC_ASSIGNMENT_SOURCE": "llm_exact",
+            "HOTSPOT_PAPER_LABELS": [
+                "Daily Hot Papers"
+            ],
+            "HOTSPOT_PAPER_PRIMARY_KIND": "daily_hot",
+            "HOTSPOT_PAPER_PRIMARY_LABEL": "Daily Hot Papers",
+            "HOTSPOT_PAPER_ASSIGNMENT_SOURCE": "llm_exact"
+        },
+        "2612.49105": {
+            "ARXIVID": "2612.49105",
+            "COMMENT": "MoE balance and expert collapse: proves the Switch auxiliary loss has an infimum of about 4/N rather than a minimum of 1, approached with roughly half the experts dead, and finds losses below 1 in released MoEs.",
+            "RELEVANCE": 9,
+            "NOVELTY": 9,
+            "EVIDENCE": 8,
+            "LOAD": 6,
+            "PROXIMITY": 8,
+            "PRIMARY_TOPIC_ID": "moe_training",
+            "MATCHED_TOPIC_IDS": [
+                "architecture_training",
+                "moe_training"
+            ],
+            "TOPIC_MATCH_COMMENT": "The core question is what a standard router balancing loss actually rewards and whether it prevents expert collapse.",
+            "HOTSPOT_PAPER_TAGS": [
+                "daily_hot"
+            ],
+            "HOTSPOT_PAPER_COMMENT": "Overturns a widely held belief about a standard MoE training loss, with Lean-verified proofs and observations from released models.",
+            "SCORE": 18,
+            "READ_SCORE": 22.0,
+            "authors": [
+                "Kehan Liu",
+                "Zhaoyun Chen",
+                "Jingxi Wu",
+                "Xinqi Chen",
+                "Xianquan Yan"
+            ],
+            "title": "When a Load-Balancing Loss Rewards Dead Experts: Sharp Global Geometry of Switch Routing",
+            "abstract": "Top-1 mixture-of-experts routers are commonly regularized by the Switch auxiliary loss $L_{\\rm sw}=N\\sum_i f_iP_i$, which couples hard expert frequencies $f$ with mean soft routing probabilities $P$. It is widely believed that the loss attains its minimum value of 1 under uniform routing. We show that this claim is false. We prove the sharp infimum $\\inf L_{\\rm sw}=\\frac{N}{\\lfloor(N+1)^2/4\\rfloor}=\\frac{4+o(1)}{N}\\quad(N\\geq3)$. The bound is approached by routing all tokens evenly among roughly half the experts, leaving the rest unused. For each token, the routing probabilities approach a uniform distribution over its assigned expert and all unused experts, with the assigned expert remaining the unique top-1 choice. We characterize all extremal hard loads and prove that hard-load vectors must approach this half-dead family as the loss approaches its infimum. We also construct cases where the loss decreases while expert assignments and routed outputs remain unchanged under top-$k$ routing with post-selection renormalization. We explicitly observe normalized losses below 1 in layers of released Switch Transformer, Qwen, DeepSeek, LLM-jp, Trinity, and Marco models. In Switch Transformer, Qwen, and Marco, such values coexist with unused experts that retain above-uniform soft mass. Controlled language-model training experiments also produce losses below 1 alongside unused experts and show that Switch regularization can induce negative hard-soft correlation. These results show that minimizing the auxiliary loss does not necessarily balance expert utilization. All theorems are formally verified in Lean 4.",
+            "arxiv_id": "2612.49105",
+            "PRIMARY_TOPIC_LABEL": "MoE Where It Changes the Design Space",
+            "MATCHED_TOPIC_LABELS": [
+                "Architecture and Training Dynamics",
+                "MoE Where It Changes the Design Space"
+            ],
+            "TOPIC_ASSIGNMENT_SOURCE": "llm_exact",
+            "HOTSPOT_PAPER_LABELS": [
+                "Daily Hot Papers"
+            ],
+            "HOTSPOT_PAPER_PRIMARY_KIND": "daily_hot",
+            "HOTSPOT_PAPER_PRIMARY_LABEL": "Daily Hot Papers",
+            "HOTSPOT_PAPER_ASSIGNMENT_SOURCE": "llm_exact"
+        },
+        "2610.37390": {
+            "ARXIVID": "2610.37390",
+            "COMMENT": "Replaces Dirichlet sampling of proxy data mixes with hyperparameter-free capped-simplex vertex sampling, making pretraining domain attribution a linear fit, even at 288 domains.",
+            "RELEVANCE": 8,
+            "NOVELTY": 7,
+            "EVIDENCE": 7,
+            "LOAD": 4,
+            "PROXIMITY": 6,
+            "PRIMARY_TOPIC_ID": "efficiency_scaling",
+            "MATCHED_TOPIC_IDS": [
+                "training_systems",
+                "efficiency_scaling"
+            ],
+            "TOPIC_MATCH_COMMENT": "Attributes model performance to training-data domains and uses that to configure the pretraining mix.",
+            "HOTSPOT_PAPER_TAGS": [
+                "daily_hot"
+            ],
+            "HOTSPOT_PAPER_COMMENT": "A simple, theory-backed change to how pretraining data mixes are chosen, tested with 1B and 4B pretraining and showing sizeable benchmark gains.",
+            "SCORE": 15,
+            "READ_SCORE": 19.0,
+            "authors": [
+                "Hubert Baniecki",
+                "Przemyslaw Biecek",
+                "Martin Pawelczyk"
+            ],
+            "title": "LinMix: Data Mixing as Linear Domain Attribution",
+            "abstract": "Language model performance depends strongly on the mixture of domains in the pretraining data corpus. Popular data mixing methods select these domain weights by training many small proxy models on random mixes and then fitting a regression model to predict performance from the mix. We recognize this practice as a domain attribution problem, where the regression measures each domain's contribution to the target metric. Through this lens, the standard Dirichlet sampling of proxy data mixes is a poor regression design that requires tuning and cannot support a linear fit for hundreds of domains. Building on classical optimal experimental design, we introduce LinMix, which samples mixes at the vertices of the capped simplex so that each domain is at its cap or absent. This hyperparameter-free vertex sampling decorrelates domain effects, enabling an interpretable linear model whose coefficients are the domain attributions. The optimal mix given by LinMix provably keeps only domains with positive attribution values and requires no search over candidate mixes. We further establish the optimality of vertex sampling, and prove that Dirichlet sampling inflates the attribution error when its mixes concentrate around the prior data mix. Pretraining experiments with 1B-parameter OLMo2 and 4B Qwen3.5 language models show that LinMix outperforms Dirichlet-based data mixing across reasoning, code, and math benchmarks, with relative gains of 46% on MBPP and 14% on GSM8K. At 288 fine-grained domains, only vertex sampling supports a linear fit, and LinMix improves benchmark accuracy by 11% on average over the best nonlinear baseline.",
+            "arxiv_id": "2610.37390",
+            "PRIMARY_TOPIC_LABEL": "Efficiency, Compression, and Large-Scale Training",
+            "MATCHED_TOPIC_LABELS": [
+                "Training Algorithms That Change What Is Possible",
+                "Efficiency, Compression, and Large-Scale Training"
+            ],
+            "TOPIC_ASSIGNMENT_SOURCE": "llm_exact",
+            "HOTSPOT_PAPER_LABELS": [
+                "Daily Hot Papers"
+            ],
+            "HOTSPOT_PAPER_PRIMARY_KIND": "daily_hot",
+            "HOTSPOT_PAPER_PRIMARY_LABEL": "Daily Hot Papers",
+            "HOTSPOT_PAPER_ASSIGNMENT_SOURCE": "llm_exact"
+        },
+        "2612.49109": {
+            "ARXIVID": "2612.49109",
+            "COMMENT": "Positional-scheme design: QDecay lets each query set its own decay strength, separating ALiBi's recency bias from NoPE-like reach, with under 0.1% extra parameters and no reported short-context cost.",
+            "RELEVANCE": 8,
+            "NOVELTY": 7,
+            "EVIDENCE": 7,
+            "LOAD": 4,
+            "PROXIMITY": 8,
+            "PRIMARY_TOPIC_ID": "architecture_training",
+            "MATCHED_TOPIC_IDS": [
+                "architecture_training"
+            ],
+            "TOPIC_MATCH_COMMENT": "It changes what the attention layer is made of; long-context extrapolation and recall are the test bed for the positional mechanism.",
+            "HOTSPOT_PAPER_TAGS": [
+                "daily_hot"
+            ],
+            "HOTSPOT_PAPER_COMMENT": "A cheap, FlashAttention-compatible answer to the recency-versus-recall trade-off in position encodings, with large reported RULER gains and released kernels.",
+            "SCORE": 15,
+            "READ_SCORE": 21.0,
+            "authors": [
+                "Jatin Prakash",
+                "Aviv Bick",
+                "Luke McDermott",
+                "Rajesh Ranganath",
+                "Albert Gu",
+                "Nimit Sohoni"
+            ],
+            "title": "Learning When to Forget at Long Contexts",
+            "abstract": "Decay-based position encodings such as ALiBi and FoX favor nearby tokens by down-weighting distant ones. This recency bias aids language modeling and extrapolation beyond the training length, where rotation-based encodings such as RoPE fail. However, this bias also makes the model forget distant information, hurting recall at long contexts. At the other extreme, removing the position encoding entirely (NoPE) keeps every token reachable, but without any recency bias language modeling suffers. Neither approach suits every query token: some need local context, others need distant information. Since attention keeps every past token in the cache already, each query could set its own decay at read time. To do just that, we introduce Query-Dependent Decay (QDecay), a controller that sets the strength of the decay for each query: keeping it to favor recent tokens, or removing it entirely to recover NoPE. Applied to ALiBi, QDecay keeps perplexity stable through 16x the training length, where every other tested encoding degrades. On RULER recall tasks, it beats every baseline by at least 17 absolute points at 32K and 64K, and after context extension to 128K, it more than doubles the recall of the strongest baseline. These gains come at no cost at short context, where QDecay matches the best tested encodings and outperforms RoPE. QDecay adds under 0.1% parameters, and is fully compatible with fast FlashAttention-style algorithms. Our efficient kernels are available at https://github.com/bicycleman15/qdecay",
+            "arxiv_id": "2612.49109",
+            "PRIMARY_TOPIC_LABEL": "Architecture and Training Dynamics",
+            "MATCHED_TOPIC_LABELS": [
+                "Architecture and Training Dynamics"
+            ],
+            "TOPIC_ASSIGNMENT_SOURCE": "llm_exact",
+            "HOTSPOT_PAPER_LABELS": [
+                "Daily Hot Papers"
+            ],
+            "HOTSPOT_PAPER_PRIMARY_KIND": "daily_hot",
+            "HOTSPOT_PAPER_PRIMARY_LABEL": "Daily Hot Papers",
+            "HOTSPOT_PAPER_ASSIGNMENT_SOURCE": "llm_exact"
+        }
+    },
+    "sections": [
+        {
+            "kind": "new_frontier",
+            "label": "New Frontier Papers",
+            "description": "Papers that appear to open a genuinely new direction, paradigm, or field.",
+            "paper_ids": [
+                "2612.49276"
+            ]
+        },
+        {
+            "kind": "daily_hot",
+            "label": "Daily Hot Papers",
+            "description": "Papers that feel broadly important to the day and belong in the hotspot paper feed.",
+            "paper_ids": [
+                "2604.09258",
+                "2612.49105",
+                "2610.37390",
+                "2612.49109"
+            ]
+        }
+    ]
+}
