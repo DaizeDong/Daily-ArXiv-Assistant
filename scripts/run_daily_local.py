@@ -61,7 +61,10 @@ def main() -> int:
             shutil.copytree(ARCHIVE / "out", ROOT / "out")
 
             run("papers", [python, "main.py"])
-            run("monthly summaries", [python, "scripts/generate_monthly_summaries.py", "--output-root", "out"])
+            # Only the month that just closed: a missing older month costs most of an hour of model calls.
+            last_month = datetime.date.today().replace(day=1) - datetime.timedelta(days=1)
+            run("monthly summary", [python, "scripts/generate_monthly_summaries.py", "--output-root", "out",
+                                    "--month", f"{last_month:%Y-%m}"])
             run("hotspots", [python, "scripts/generate_daily_hotspots.py", "--output-root", "out", "--mode", "auto"])
             run("translate", [python, "scripts/translate_hotspot_web_data.py"])
             shutil.copytree(ROOT / "out", ARCHIVE / "out", dirs_exist_ok=True)

@@ -91,6 +91,7 @@ def parse_args() -> argparse.Namespace:
         default="openai",
         help="Use OpenAI for classification or generate a local heuristic fallback report.",
     )
+    parser.add_argument("--month", help="Only consider this month (YYYY-MM). Default: every closed month.")
     parser.add_argument("--force", action="store_true", help="Regenerate even if the source hash did not change.")
     parser.add_argument(
         "--include-open-months",
@@ -549,15 +550,17 @@ def main() -> None:
 
     considered = written = 0
     for month_key, papers in sorted(monthly_papers.items()):
+        if args.month and args.month != f"{month_key[0]:04d}-{month_key[1]:02d}":
+            continue
         if not is_month_closed(month_key, now_time, args.include_open_months):
             continue
-        considered += 1
 
         source_hash = build_source_hash(papers)
         report_path = monthly_summary_report_path(monthly_root, month_key)
         if not args.force and load_existing_source_hash(report_path) == source_hash:
             print(f"Skip {month_key[0]}-{month_key[1]:02d}: source hash unchanged")
             continue
+        considered += 1
 
         if args.mode == "openai":
             classified_papers, prompt_cost, completion_cost = classify_month_with_openai(
@@ -600,7 +603,7 @@ def main() -> None:
     # look exactly like success: exit 0, no output at all. Measured on the
     # archive, `--mode openai` did this for all 21 months while leaving files
     # from March untouched, and only their timestamps gave it away.
-    print(f"months considered {considered}, reports written {written}")
+    print(f"months due {considered}, reports written {written}")
     if considered and not written:
         raise SystemExit(
             f"{considered} month(s) were due and none were written. "
