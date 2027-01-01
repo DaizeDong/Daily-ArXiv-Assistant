@@ -13,17 +13,20 @@ def _workflow_files():
 
 
 class WorkflowPortabilityTest(unittest.TestCase):
-    """The workflows must run on whichever self-hosted runner is registered."""
+    """Jobs that call a model need a registered runner; the site build calls none and runs on a hosted one."""
 
     def test_there_are_workflows_to_check(self):
         # Guards the whole file: a glob that silently matches nothing would
         # make every assertion below vacuously true.
         self.assertGreaterEqual(len(_workflow_files()), 5)
 
-    def test_no_workflow_is_pinned_to_a_hosted_runner(self):
+    def test_no_model_workflow_is_pinned_to_a_hosted_runner(self):
         offenders = []
         for path in _workflow_files():
-            spec = yaml.safe_load(path.read_text(encoding="utf-8"))
+            text = path.read_text(encoding="utf-8")
+            if "bootstrap_llmcall" not in text and "LLM_BACKEND" not in text:
+                continue
+            spec = yaml.safe_load(text)
             for job_name, job in (spec.get("jobs") or {}).items():
                 runs_on = (job or {}).get("runs-on")
                 flat = runs_on if isinstance(runs_on, str) else " ".join(map(str, runs_on or []))
