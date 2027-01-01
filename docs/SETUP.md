@@ -131,7 +131,7 @@ Sources are routed by reliability, mostly for free:
 
 - **Direct scrapers (free):** arXiv/HF papers, AI-lab blog RSS, analysis feeds, roundups, GitHub trending, Hacker News, AINews, local papers.
 - **Browser subagent (`hotspot/sources/browser_source_fetch.py`, playwright, zero-key):** the known-protected/JS sources -- Reddit, the Cloudflare-walled xAI blog, and the Chinese-lab SPA blogs -- listed in the static `arxiv_assistant/hotspot/support/source_routes.py` table and activated by `[HOTSPOT_SOURCES] use_subagent_routes` (on in the agent-native profile). This handles JS rendering, cookie/consent banners, and bot-walls a plain scraper or `WebFetch` cannot.
-- **X:** `twitterapi.io` (`use_twitterapi`, metered) by default, or the zero-key **agent scout** (`use_agent_scout`) which web-searches across a curated venue matrix.
+- **X:** `twitterapi.io` (`use_twitterapi`) shut down on 2026-12-19 and is off; what remains is the zero-key **agent scout** (`use_agent_scout`) which web-searches across a curated venue matrix.
 - **market-intel reuse:** when present, `arxiv_assistant/utils/market_intel_bridge.py` injects the [market-intel](https://github.com/DaizeDong/market-intel) skill's curated `frontier-research` + `x-twitter` source matrix into the scout prompt at runtime, so refreshing that skill automatically broadens the scout.
 
 All gathered items flow through the same DateVerify -> de-dup -> score -> render path, so a fabricated or stale item cannot reach the report.
