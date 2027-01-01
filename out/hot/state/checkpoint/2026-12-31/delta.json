@@ -1,0 +1,64 @@
+{
+  "candidate_count": 5,
+  "date": "2026-12-31",
+  "llm_backend": "LLM backend: llmcall chain=cc->claude->codex",
+  "llm_ledger": {
+    "attempted": 0,
+    "by_backend": {},
+    "by_provider": {},
+    "errors": [],
+    "failed": 0,
+    "seconds": 0.0,
+    "succeeded": 0,
+    "trace": []
+  },
+  "questions_populated": 0,
+  "status": "scored",
+  "verdicts": {
+    "hotspot:2026-12-31:1387a5cdaa5d": {
+      "candidate_id": "hotspot:2026-12-31:1387a5cdaa5d",
+      "delta_score": 0,
+      "field": "",
+      "note": "reader model is empty: no question document under [READER] questions_dir has any content, so nothing can be scored against it",
+      "one_line_reason": "",
+      "question_id": "",
+      "status": "unavailable"
+    },
+    "hotspot:2026-12-31:3a8bd879c8b3": {
+      "candidate_id": "hotspot:2026-12-31:3a8bd879c8b3",
+      "delta_score": 0,
+      "field": "",
+      "note": "reader model is empty: no question document under [READER] questions_dir has any content, so nothing can be scored against it",
+      "one_line_reason": "",
+      "question_id": "",
+      "status": "unavailable"
+    },
+    "hotspot:2026-12-31:6d1b25b7c48e": {
+      "candidate_id": "hotspot:2026-12-31:6d1b25b7c48e",
+      "delta_score": 0,
+      "field": "",
+      "note": "reader model is empty: no question document under [READER] questions_dir has any content, so nothing can be scored against it",
+      "one_line_reason": "",
+      "question_id": "",
+      "status": "unavailable"
+    },
+    "hotspot:2026-12-31:a7e010a3914b": {
+      "candidate_id": "hotspot:2026-12-31:a7e010a3914b",
+      "delta_score": 0,
+      "field": "",
+      "note": "reader model is empty: no question document under [READER] questions_dir has any content, so nothing can be scored against it",
+      "one_line_reason": "",
+      "question_id": "",
+      "status": "unavailable"
+    },
+    "hotspot:2026-12-31:cec3aae62e27": {
+      "candidate_id": "hotspot:2026-12-31:cec3aae62e27",
+      "delta_score": 0,
+      "field": "",
+      "note": "reader model is empty: no question document under [READER] questions_dir has any content, so nothing can be scored against it",
+      "one_line_reason": "",
+      "question_id": "",
+      "status": "unavailable"
+    }
+  }
+}

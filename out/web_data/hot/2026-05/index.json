@@ -4,24 +4,472 @@
   "year": "2026",
   "paper_routes": {
     "home": "../../",
-    "month": null,
-    "year": null
+    "month": "../../archive/2026-05/",
+    "year": "../../archive/2026/"
   },
   "totals": {
-    "days": 1,
-    "featured_topics": 5,
-    "source_items": 21,
-    "topic_summary": 0
+    "days": 29,
+    "featured_topics": 145,
+    "source_items": 972,
+    "topic_summary": 59
   },
   "source_section_totals": {
-    "official": 1,
-    "market-signals": 1,
-    "analysis": 8,
-    "papers": 0,
-    "github": 6,
-    "industry": 5
+    "official": 196,
+    "market-signals": 36,
+    "analysis": 224,
+    "papers": 198,
+    "github": 168,
+    "industry": 150
   },
   "days": [
+    {
+      "date": "2026-05-01",
+      "summary": "Zhipu AI introduced GLM-5 as its new flagship base model for agent engineering, positioning it as an open-source contender with strong reported results on SWE-bench Verified and Terminal Bench 2.0. OpenAI’s GPT-5.5 Cyber was independently evaluated by the UK AI Security Institute and is being rolled out first to critical cyber defenders, signaling tighter controlled deployment of frontier offensive-security capability. NVIDIA highlighted SGLang running DeepSeek-V4 at 180 tok/s/GPU with roughly 1 million-token context on Blackwell, a notable inference efficiency milestone for long-context open models.",
+      "featured_topics": 5,
+      "source_items": 48,
+      "topic_summary": 6,
+      "source_section_counts": {
+        "official": 10,
+        "market-signals": 6,
+        "analysis": 8,
+        "papers": 12,
+        "github": 6,
+        "industry": 6
+      },
+      "route": "/hot/2026-05-01/"
+    },
+    {
+      "date": "2026-05-02",
+      "summary": "ByteDance Seed introduced Seed Full-Duplex Speech LLM, a new speech model designed for real-time conversational AI with full-duplex interaction, interference suppression, and more natural turn-taking. Meta also acquired humanoid robotics startup Assured Robot Intelligence to strengthen its robot AI stack, while AWS launched new AWS Transform automation to move BI workloads into Amazon Quick in days rather than traditional multi-month migrations.",
+      "featured_topics": 5,
+      "source_items": 26,
+      "topic_summary": 5,
+      "source_section_counts": {
+        "official": 3,
+        "market-signals": 3,
+        "analysis": 8,
+        "papers": 0,
+        "github": 6,
+        "industry": 6
+      },
+      "route": "/hot/2026-05-02/"
+    },
+    {
+      "date": "2026-05-03",
+      "summary": "ByteDance Seed surfaced the clearest concrete artifact set, highlighting its Dola-Seed-2.0-Preview model and a new Full-Duplex Speech LLM aimed at more natural voice interaction with interference suppression. The rest of the signal is notably weaker: OpenMonoAgent.ai emerged as an open-source local coding agent, while SB Curated appeared as a named dataset for benchmarking Solidity vulnerability analysis tools, but neither came with the level of official validation or performance evidence needed for a higher-confidence strategic read.",
+      "featured_topics": 5,
+      "source_items": 21,
+      "topic_summary": 2,
+      "source_section_counts": {
+        "official": 1,
+        "market-signals": 1,
+        "analysis": 8,
+        "papers": 0,
+        "github": 6,
+        "industry": 5
+      },
+      "route": "/hot/2026-05-03/"
+    },
+    {
+      "date": "2026-05-04",
+      "summary": "ByteDance Seed officially launched Seed 2.0, marking the clearest product artifact in the day’s set and signaling continued competition from major Chinese labs. A Harvard-linked emergency-room study reported OpenAI o1 correctly diagnosed 67% of cases versus 50–55% for triage doctors, while new papers on robotics world models and budget-constrained optimization point to advances in embodied AI and cheaper model deployment.",
+      "featured_topics": 5,
+      "source_items": 32,
+      "topic_summary": 3,
+      "source_section_counts": {
+        "official": 1,
+        "market-signals": 0,
+        "analysis": 8,
+        "papers": 12,
+        "github": 6,
+        "industry": 5
+      },
+      "route": "/hot/2026-05-04/"
+    },
+    {
+      "date": "2026-05-05",
+      "summary": "Google added Webhooks to the Gemini API, giving developers a native way to handle long-running jobs without polling and making Gemini easier to integrate into production workflows. AWS expanded its enterprise AI stack with Amazon Quick dashboard generation from natural-language prompts and SageMaker AI capacity-aware instance fallback for inference endpoints. ByteDance Seed also surfaced new model artifacts, including Dola-Seed-2.0-Preview and a Seed Full-Duplex Speech LLM, signaling continued competition in multimodal and speech systems.",
+      "featured_topics": 5,
+      "source_items": 44,
+      "topic_summary": 2,
+      "source_section_counts": {
+        "official": 10,
+        "market-signals": 2,
+        "analysis": 8,
+        "papers": 12,
+        "github": 6,
+        "industry": 6
+      },
+      "route": "/hot/2026-05-05/"
+    },
+    {
+      "date": "2026-05-06",
+      "summary": "OpenAI shipped GPT-5.5 Instant as the new default ChatGPT model, pairing a public product launch with a system card and positioning it around lower hallucination rates, clearer answers, and stronger personalization. Amazon added OS Level Actions to Bedrock AgentCore Browser, extending agents from web-page interaction to direct on-screen OS control via the InvokeBrowser API. Google also upgraded Gemini for Home to Gemini 3.1, enabling more complex multi-step smart-home commands and signaling continued competition to own the consumer AI assistant layer.",
+      "featured_topics": 5,
+      "source_items": 43,
+      "topic_summary": 3,
+      "source_section_counts": {
+        "official": 10,
+        "market-signals": 1,
+        "analysis": 8,
+        "papers": 12,
+        "github": 6,
+        "industry": 6
+      },
+      "route": "/hot/2026-05-06/"
+    },
+    {
+      "date": "2026-05-07",
+      "summary": "ByteDance Seed surfaced the clearest product artifact of the day with Dola-Seed-2.0-Preview and a new Seed Full-Duplex Speech LLM aimed at more natural, interruption-tolerant voice interaction. Hugging Face also launched an agentic robotics app store tied to 10,000 Reachy Mini devices, signaling a push to create a software distribution layer for embodied AI. On the research side, two new arXiv papers advanced interpretability and training theory, but neither yet offers independently replicated benchmark gains or production-ready results.",
+      "featured_topics": 5,
+      "source_items": 43,
+      "topic_summary": 2,
+      "source_section_counts": {
+        "official": 10,
+        "market-signals": 1,
+        "analysis": 8,
+        "papers": 12,
+        "github": 6,
+        "industry": 6
+      },
+      "route": "/hot/2026-05-07/"
+    },
+    {
+      "date": "2026-05-08",
+      "summary": "OpenAI expanded its platform stack with new realtime voice models in the API that can reason, translate, and transcribe speech, while also rolling out ChatGPT Trusted Contact for self-harm intervention workflows. ByteDance Seed separately previewed Dola-Seed-2.0 and introduced Seed Full-Duplex Speech LLM, signaling continued competition in low-latency multimodal and voice-native model interfaces. On the research side, UniPool proposed a globally shared expert pool for Mixture-of-Experts architectures, a potentially important path to reducing MoE parameter growth as models scale in depth.",
+      "featured_topics": 5,
+      "source_items": 41,
+      "topic_summary": 6,
+      "source_section_counts": {
+        "official": 10,
+        "market-signals": 0,
+        "analysis": 8,
+        "papers": 12,
+        "github": 6,
+        "industry": 5
+      },
+      "route": "/hot/2026-05-08/"
+    },
+    {
+      "date": "2026-05-09",
+      "summary": "ByteDance Seed introduced Seed Full-Duplex Speech LLM, a real-time voice model focused on attentive listening, interference suppression, and more natural turn-taking, signaling continued competition in multimodal voice interfaces. OpenAI detailed how it operates Codex with sandboxing, approvals, network controls, and agent-native telemetry, offering a concrete blueprint for enterprise-safe coding agents. A reported DeepSeek financing of RMB 50 billion and a June target for DeepSeek V4.1 would be one of the largest China foundation-model financings if confirmed, but it remains single-source and unverified.",
+      "featured_topics": 5,
+      "source_items": 27,
+      "topic_summary": 2,
+      "source_section_counts": {
+        "official": 6,
+        "market-signals": 1,
+        "analysis": 8,
+        "papers": 0,
+        "github": 6,
+        "industry": 6
+      },
+      "route": "/hot/2026-05-09/"
+    },
+    {
+      "date": "2026-05-10",
+      "summary": "ByteDance Seed officially launched Seed 2.0, including the Dola-Seed-2.0-Preview model and a new Seed Full-Duplex Speech LLM focused on attentive listening, interference suppression, and more natural voice interaction. A separate strategic signal came from reports that Anthropic and SpaceX are working together on compute, pointing to continued pressure on frontier-model infrastructure supply. Most other surfaced items were early-stage GitHub tooling without enough evidence of enterprise or research impact.",
+      "featured_topics": 5,
+      "source_items": 20,
+      "topic_summary": 0,
+      "source_section_counts": {
+        "official": 1,
+        "market-signals": 0,
+        "analysis": 8,
+        "papers": 0,
+        "github": 6,
+        "industry": 5
+      },
+      "route": "/hot/2026-05-10/"
+    },
+    {
+      "date": "2026-05-11",
+      "summary": "ByteDance Seed introduced Seed Full-Duplex Speech LLM, a new voice model designed for real-time, interruption-tolerant conversation with attentive listening and interference suppression, alongside a Dola-Seed-2.0-Preview release on Arena. Google expanded its AI-powered Google Finance experience to Europe, extending generative financial search and analysis into a major new market. On the research side, the paper \"Tool Calling is Linearly Readable and Steerable in Language Models\" reports that tool selection signals are linearly decodable across 12 instruction-tuned models from 270M to 27B parameters, pointing to a potentially practical control layer for agent reliability.",
+      "featured_topics": 5,
+      "source_items": 37,
+      "topic_summary": 0,
+      "source_section_counts": {
+        "official": 4,
+        "market-signals": 1,
+        "analysis": 8,
+        "papers": 12,
+        "github": 6,
+        "industry": 6
+      },
+      "route": "/hot/2026-05-11/"
+    },
+    {
+      "date": "2026-05-12",
+      "summary": "ByteDance Seed officially launched Seed 2.0 and also previewed Dola-Seed-2.0-Preview on Arena, marking the clearest product artifact in the current cluster set. On the research side, new papers highlighted training and systems efficiency themes: \"Pretraining large language models with MXFP4\" targets FP4 stability for large-scale LLM training, while \"PowerStep\" proposes adaptive optimization without second-moment state to reduce memory overhead.",
+      "featured_topics": 5,
+      "source_items": 14,
+      "topic_summary": 0,
+      "source_section_counts": {
+        "official": 2,
+        "market-signals": 0,
+        "analysis": 0,
+        "papers": 12,
+        "github": 0,
+        "industry": 0
+      },
+      "route": "/hot/2026-05-12/"
+    },
+    {
+      "date": "2026-05-13",
+      "summary": "• [Product Release] How Amazon Finance streamlines regulatory inquiries by using generative AI on AWS — This product release surfaced across 1 independent source(s).\n• [Product Release] The 9 biggest new features in Android 17 — This product release surfaced across 2 independent source(s).\n• [Product Release] Automate schema generation for intelligent document processing — This product release surfaced across 1 independent source(s).\n• [Product Release] How finance teams use Codex — This product release surfaced across 1 independent source(s).\n• [Product Release] Anthropic’s Claude Mythos Problem, Dark DNA Unveiled, Pitfalls for Assistive Models, Simulating Fluid Dynamics — This product release surfaced across 1 independent source(s).",
+      "featured_topics": 5,
+      "source_items": 37,
+      "topic_summary": 3,
+      "source_section_counts": {
+        "official": 8,
+        "market-signals": 0,
+        "analysis": 8,
+        "papers": 9,
+        "github": 6,
+        "industry": 6
+      },
+      "route": "/hot/2026-05-13/"
+    },
+    {
+      "date": "2026-05-14",
+      "summary": "ByteDance officially launched Seed 2.0 and previewed Dola-Seed-2.0-Preview alongside a new Full-Duplex Speech LLM, marking a meaningful push into multimodal and voice-native model competition. OpenAI detailed the Windows sandbox architecture behind Codex and paired it with two months of free enterprise usage for switchers, signaling a more aggressive move to win coding-agent deployments. A new paper, \"Negation Neglect,\" showed that fine-tuning on documents that explicitly deny false claims can still teach models to internalize those falsehoods, highlighting a material reliability risk for post-training pipelines.",
+      "featured_topics": 5,
+      "source_items": 42,
+      "topic_summary": 3,
+      "source_section_counts": {
+        "official": 10,
+        "market-signals": 0,
+        "analysis": 8,
+        "papers": 12,
+        "github": 6,
+        "industry": 6
+      },
+      "route": "/hot/2026-05-14/"
+    },
+    {
+      "date": "2026-05-16",
+      "summary": "ChatGPT’s new personal finance experience is the highest-impact artifact in the cluster, bringing bank-account connectivity, portfolio tracking, subscription monitoring, and AI-guided analysis to U.S. Pro users. OpenAI also pushed Codex further into enterprise workflows with role-specific operating patterns for business operations, data science, and sales teams, while Greg Brockman was formally positioned to lead product as OpenAI reorganizes around the AI agent race.",
+      "featured_topics": 5,
+      "source_items": 45,
+      "topic_summary": 2,
+      "source_section_counts": {
+        "official": 10,
+        "market-signals": 3,
+        "analysis": 8,
+        "papers": 12,
+        "github": 6,
+        "industry": 6
+      },
+      "route": "/hot/2026-05-16/"
+    },
+    {
+      "date": "2026-05-17",
+      "summary": "ByteDance Seed officially launched Seed 2.0, alongside the Dola-Seed-2.0-Preview model and a Full-Duplex Speech LLM aimed at more natural, interruption-tolerant voice interaction. On the tooling side, yetone/native-feel-skill emerged as a notable agent-development artifact, packaging Raycast-inspired cross-platform desktop design patterns into a reusable skillset. Early research signals also pointed to model-quality tradeoffs and open-model momentum, with coverage citing GPT-5.5 performance gains alongside hallucination concerns and Kimi K2.6 leading open-LLM comparisons.",
+      "featured_topics": 5,
+      "source_items": 23,
+      "topic_summary": 1,
+      "source_section_counts": {
+        "official": 2,
+        "market-signals": 1,
+        "analysis": 8,
+        "papers": 0,
+        "github": 6,
+        "industry": 6
+      },
+      "route": "/hot/2026-05-17/"
+    },
+    {
+      "date": "2026-05-18",
+      "summary": "ByteDance Seed launched Seed 2.0 alongside its Seed Full-Duplex Speech LLM and the Dola-Seed-2.0-Preview on Arena, signaling a serious push into real-time voice interaction and broader foundation-model deployment. Zhipu AI unveiled GLM-5 as its new flagship agent-engineering model, claiming open-source state-of-the-art coding and agent performance with results comparable to Claude Opus 4.5 on SWE-bench Verified and Terminal Bench 2.0. On the research side, \"Judge Circuits\" highlighted a core reliability issue in LLM-as-a-judge evaluation by showing score shifts caused purely by output-format changes, a meaningful warning for teams relying on automated benchmarking.",
+      "featured_topics": 5,
+      "source_items": 32,
+      "topic_summary": 1,
+      "source_section_counts": {
+        "official": 2,
+        "market-signals": 0,
+        "analysis": 8,
+        "papers": 12,
+        "github": 6,
+        "industry": 4
+      },
+      "route": "/hot/2026-05-18/"
+    },
+    {
+      "date": "2026-05-19",
+      "summary": "• [Market Signal] Anthropic acquires Stainless — This acquisition surfaced across 3 independent source(s).\n• [Product Release] Aderant transforms cloud operations with Amazon Quick — This product release surfaced across 1 independent source(s).\n• [Product Release] OpenAI and Dell partner to bring Codex to hybrid and on-premise enterprise environments — This product release surfaced across 1 independent source(s).\n• [Product Release] 2508965-ship-it/harmonist-orchestral — This product release surfaced across 1 independent source(s).\n• [Product Release] yetone/native-feel-skill — This product release surfaced across 1 independent source(s).",
+      "featured_topics": 5,
+      "source_items": 37,
+      "topic_summary": 3,
+      "source_section_counts": {
+        "official": 10,
+        "market-signals": 1,
+        "analysis": 8,
+        "papers": 6,
+        "github": 6,
+        "industry": 6
+      },
+      "route": "/hot/2026-05-19/"
+    },
+    {
+      "date": "2026-05-20",
+      "summary": "• [Product Release] Everything new in our Google AI subscriptions, fresh from I/O 2026 — This product release surfaced across 6 independent source(s).\n• [Product Release] I/O 2026: Welcome to the agentic Gemini era — This product release surfaced across 1 independent source(s).\n• [Product Release] New ways to create and get things done in Google Workspace — This product release surfaced across 1 independent source(s).\n• [Product Release] Empirical Research Assistance (ERA): From Nature publication to catalyzing Computational Discovery — This product release surfaced across 1 independent source(s).\n• [Product Release] Introducing OpenAI for Singapore — This product release surfaced across 1 independent source(s).",
+      "featured_topics": 5,
+      "source_items": 36,
+      "topic_summary": 2,
+      "source_section_counts": {
+        "official": 10,
+        "market-signals": 2,
+        "analysis": 8,
+        "papers": 6,
+        "github": 6,
+        "industry": 4
+      },
+      "route": "/hot/2026-05-20/"
+    },
+    {
+      "date": "2026-05-21",
+      "summary": "• [Product Release] Build real-time voice applications with Amazon SageMaker AI and vLLM — This product release surfaced across 1 independent source(s).\n• [Product Release] 100 things we announced at I/O 2026 — This product release surfaced across 1 independent source(s).\n• [Product Release] We’re announcing new community investments in Missouri. — This product release surfaced across 1 independent source(s).\n• [Product Release] Announcing OpenAI-compatible API support for Amazon SageMaker AI endpoints — This product release surfaced across 1 independent source(s).\n• [Tooling] deepakness/google-ai-search-optimization — This tooling surfaced across 2 independent source(s).",
+      "featured_topics": 5,
+      "source_items": 37,
+      "topic_summary": 2,
+      "source_section_counts": {
+        "official": 10,
+        "market-signals": 3,
+        "analysis": 8,
+        "papers": 6,
+        "github": 6,
+        "industry": 4
+      },
+      "route": "/hot/2026-05-21/"
+    },
+    {
+      "date": "2026-05-22",
+      "summary": "• [Product Release] Smarter Memory for Smarter Chats — This product release surfaced across 1 independent source(s).\n• [Product Release] We’re launching the Google DeepMind Accelerator program in Asia Pacific to tackle environmental risks — This product release surfaced across 1 independent source(s).\n• [Tooling] Build AI agents for business intelligence with Amazon Bedrock AgentCore — This tooling surfaced across 1 independent source(s).\n• [Product Release] AdventHealth advances whole-person care with OpenAI — This product release surfaced across 1 independent source(s).\n• [Product Release] LeRobot Humanoid: An Open, Low-Cost, 3D-Printed Humanoid for Robot Learning — This product release surfaced across 1 independent source(s).",
+      "featured_topics": 5,
+      "source_items": 38,
+      "topic_summary": 0,
+      "source_section_counts": {
+        "official": 10,
+        "market-signals": 1,
+        "analysis": 8,
+        "papers": 7,
+        "github": 6,
+        "industry": 6
+      },
+      "route": "/hot/2026-05-22/"
+    },
+    {
+      "date": "2026-05-23",
+      "summary": "• [Product Release] Why Open Models Are the Only Sustainable Way to Teach AI — This product release surfaced across 1 independent source(s).\n• [Industry Update] Catch up on the Dialogues stage at Google I/O 2026. — This industry move surfaced across 1 independent source(s).\n• [Research] GPT-5.5 Outperforms (and Hallucinates), Kimi K2.6 Leads Open LLMs, AI Strains Climate Pledges, Strategic Thinking in LLMs vs. Humans — This research paper surfaced across 1 independent source(s).\n• [Tooling] AbhishekK130804/Claude-Mythos-AI-Anthropic-App — This tooling surfaced across 1 independent source(s).\n• [Tooling] testerlingcodo/gemini-antigravity-cli — This tooling surfaced across 1 independent source(s).",
+      "featured_topics": 5,
+      "source_items": 25,
+      "topic_summary": 1,
+      "source_section_counts": {
+        "official": 5,
+        "market-signals": 1,
+        "analysis": 8,
+        "papers": 0,
+        "github": 6,
+        "industry": 5
+      },
+      "route": "/hot/2026-05-23/"
+    },
+    {
+      "date": "2026-05-24",
+      "summary": "• [Research] GPT-5.5 Outperforms (and Hallucinates), Kimi K2.6 Leads Open LLMs, AI Strains Climate Pledges, Strategic Thinking in LLMs vs. Humans — This research paper surfaced across 1 independent source(s).\n• [Tooling] jianshuo/ccglass — This tooling surfaced across 1 independent source(s).\n• [Tooling] muhammadqasimkalhoro94-blip/claude-zeroclaw-agentics — This tooling surfaced across 1 independent source(s).\n• [Tooling] Aurora (Tilde Research, GitHub) — This tooling surfaced across 1 independent source(s).\n• [Tooling] from the agents as they carried out the challenges here (Autonomous Speedrunning Experiment, Prime Intellect, GitHub) — This tooling surfaced across 1 independent source(s).",
+      "featured_topics": 5,
+      "source_items": 18,
+      "topic_summary": 1,
+      "source_section_counts": {
+        "official": 0,
+        "market-signals": 0,
+        "analysis": 8,
+        "papers": 0,
+        "github": 6,
+        "industry": 4
+      },
+      "route": "/hot/2026-05-24/"
+    },
+    {
+      "date": "2026-05-26",
+      "summary": "• [Product Release] Skills in web, iOS, and Android — This product release surfaced across 1 independent source(s).\n• [Product Release] Use Grok in OpenClaw — This product release surfaced across 1 independent source(s).\n• [Research] GPT-5.5 Outperforms (and Hallucinates), Kimi K2.6 Leads Open LLMs, AI Strains Climate Pledges, Strategic Thinking in LLMs vs. Humans — This research paper surfaced across 1 independent source(s).\n• [Tooling] jianshuo/ccglass — This tooling surfaced across 1 independent source(s).\n• [Tooling] XingYu-Zhong/DeepSeek-GUI — This tooling surfaced across 1 independent source(s).",
+      "featured_topics": 5,
+      "source_items": 33,
+      "topic_summary": 0,
+      "source_section_counts": {
+        "official": 10,
+        "market-signals": 0,
+        "analysis": 8,
+        "papers": 6,
+        "github": 6,
+        "industry": 3
+      },
+      "route": "/hot/2026-05-26/"
+    },
+    {
+      "date": "2026-05-27",
+      "summary": "• [Product Release] Introducing Grok Build — This product release surfaced across 2 independent source(s).\n• [Product Release] Skills in web, iOS, and Android — This product release surfaced across 1 independent source(s).\n• [Product Release] Use Grok in OpenClaw — This product release surfaced across 1 independent source(s).\n• [Product Release] Build highly scalable serverless LangGraph multi-agent systems in AWS with Amazon Bedrock AgentCore — This product release surfaced across 1 independent source(s).\n• [Product Release] Technical deep dive: AgentCore payments and innovation in agentic commerce — This product release surfaced across 1 independent source(s).",
+      "featured_topics": 5,
+      "source_items": 37,
+      "topic_summary": 2,
+      "source_section_counts": {
+        "official": 10,
+        "market-signals": 2,
+        "analysis": 8,
+        "papers": 5,
+        "github": 6,
+        "industry": 6
+      },
+      "route": "/hot/2026-05-27/"
+    },
+    {
+      "date": "2026-05-28",
+      "summary": "• [Product Release] Cisco and OpenAI redefine enterprise engineering with Codex — This product release surfaced across 1 independent source(s).\n• [Product Release] Powering agentic AI sales strategy with Amazon Bedrock AgentCore — This product release surfaced across 1 independent source(s).\n• [Product Release] Building AI agents for business support using Amazon Bedrock AgentCore — This product release surfaced across 1 independent source(s).\n• [Product Release] Introducing Stan Lee on ElevenLabs — This product release surfaced across 1 independent source(s).\n• [Product Release] Private analytics via zero-trust aggregation — This product release surfaced across 1 independent source(s).",
+      "featured_topics": 5,
+      "source_items": 40,
+      "topic_summary": 0,
+      "source_section_counts": {
+        "official": 10,
+        "market-signals": 0,
+        "analysis": 8,
+        "papers": 11,
+        "github": 6,
+        "industry": 5
+      },
+      "route": "/hot/2026-05-28/"
+    },
+    {
+      "date": "2026-05-29",
+      "summary": "• [Product Release] Claude Opus 4.8 is now available on AWS — This product release surfaced across 4 independent source(s).\n• [Market Signal] Anthropic raises $65B in Series H funding at $965B post-money valuation — This funding surfaced across 3 independent source(s).\n• [Product Release] Build a test suite that grows with your agent with dataset management in Amazon Bedrock AgentCore — This product release surfaced across 1 independent source(s).\n• [Product Release] Build a custom portal with embedded Amazon SageMaker AI MLflow Apps — This product release surfaced across 1 independent source(s).\n• [Product Release] A New Era of Innovation: Google Research at I/O 2026 — This product release surfaced across 1 independent source(s).",
+      "featured_topics": 5,
+      "source_items": 43,
+      "topic_summary": 3,
+      "source_section_counts": {
+        "official": 10,
+        "market-signals": 3,
+        "analysis": 8,
+        "papers": 10,
+        "github": 6,
+        "industry": 6
+      },
+      "route": "/hot/2026-05-29/"
+    },
+    {
+      "date": "2026-05-30",
+      "summary": "• [Product Release] Comprehensive observability for Amazon SageMaker AI LLM inference: From GPU utilization to LLM quality — This product release surfaced across 1 independent source(s).\n• [Product Release] 9 demos of Gemini Omni and Gemini 3.5 in action — This product release surfaced across 1 independent source(s).\n• [Product Release] Use Grok in Kilo Code — This product release surfaced across 1 independent source(s).\n• [Product Release] Check out real-life AI prototypes from the Futures Lab. — This product release surfaced across 1 independent source(s).\n• [Product Release] Boston Children’s uses AI to unlock new diagnoses — This product release surfaced across 1 independent source(s).",
+      "featured_topics": 5,
+      "source_items": 32,
+      "topic_summary": 4,
+      "source_section_counts": {
+        "official": 10,
+        "market-signals": 2,
+        "analysis": 8,
+        "papers": 0,
+        "github": 6,
+        "industry": 6
+      },
+      "route": "/hot/2026-05-30/"
+    },
     {
       "date": "2026-05-31",
       "summary": "• [Product Release] withkynam/vibecode-pro-max-kit — This product release surfaced across 1 independent source(s).\n• [Research] GPT-5.5 Outperforms (and Hallucinates), Kimi K2.6 Leads Open LLMs, AI Strains Climate Pledges, Strategic Thinking in LLMs vs. Humans — This research paper surfaced across 1 independent source(s).\n• [Tooling] Harkirat1462/claude-code-cli — This tooling surfaced across 1 independent source(s).\n• [Product Release] Comprehensive observability for Amazon SageMaker AI LLM inference: From GPU utilization to LLM quality — This product release surfaced across 1 independent source(s).\n• [Tooling] Aurora (Tilde Research, GitHub) — This tooling surfaced across 1 independent source(s).",

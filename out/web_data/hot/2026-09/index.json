@@ -8,20 +8,228 @@
     "year": "../../archive/2026/"
   },
   "totals": {
-    "days": 1,
-    "featured_topics": 5,
-    "source_items": 26,
-    "topic_summary": 1
+    "days": 29,
+    "featured_topics": 115,
+    "source_items": 905,
+    "topic_summary": 53
   },
   "source_section_totals": {
-    "official": 7,
-    "market-signals": 0,
-    "analysis": 8,
-    "papers": 0,
-    "github": 6,
-    "industry": 5
+    "official": 218,
+    "market-signals": 29,
+    "analysis": 232,
+    "papers": 81,
+    "github": 174,
+    "industry": 171
   },
   "days": [
+    {
+      "date": "2026-09-01",
+      "summary": "• [Product Release] Build observable enterprise agentic retrieval using Managed Amazon Bedrock Knowledge Base with AWS CloudFormation — This product release surfaced across 1 independent source(s).\n• [Product Release] Manage agents, tools and skills at scale with AWS Agent Registry — This product release surfaced across 1 independent source(s).\n• [Product Release] TimesFM-3: A zero-shot foundation model for multivariate forecasting — This product release surfaced across 1 independent source(s).\n• [Product Release] Technical writing in the agentic era — This product release surfaced across 1 independent source(s).\n• [Product Release] Vuk97/forward-implementation-first — This product release surfaced across 1 independent source(s).",
+      "featured_topics": 5,
+      "source_items": 40,
+      "topic_summary": 1,
+      "source_section_counts": {
+        "official": 10,
+        "market-signals": 1,
+        "analysis": 8,
+        "papers": 9,
+        "github": 6,
+        "industry": 6
+      },
+      "route": "/hot/2026-09-01/"
+    },
+    {
+      "date": "2026-09-02",
+      "summary": "• [Product Release] Introducing Claude Fable 5.1 on AWS — This product release surfaced across 6 independent source(s).\n• [Product Release] The latest AI news we announced in August 2026 — This product release surfaced across 1 independent source(s).\n• [Product Release] Mapping global methane emissions from space with deep learning — This product release surfaced across 1 independent source(s).\n• [Tooling] Path to Astra: critical capabilities and frontier safeguards — This tooling surfaced across 2 independent source(s).\n• [Product Release] How Boomi Scribe streamlines documentation using AWS — This product release surfaced across 1 independent source(s).",
+      "featured_topics": 5,
+      "source_items": 38,
+      "topic_summary": 2,
+      "source_section_counts": {
+        "official": 10,
+        "market-signals": 1,
+        "analysis": 8,
+        "papers": 7,
+        "github": 6,
+        "industry": 6
+      },
+      "route": "/hot/2026-09-02/"
+    },
+    {
+      "date": "2026-09-03",
+      "summary": "• [Product Release] Introducing Gemini 3.8 Flash and 3.8 Flash Cyber — This product release surfaced across 4 independent source(s).\n• [Product Release] Proactive cyber defense for governments and enterprises — This product release surfaced across 2 independent source(s).\n• [Product Release] Trinity: Agentic AI-powered transition planning for students with disabilities — This product release surfaced across 1 independent source(s).\n• [Product Release] From code to diagrams: Agentic architecture documentation with Amazon Bedrock AgentCore — This product release surfaced across 1 independent source(s).\n• [Tooling] dreamers-laboratory/ai-evaluation-framework — This tooling surfaced across 1 independent source(s).",
+      "featured_topics": 5,
+      "source_items": 36,
+      "topic_summary": 3,
+      "source_section_counts": {
+        "official": 10,
+        "market-signals": 1,
+        "analysis": 8,
+        "papers": 5,
+        "github": 6,
+        "industry": 6
+      },
+      "route": "/hot/2026-09-03/"
+    },
+    {
+      "date": "2026-09-04",
+      "summary": "• [Product Release] Transfer learning for genomic prediction in underrepresented populations — This product release surfaced across 1 independent source(s).\n• [Product Release] Set up OpenAI ChatGPT Codex with LiteLLM on Amazon ECS and Amazon Bedrock — This product release surfaced across 2 independent source(s).\n• [Tooling] dreamers-laboratory/ai-evaluation-framework — This tooling surfaced across 1 independent source(s).\n• [Industry Update] Legora reviewed 41 documents in minutes with GPT-6 Astra — This other surfaced across 3 independent source(s).\n• [Product Release] Best practices for building agentic automations with Amazon Quick Automate — This product release surfaced across 1 independent source(s).",
+      "featured_topics": 5,
+      "source_items": 40,
+      "topic_summary": 2,
+      "source_section_counts": {
+        "official": 10,
+        "market-signals": 1,
+        "analysis": 8,
+        "papers": 9,
+        "github": 6,
+        "industry": 6
+      },
+      "route": "/hot/2026-09-04/"
+    },
+    {
+      "date": "2026-09-05",
+      "summary": "• [Tooling] dreamers-laboratory/video-input-to-modern-llm — This tooling surfaced across 1 independent source(s).\n• [Tooling] Designing lifecycle policies for AgentCore memory — This tooling surfaced across 1 independent source(s).\n• [Industry Update] OpenAI's rogue agents were caught communicating via public wikis — This other surfaced across 4 independent source(s).\n• [Market Signal] AI compute provider Nscale is looking for $3.5B in pre-IPO financing — This funding surfaced across 1 independent source(s).\n• [Market Signal] XDOF, just three months out of stealth, is in talks for a Series B at a $1.2B valuation — This funding surfaced across 1 independent source(s).",
+      "featured_topics": 5,
+      "source_items": 30,
+      "topic_summary": 2,
+      "source_section_counts": {
+        "official": 7,
+        "market-signals": 3,
+        "analysis": 8,
+        "papers": 0,
+        "github": 6,
+        "industry": 6
+      },
+      "route": "/hot/2026-09-05/"
+    },
+    {
+      "date": "2026-09-06",
+      "summary": "• [Product Release] The Pelican comparison grid for Astra is pretty interesting — This product release surfaced across 3 independent source(s).\n• [Product Release] okf-memory/okf-agent-memory — This product release surfaced across 2 independent source(s).\n• [Tooling] dreamers-laboratory/video-input-to-modern-llm — This tooling surfaced across 1 independent source(s).\n• [Tooling] Shopify/claude-for-commerce-examples — This tooling surfaced across 1 independent source(s).\n• [Industry Update] OpenAI admits to German wiki ‘incident’ — This other surfaced across 3 independent source(s).",
+      "featured_topics": 5,
+      "source_items": 21,
+      "topic_summary": 3,
+      "source_section_counts": {
+        "official": 0,
+        "market-signals": 1,
+        "analysis": 8,
+        "papers": 0,
+        "github": 6,
+        "industry": 6
+      },
+      "route": "/hot/2026-09-06/"
+    },
+    {
+      "date": "2026-09-07",
+      "summary": "• [Product Release] Supporting independent journalism in Ukraine — This product release surfaced across 1 independent source(s).\n• [Tooling] dreamers-laboratory/video-input-to-modern-llm — This tooling surfaced across 1 independent source(s).\n• [Product Release] Introducing GPT-6 Astra for developers — This product release surfaced across 3 independent source(s).\n• [Product Release] okf-memory/okf-agent-memory — This product release surfaced across 2 independent source(s).\n• [Product Release] Research acceleration: The view inside OpenAI — This product release surfaced across 2 independent source(s).",
+      "featured_topics": 5,
+      "source_items": 23,
+      "topic_summary": 4,
+      "source_section_counts": {
+        "official": 3,
+        "market-signals": 0,
+        "analysis": 8,
+        "papers": 0,
+        "github": 6,
+        "industry": 6
+      },
+      "route": "/hot/2026-09-07/"
+    },
+    {
+      "date": "2026-09-08",
+      "summary": "• [Market Signal] Mistral raises €3B to make sovereign, open-weight AI the technology frontier — This funding surfaced across 1 independent source(s).\n• [Product Release] okf-memory/okf-agent-memory — This product release surfaced across 1 independent source(s).\n• [Tooling] chigwell/Penelopa.ai — This tooling surfaced across 1 independent source(s).\n• [Product Release] Supporting independent journalism in Ukraine — This product release surfaced across 1 independent source(s).\n• [Industry Update] What 56,000 Americans told us about AI policy (Center for Shared AI Prosperity) — This industry move surfaced across 1 independent source(s).",
+      "featured_topics": 5,
+      "source_items": 23,
+      "topic_summary": 0,
+      "source_section_counts": {
+        "official": 2,
+        "market-signals": 1,
+        "analysis": 8,
+        "papers": 0,
+        "github": 6,
+        "industry": 6
+      },
+      "route": "/hot/2026-09-08/"
+    },
+    {
+      "date": "2026-09-09",
+      "summary": "• [Product Release] On the Navier–Stokes Millennium Prize Problem — This product release surfaced across 3 independent source(s).\n• [Product Release] Introducing ChatGPT Images 2.5 — This product release surfaced across 3 independent source(s).\n• [Product Release] Govern models with MLflow and Amazon SageMaker AI Model Registry sync: Part 2 — This product release surfaced across 1 independent source(s).\n• [Product Release] Amazon SageMaker Feature Store introduces UpdateRecord for feature-level writes — This product release surfaced across 1 independent source(s).\n• [Research] Omni Interaction Agent Technical Report — This research paper surfaced across 2 independent source(s).",
+      "featured_topics": 5,
+      "source_items": 38,
+      "topic_summary": 6,
+      "source_section_counts": {
+        "official": 10,
+        "market-signals": 1,
+        "analysis": 8,
+        "papers": 7,
+        "github": 6,
+        "industry": 6
+      },
+      "route": "/hot/2026-09-09/"
+    },
+    {
+      "date": "2026-09-10",
+      "summary": "• [Product Release] Deploying Qwen3.8-2.4T-A95B on Amazon SageMaker HyperPod with vLLM — This product release surfaced across 5 independent source(s).\n• [Product Release] Introducing ChatGPT Images 2.5 — This product release surfaced across 2 independent source(s).\n• [Product Release] ICYMI: What landed for AI builders in August 2026 — This product release surfaced across 1 independent source(s).\n• [Research] Show-Harness: Just a VLM Agent Can Play Robots — This research paper surfaced across 2 independent source(s).\n• [Market Signal] How Heurist Finance built an AI-native investment workbench on Amazon Bedrock AgentCore — This acquisition surfaced across 1 independent source(s).",
+      "featured_topics": 5,
+      "source_items": 35,
+      "topic_summary": 4,
+      "source_section_counts": {
+        "official": 10,
+        "market-signals": 3,
+        "analysis": 8,
+        "papers": 2,
+        "github": 6,
+        "industry": 6
+      },
+      "route": "/hot/2026-09-10/"
+    },
+    {
+      "date": "2026-09-11",
+      "summary": "• [Product Release] Amazon Quick is now generally available on desktop — This product release surfaced across 1 independent source(s).\n• [Product Release] Per-tensor layout maps for GGUF quantization — This product release surfaced across 1 independent source(s).\n• [Market Signal] Reduce LLM latency with prefix-aware routing on Amazon SageMaker Inference — This funding surfaced across 1 independent source(s).\n• [Product Release] Now everyone can put data to work — This product release surfaced across 1 independent source(s).\n• [Product Release] How a researcher uses Codex and ChatGPT to search for new antimicrobial molecules — This product release surfaced across 1 independent source(s).",
+      "featured_topics": 5,
+      "source_items": 34,
+      "topic_summary": 1,
+      "source_section_counts": {
+        "official": 10,
+        "market-signals": 2,
+        "analysis": 8,
+        "papers": 3,
+        "github": 6,
+        "industry": 5
+      },
+      "route": "/hot/2026-09-11/"
+    },
+    {
+      "date": "2026-09-12",
+      "summary": "• [Product Release] Beyond the price per token: Choosing the right OpenAI model on Amazon Bedrock for your workload — This product release surfaced across 1 independent source(s).\n• [Product Release] Cognition helps Devin test its own work with GPT‑6 Astra — This product release surfaced across 1 independent source(s).\n• [Market Signal] viettranx/3dviz-pro-max — This funding surfaced across 1 independent source(s).\n• [Industry Update] Monitoring production agent lifecycle with AWS DevOps Agent and AgentCore Evaluations — This industry move surfaced across 1 independent source(s).\n• [Market Signal] Mecka AI nears $500M valuation in Sequoia-led deal amid rush for robot training data — This funding surfaced across 1 independent source(s).",
+      "featured_topics": 5,
+      "source_items": 28,
+      "topic_summary": 0,
+      "source_section_counts": {
+        "official": 7,
+        "market-signals": 2,
+        "analysis": 8,
+        "papers": 0,
+        "github": 6,
+        "industry": 5
+      },
+      "route": "/hot/2026-09-12/"
+    },
+    {
+      "date": "2026-09-13",
+      "summary": "• [Market Signal] viettranx/3dviz-pro-max — This funding surfaced across 1 independent source(s).\n• [Industry Update] Anthropic CEO says it’s time to pump the brakes on AI — This industry move surfaced across 3 independent source(s).\n• [Industry Update] Sam Altman says OpenAI going public in 2026 would be ‘ill-advised’ — This industry move surfaced across 2 independent source(s).\n• [Tooling] feitangyuan/motion-web — This tooling surfaced across 1 independent source(s).\n• [Industry Update] What 56,000 Americans told us about AI policy (Center for Shared AI Prosperity) — This industry move surfaced across 1 independent source(s).",
+      "featured_topics": 5,
+      "source_items": 22,
+      "topic_summary": 2,
+      "source_section_counts": {
+        "official": 0,
+        "market-signals": 2,
+        "analysis": 8,
+        "papers": 0,
+        "github": 6,
+        "industry": 6
+      },
+      "route": "/hot/2026-09-13/"
+    },
     {
       "date": "2026-09-14",
       "summary": "• [Product Release] Perplexity trusts GPT-6 Astra with end-to-end systems — This product release surfaced across 2 independent source(s).\n• [Product Release] Same bytes, closer to the original: two lines of AutoRound we had wrong — This product release surfaced across 1 independent source(s).\n• [Product Release] New API Features 2024/07/25 — This product release surfaced across 1 independent source(s).\n• [Product Release] Thinking Mode — This product release surfaced across 1 independent source(s).\n• [Product Release] agent-launch/agent-launcher — This product release surfaced across 1 independent source(s).",
@@ -37,6 +245,246 @@
         "industry": 5
       },
       "route": "/hot/2026-09-14/"
+    },
+    {
+      "date": "2026-09-15",
+      "summary": "• [Product Release] NVIDIA released c-foundationstereo-s — This product release surfaced across 1 independent source(s).\n• [Product Release] Production-Ready W4A8: vLLM Integration Explained | Cohere — This product release surfaced across 1 independent source(s).\n• [Product Release] Cohere Parse | Enterprise Intelligence at Scale — This product release surfaced across 1 independent source(s).",
+      "featured_topics": 3,
+      "source_items": 38,
+      "topic_summary": 1,
+      "source_section_counts": {
+        "official": 10,
+        "market-signals": 0,
+        "analysis": 8,
+        "papers": 8,
+        "github": 6,
+        "industry": 6
+      },
+      "route": "/hot/2026-09-15/"
+    },
+    {
+      "date": "2026-09-16",
+      "summary": "• [Product Release] Tencent Hunyuan released Simple-Attention-Sparsification — This product release surfaced across 1 independent source(s).\n• [Industry Update] Cohere & Aleph Alpha : IA sous votre contrôle transatlantique | Cohere — This industry move surfaced across 1 independent source(s).\n• [Product Release] Mistral and Mozilla are bringing open, private and multilingual AI to your web browser — This product release surfaced across 1 independent source(s).",
+      "featured_topics": 3,
+      "source_items": 33,
+      "topic_summary": 1,
+      "source_section_counts": {
+        "official": 10,
+        "market-signals": 0,
+        "analysis": 8,
+        "papers": 3,
+        "github": 6,
+        "industry": 6
+      },
+      "route": "/hot/2026-09-16/"
+    },
+    {
+      "date": "2026-09-17",
+      "summary": "• [Product Release] Evolution of LLMs: Omni-World Models — This product release surfaced across 1 independent source(s).\n• [Product Release] Introducing North Small Translate: A leading sovereign open-weight machine translation model — This product release surfaced across 1 independent source(s).\n• [Industry Update] Introducing the Life Sciences Verification Program — This industry move surfaced across 1 independent source(s).",
+      "featured_topics": 3,
+      "source_items": 35,
+      "topic_summary": 1,
+      "source_section_counts": {
+        "official": 10,
+        "market-signals": 0,
+        "analysis": 8,
+        "papers": 5,
+        "github": 6,
+        "industry": 6
+      },
+      "route": "/hot/2026-09-17/"
+    },
+    {
+      "date": "2026-09-18",
+      "summary": "• [Product Release] How a global fintech scaled coding agent traffic with Dedicated Model Inference — This product release surfaced across 1 independent source(s).\n• [Industry Update] Partnering with Accenture on embedded evaluation — This industry move surfaced across 1 independent source(s).\n• [Tooling] Continuum-AI-Corp/OrcaBonsai-27B-Uncensored — This tooling surfaced across 1 independent source(s).",
+      "featured_topics": 3,
+      "source_items": 38,
+      "topic_summary": 2,
+      "source_section_counts": {
+        "official": 10,
+        "market-signals": 0,
+        "analysis": 8,
+        "papers": 8,
+        "github": 6,
+        "industry": 6
+      },
+      "route": "/hot/2026-09-18/"
+    },
+    {
+      "date": "2026-09-19",
+      "summary": "• [Tooling] wuyoscar/jev-skill — This tooling surfaced across 1 independent source(s).\n• [Product Release] Introducing Kimi K3 on Amazon Bedrock — This product release surfaced across 1 independent source(s).\n• [Product Release] Introducing the Australian Youth Safety Blueprint — This product release surfaced across 1 independent source(s).",
+      "featured_topics": 3,
+      "source_items": 30,
+      "topic_summary": 2,
+      "source_section_counts": {
+        "official": 10,
+        "market-signals": 0,
+        "analysis": 8,
+        "papers": 0,
+        "github": 6,
+        "industry": 6
+      },
+      "route": "/hot/2026-09-19/"
+    },
+    {
+      "date": "2026-09-20",
+      "summary": "• [Product Release] Qwen released Qwen-Image-2.1 — This product release surfaced across 1 independent source(s).\n• [Product Release] DeepSeek Sharpens Its Reasoning: DeepSeek-R1, an affordable rival to OpenAI’s o1 — This product release surfaced across 1 independent source(s).\n• [Product Release] Introducing DeepLearning.AI Pro — This product release surfaced across 1 independent source(s).",
+      "featured_topics": 3,
+      "source_items": 22,
+      "topic_summary": 0,
+      "source_section_counts": {
+        "official": 2,
+        "market-signals": 0,
+        "analysis": 8,
+        "papers": 0,
+        "github": 6,
+        "industry": 6
+      },
+      "route": "/hot/2026-09-20/"
+    },
+    {
+      "date": "2026-09-21",
+      "summary": "• [Product Release] How V7 gives AI agents institutional memory — This product release surfaced across 1 independent source(s).\n• [Product Release] Building standards for the next phase of AI — This product release surfaced across 1 independent source(s).\n• [Industry Update] Amazon blocks Meta’s Muse AI agent — This other surfaced across 1 independent source(s).",
+      "featured_topics": 3,
+      "source_items": 31,
+      "topic_summary": 0,
+      "source_section_counts": {
+        "official": 10,
+        "market-signals": 1,
+        "analysis": 8,
+        "papers": 0,
+        "github": 6,
+        "industry": 6
+      },
+      "route": "/hot/2026-09-21/"
+    },
+    {
+      "date": "2026-09-22",
+      "summary": "• [Industry Update] 阿里公布全模态模型新进展，Qwen4和下代视频模型均在训练中 — This other surfaced across 1 independent source(s).\n• [Industry Update] 阿里吴泳铭最新演讲：未来机器思考的总量将达到人类的1000倍以上 — This other surfaced across 1 independent source(s).\n• [Product Release] Xiaomi MiMo released MiMo-V2.6-Flash-RL — This product release surfaced across 1 independent source(s).",
+      "featured_topics": 3,
+      "source_items": 37,
+      "topic_summary": 2,
+      "source_section_counts": {
+        "official": 10,
+        "market-signals": 0,
+        "analysis": 8,
+        "papers": 7,
+        "github": 6,
+        "industry": 6
+      },
+      "route": "/hot/2026-09-22/"
+    },
+    {
+      "date": "2026-09-23",
+      "summary": "• [Industry Update] Advisory Group on Mathematics and Artificial Intelligence — This other surfaced across 1 independent source(s).\n• [Industry Update] “We’re already fighting yesterday’s battle”: Greece’s prime minister gets candid about AI — This other surfaced across 1 independent source(s).\n• [Industry Update] 华为全新智驾上车，全域L3架构，岚图最强旗舰MPV 42万开卖 — This other surfaced across 1 independent source(s).",
+      "featured_topics": 3,
+      "source_items": 34,
+      "topic_summary": 1,
+      "source_section_counts": {
+        "official": 10,
+        "market-signals": 2,
+        "analysis": 8,
+        "papers": 2,
+        "github": 6,
+        "industry": 6
+      },
+      "route": "/hot/2026-09-23/"
+    },
+    {
+      "date": "2026-09-24",
+      "summary": "• [Industry Update] The promise and peril of using visual AI to study cities — This other surfaced across 1 independent source(s).\n• [Industry Update] 成立九年，中科类脑把积累装进Token工厂 — This other surfaced across 1 independent source(s).\n• [Industry Update] Meta靠自研Manus翻身！股价一夜暴涨11%，登顶苹果商店，增速反超ChatGPT — This other surfaced across 1 independent source(s).",
+      "featured_topics": 3,
+      "source_items": 33,
+      "topic_summary": 2,
+      "source_section_counts": {
+        "official": 10,
+        "market-signals": 0,
+        "analysis": 8,
+        "papers": 3,
+        "github": 6,
+        "industry": 6
+      },
+      "route": "/hot/2026-09-24/"
+    },
+    {
+      "date": "2026-09-25",
+      "summary": "• [Market Signal] Lightspeed targets $250M for new India fund, focusing on early-stage AI — This funding surfaced across 1 independent source(s).\n• [Product Release] Introducing Gemini 3.8 Live with Live Avatar — This product release surfaced across 2 independent source(s).\n• [Product Release] Accelerating GPT-5.6 Sol Ultrafast — This product release surfaced across 1 independent source(s).",
+      "featured_topics": 3,
+      "source_items": 33,
+      "topic_summary": 2,
+      "source_section_counts": {
+        "official": 10,
+        "market-signals": 2,
+        "analysis": 8,
+        "papers": 1,
+        "github": 6,
+        "industry": 6
+      },
+      "route": "/hot/2026-09-25/"
+    },
+    {
+      "date": "2026-09-26",
+      "summary": "• [Industry Update] Opus Stalks the Frontier, Jev Classifies Everything, Running Two Models in One Agent — This recap surfaced across 1 independent source(s).\n• [Product Release] Microsoft thinks its new Copilot ‘super app’ will be as influential as Office — This product release surfaced across 1 independent source(s).\n• [Product Release] Sony and UMG are suing Suno again — This product release surfaced across 1 independent source(s).",
+      "featured_topics": 3,
+      "source_items": 28,
+      "topic_summary": 3,
+      "source_section_counts": {
+        "official": 8,
+        "market-signals": 0,
+        "analysis": 8,
+        "papers": 0,
+        "github": 6,
+        "industry": 6
+      },
+      "route": "/hot/2026-09-26/"
+    },
+    {
+      "date": "2026-09-27",
+      "summary": "• [Product Release] Xiaomi MiMo released MiMo-V2.6-Flash-MOPD — This product release surfaced across 1 independent source(s).\n• [Product Release] DeepSeek Sharpens Its Reasoning: DeepSeek-R1, an affordable rival to OpenAI’s o1 — This product release surfaced across 1 independent source(s).\n• [Product Release] Google tests buying from Walmart-owned Flipkart through Gemini and AI Mode in India — This product release surfaced across 1 independent source(s).",
+      "featured_topics": 3,
+      "source_items": 22,
+      "topic_summary": 1,
+      "source_section_counts": {
+        "official": 1,
+        "market-signals": 1,
+        "analysis": 8,
+        "papers": 0,
+        "github": 6,
+        "industry": 6
+      },
+      "route": "/hot/2026-09-27/"
+    },
+    {
+      "date": "2026-09-28",
+      "summary": "• [Product Release] Engram is a sampler that turns broken AI hallucinations into music — This product release surfaced across 1 independent source(s).\n• [Product Release] Show HN: TinyAIArena watch AI agents battle it out — This product release surfaced across 1 independent source(s).\n• [Industry Update] 量子AI创业来了一支“清华梦之队”：10亿估值，用量子改造大模型底层 — This industry move surfaced across 1 independent source(s).",
+      "featured_topics": 3,
+      "source_items": 22,
+      "topic_summary": 1,
+      "source_section_counts": {
+        "official": 1,
+        "market-signals": 1,
+        "analysis": 8,
+        "papers": 0,
+        "github": 6,
+        "industry": 6
+      },
+      "route": "/hot/2026-09-28/"
+    },
+    {
+      "date": "2026-09-29",
+      "summary": "• [Product Release] 4 min read Microsoft Copilot gets its biggest overhaul yet — This product release surfaced across 1 independent source(s).\n• [Market Signal] Peak XV ups Surge seed investment ceiling to $5M, unveils 18-startup cohort — This funding surfaced across 1 independent source(s).\n• [Industry Update] Behind Project Suncatcher, our moonshot to put AI in space (Google blog) — This industry move surfaced across 1 independent source(s).",
+      "featured_topics": 3,
+      "source_items": 35,
+      "topic_summary": 3,
+      "source_section_counts": {
+        "official": 10,
+        "market-signals": 3,
+        "analysis": 8,
+        "papers": 2,
+        "github": 6,
+        "industry": 6
+      },
+      "route": "/hot/2026-09-29/"
     }
   ]
 }

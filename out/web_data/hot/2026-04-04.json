@@ -1,1 +1,1772 @@
-{"schema_version": 1, "meta": {"date": "2026-04-04", "month": "2026-04", "year": "2026", "generated_at": "2026-04-08T12:02:06.476926+00:00", "mode": "heuristic", "summary": "• [Product Release] openedclaude/claude-reviews-claude — This product release surfaced across 1 independent source(s).\n• [Tooling] Windy3f3f3f3f/how-claude-code-works — This tooling surfaced across 1 independent source(s).\n• [Market Signal] OpenAI takes on another \"side quest,\" buys tech-focused talk show TBPN — This acquisition surfaced across 1 independent source(s).\n• [Tooling] OpenClaw gives users yet another reason to be freaked out about security — This tooling surfaced across 1 independent source(s).\n• [Industry Update] Working to advance the nuclear renaissance — This other surfaced across 1 independent source(s).", "previous_date": "2026-04-03", "next_date": null, "paper_routes": {"home": "../../", "day": null, "month": "../../archive/2026-04/", "year": "../../archive/2026/"}, "counts": {"featured_topics": 5, "topic_summary": 0, "category_radar": 6, "long_tail": 2, "paper_spotlight": 0, "x_buzz": 5, "watchlist": 3, "source_items": 16}, "summary_zh": "• [产品发布] openedclaude/claude-reviews-claude —— 该产品发布出现在 1 个独立来源中。\n• [工具] Windy3f3f3f3f/how-claude-code-works —— 该工具出现在 1 个独立来源中。\n• [市场信号] OpenAI 开启又一个“支线任务”，收购科技类谈话节目 TBPN —— 该收购出现在 1 个独立来源中。\n• [工具] OpenClaw 让用户又多了一个对安全问题感到不安的理由 —— 该工具出现在 1 个独立来源中。\n• [行业更新] 致力于推动核能复兴 —— 该其他内容出现在 1 个独立来源中。"}, "totals": {"raw_items": 31, "enriched_items": 31, "stories": 24, "featured": 5, "watchlist": 3, "category_topics": 6, "long_tail_topics": 2, "paper_spotlight_items": 0}, "costs": {"prompt": 0.0, "completion": 0.0, "total": 0.0}, "usage": {"llm": {"provider": "OpenAI", "billing_model": "disabled", "screen_model": "gpt-5.4", "summary_model": "gpt-5.4", "requests": 0, "prompt_tokens": 0, "completion_tokens": 0, "total_tokens": 0, "prompt_cost": 0.0, "completion_cost": 0.0, "total_cost": 0.0}, "external": {"local_papers": {"provider": "Local cache", "billing_model": "local", "requests": 0, "items": 0, "estimated_cost": 0.0, "cache_hit": false}, "hf_papers": {"provider": "Hugging Face", "billing_model": "free", "requests": 1, "items": 12, "estimated_cost": 0.0, "cache_hit": false}, "ainews": {"provider": "AINews RSS", "billing_model": "free", "requests": 1, "items": 13, "estimated_cost": 0.0, "cache_hit": false}, "official_blogs": {"provider": "Official blogs", "billing_model": "free", "requests": 31, "items": 60, "estimated_cost": 0.0, "cache_hit": false}, "roundup_sites": {"provider": "Roundup sites", "billing_model": "free", "requests": 8, "items": 13, "estimated_cost": 0.0, "cache_hit": false}, "analysis_feeds": {"provider": "Analysis RSS feeds", "billing_model": "free", "requests": 14, "items": 15, "estimated_cost": 0.0, "cache_hit": false}, "reddit": {"provider": "Reddit JSON API", "billing_model": "free", "requests": 3, "items": 15, "estimated_cost": 0.0, "cache_hit": false}, "x_ainews_twitter": {"provider": "AINews Twitter recap", "billing_model": "free", "requests": 1, "items": 5, "estimated_cost": 0.0, "cache_hit": false}, "x_paperpulse": {"provider": "PaperPulse", "billing_model": "free", "requests": 1, "items": 0, "estimated_cost": 0.0, "cache_hit": false}, "x_official": {"provider": "X API", "billing_model": "quota", "requests": 0, "items": 0, "estimated_cost": 0.0, "cache_hit": false}, "github_trend": {"provider": "GitHub API", "billing_model": "free", "requests": 2, "items": 15, "estimated_cost": 0.0, "cache_hit": false}, "hn_discussion": {"provider": "Hacker News API", "billing_model": "free", "requests": 6, "items": 4, "estimated_cost": 0.0, "cache_hit": false}}, "summary": {"external_requests": 68, "x_requests": 2, "estimated_external_cost": 0.0}}, "source_stats": {"local_papers": 0, "hf_papers": 12, "ainews": 13, "official_blogs": 60, "roundup_sites": 13, "analysis_feeds": 15, "reddit": 15, "x_ainews_twitter": 5, "x_paperpulse": 0, "x_official": 0, "github_trend": 15, "hn_discussion": 4}, "source_section_counts": {"official": 0, "market-signals": 0, "analysis": 7, "papers": 0, "github": 6, "industry": 3}, "source_sections": [{"slug": "official", "label": "Official Updates", "description": "Product, research, and platform updates from official vendor or lab channels.", "count": 0, "section_score": -1.0, "items": [], "label_zh": "官方更新", "description_zh": "来自官方厂商或实验室渠道的产品、研究和平台更新。"}, {"slug": "market-signals", "label": "Market Signals", "description": "Funding rounds, acquisitions, valuations, and strategic moves in the AI industry.", "count": 0, "section_score": -1.0, "items": [], "label_zh": "市场信号", "description_zh": "AI 行业的融资轮次、收购、估值和战略动向。"}, {"slug": "analysis", "label": "Expert Analysis", "description": "Long-form expert analysis and research explainers with substantive depth.", "count": 7, "section_score": 10.491, "items": [{"id": "analysis_arstechnica_ai-b608ce56f87d", "title": "OpenAI takes on another \"side quest,\" buys tech-focused talk show TBPN", "summary_short": "OpenAI says program will remain in Los Angeles and will be editorially independent", "url": "https://arstechnica.com/ai/2026/04/openai-takes-on-another-side-quest-buys-tech-focused-talk-show-tbpn", "canonical_url": "https://arstechnica.com/ai/2026/04/openai-takes-on-another-side-quest-buys-tech-focused-talk-show-tbpn", "source_id": "analysis_arstechnica_ai", "source_name": "Ars Technica AI", "source_role": "editorial_depth", "source_type": "blog_analysis", "source_family": "analysis", "published_at": "Fri, 03 Apr 2026 13:35:13 +0000", "tags": ["analysis", "deep-read"], "authors": [], "signals": {"activity": 0, "github_stars": 0, "hn_score": 0, "upvotes": 0, "daily_score": 0}, "signal_score": 6.868, "topic_refs": [{"topic_id": "5bac535b26cf", "slug": "openai-takes-on-another-side-quest-buys-tech-focused-talk-show-tbpn", "headline": "OpenAI takes on another \"side quest,\" buys tech-focused talk show TBPN", "daily_route": "/hot/2026-04-04/topic/openai-takes-on-another-side-quest-buys-tech-focused-talk-show-tbpn/"}], "spotlight_kinds": [], "spotlight_primary_kind": "", "spotlight_primary_label": "", "spotlight_comment": "", "title_zh": "OpenAI 又接了一个“支线任务”，收购科技类脱口秀 TBPN", "summary_short_zh": "OpenAI 表示该节目将继续留在洛杉矶，并保持编辑独立性", "spotlight_comment_zh": ""}, {"id": "analysis_arstechnica_ai-e8247e8a0372", "title": "OpenClaw gives users yet another reason to be freaked out about security", "summary_short": "The viral AI agentic tool let attackers silently gain admin unauthenticated access", "url": "https://arstechnica.com/security/2026/04/heres-why-its-prudent-for-openclaw-users-to-assume-compromise", "canonical_url": "https://arstechnica.com/security/2026/04/heres-why-its-prudent-for-openclaw-users-to-assume-compromise", "source_id": "analysis_arstechnica_ai", "source_name": "Ars Technica AI", "source_role": "editorial_depth", "source_type": "blog_analysis", "source_family": "analysis", "published_at": "Fri, 03 Apr 2026 20:30:15 +0000", "tags": ["analysis", "deep-read"], "authors": [], "signals": {"activity": 0, "github_stars": 0, "hn_score": 0, "upvotes": 0, "daily_score": 0}, "signal_score": 6.227, "topic_refs": [{"topic_id": "50c5e7c3b348", "slug": "openclaw-gives-users-yet-another-reason-to-be-freaked-out-about-security", "headline": "OpenClaw gives users yet another reason to be freaked out about security", "daily_route": "/hot/2026-04-04/topic/openclaw-gives-users-yet-another-reason-to-be-freaked-out-about-security/"}], "spotlight_kinds": [], "spotlight_primary_kind": "", "spotlight_primary_label": "", "spotlight_comment": "", "title_zh": "OpenClaw 又给了用户一个对安全问题感到不安的理由", "summary_short_zh": "这款爆火的 AI agent 工具让攻击者能够在未认证情况下静默获取管理员访问权限", "spotlight_comment_zh": ""}, {"id": "analysis_mit_ai_news-50cb47c2127c", "title": "Working to advance the nuclear renaissance", "summary_short": "Dean Price, assistant professor in the Department of Nuclear Science and Engineering, sees a bright future for nuclear power, and believes AI can help us realize that vision", "url": "https://news.mit.edu/2026/working-to-advance-nuclear-renaissance-dean-price-0403", "canonical_url": "https://news.mit.edu/2026/working-to-advance-nuclear-renaissance-dean-price-0403", "source_id": "analysis_mit_ai_news", "source_name": "MIT News AI", "source_role": "editorial_depth", "source_type": "blog_analysis", "source_family": "analysis", "published_at": "Fri, 03 Apr 2026 16:55:00 -0400", "tags": ["analysis", "deep-read"], "authors": [], "signals": {"activity": 0, "github_stars": 0, "hn_score": 0, "upvotes": 0, "daily_score": 0}, "signal_score": 5.73, "topic_refs": [{"topic_id": "809355c90764", "slug": "working-to-advance-the-nuclear-renaissance", "headline": "Working to advance the nuclear renaissance", "daily_route": "/hot/2026-04-04/topic/working-to-advance-the-nuclear-renaissance/"}], "spotlight_kinds": [], "spotlight_primary_kind": "", "spotlight_primary_label": "", "spotlight_comment": "", "title_zh": "致力于推动核能复兴", "summary_short_zh": "核科学与工程系助理教授 Dean Price 看好核电的光明前景，并相信 AI 能帮助我们实现这一愿景", "spotlight_comment_zh": ""}, {"id": "analysis_arstechnica_ai-b4c88914d562", "title": "Trump ignores biggest reasons his AI data center buildout is failing", "summary_short": "Nearly 50% of data center projects delayed as China holds key to power infrastructure", "url": "https://arstechnica.com/tech-policy/2026/04/sad-trumps-ai-data-center-push-is-failing-blame-his-own-tariffs", "canonical_url": "https://arstechnica.com/tech-policy/2026/04/sad-trumps-ai-data-center-push-is-failing-blame-his-own-tariffs", "source_id": "analysis_arstechnica_ai", "source_name": "Ars Technica AI", "source_role": "editorial_depth", "source_type": "blog_analysis", "source_family": "analysis", "published_at": "Fri, 03 Apr 2026 20:43:14 +0000", "tags": ["analysis", "deep-read"], "authors": [], "signals": {"activity": 0, "github_stars": 0, "hn_score": 0, "upvotes": 0, "daily_score": 0}, "signal_score": 4.598, "topic_refs": [{"topic_id": "e4739ee799cf", "slug": "trump-ignores-biggest-reasons-his-ai-data-center-buildout-is-failing", "headline": "Trump ignores biggest reasons his AI data center buildout is failing", "daily_route": "/hot/2026-04-04/topic/trump-ignores-biggest-reasons-his-ai-data-center-buildout-is-failing/"}], "spotlight_kinds": [], "spotlight_primary_kind": "", "spotlight_primary_label": "", "spotlight_comment": "", "title_zh": "特朗普无视其 AI 数据中心建设失败的最大原因", "summary_short_zh": "近 50% 的数据中心项目被推迟，而中国掌握着电力基础设施的关键", "spotlight_comment_zh": ""}, {"id": "hn_discussion-b257cab6ff93", "title": "\"Cognitive surrender\" leads AI users to abandon logical thinking, research finds", "summary_short": "", "url": "https://arstechnica.com/ai/2026/04/research-finds-ai-users-scarily-willing-to-surrender-their-cognition-to-llms", "canonical_url": "https://arstechnica.com/ai/2026/04/research-finds-ai-users-scarily-willing-to-surrender-their-cognition-to-llms", "source_id": "hn_discussion", "source_name": "Hacker News", "source_role": "hn_discussion", "source_type": "discussion", "source_family": "analysis", "published_at": "2026-04-03T21:26:13Z", "tags": [], "authors": ["Bender"], "signals": {"activity": 0, "github_stars": 0, "hn_score": 99, "upvotes": 0, "daily_score": 0}, "signal_score": 4.341, "topic_refs": [{"topic_id": "f8d67ec78239", "slug": "cognitive-surrender-leads-ai-users-to-abandon-logical-thinking-research-finds", "headline": "\"Cognitive surrender\" leads AI users to abandon logical thinking, research finds", "daily_route": "/hot/2026-04-04/topic/cognitive-surrender-leads-ai-users-to-abandon-logical-thinking-research-finds/"}], "spotlight_kinds": [], "spotlight_primary_kind": "", "spotlight_primary_label": "", "spotlight_comment": "", "title_zh": "研究发现，“认知投降”会导致 AI 用户放弃逻辑思考", "summary_short_zh": "", "spotlight_comment_zh": ""}, {"id": "analysis_simon_willison-1b0fb1a3c39d", "title": "The cognitive impact of coding agents", "summary_short": "<p>A fun thing about <a href=\" a podcast</a> with a professional like Lenny Rachitsky is that his team know how to slice the resulting video up into TikTok-sized short form vertical videos.", "url": "https://simonwillison.net/2026/Apr/3/cognitive-cost", "canonical_url": "https://simonwillison.net/2026/Apr/3/cognitive-cost", "source_id": "analysis_simon_willison", "source_name": "Simon Willison's Blog", "source_role": "editorial_depth", "source_type": "blog_analysis", "source_family": "analysis", "published_at": "2026-04-03T23:57:04+00:00", "tags": ["analysis", "deep-read"], "authors": [], "signals": {"activity": 0, "github_stars": 0, "hn_score": 0, "upvotes": 0, "daily_score": 0}, "signal_score": 4.042, "topic_refs": [{"topic_id": "6a87e33e40e4", "slug": "the-cognitive-impact-of-coding-agents", "headline": "The cognitive impact of coding agents", "daily_route": "/hot/2026-04-04/topic/the-cognitive-impact-of-coding-agents/"}], "spotlight_kinds": [], "spotlight_primary_kind": "", "spotlight_primary_label": "", "spotlight_comment": "", "title_zh": "编程代理的认知影响", "summary_short_zh": "<p>和像 Lenny Rachitsky 这样的专业人士一起做 <a href=\" 一档播客</a> 的有趣之处在于，他的团队知道如何把生成的视频切成适合 TikTok 的短篇竖屏视频。", "spotlight_comment_zh": ""}, {"id": "analysis_simon_willison-9d44563f9476", "title": "Vulnerability Research Is Cooked", "summary_short": "<p><strong><a href=\" Research Is Cooked</a></strong></p> Thomas Ptacek's take on the sudden and enormous impact the latest frontier models are having on the field of vulnerability research.</p> <blockquote> <p>Within the next few months, coding agents will drastically alter both the practice and", "url": "https://simonwillison.net/2026/Apr/3/vulnerability-research-is-cooked", "canonical_url": "https://simonwillison.net/2026/Apr/3/vulnerability-research-is-cooked", "source_id": "analysis_simon_willison", "source_name": "Simon Willison's Blog", "source_role": "editorial_depth", "source_type": "blog_analysis", "source_family": "analysis", "published_at": "2026-04-03T23:59:08+00:00", "tags": ["analysis", "deep-read"], "authors": [], "signals": {"activity": 0, "github_stars": 0, "hn_score": 0, "upvotes": 0, "daily_score": 0}, "signal_score": 3.883, "topic_refs": [{"topic_id": "ee1ea5e74e6c", "slug": "vulnerability-research-is-cooked", "headline": "Vulnerability Research Is Cooked", "daily_route": "/hot/2026-04-04/topic/vulnerability-research-is-cooked/"}], "spotlight_kinds": [], "spotlight_primary_kind": "", "spotlight_primary_label": "", "spotlight_comment": "", "title_zh": "漏洞研究完了", "summary_short_zh": "<p><strong><a href=\" 漏洞研究完了</a></strong></p> Thomas Ptacek 对最新前沿模型正在给漏洞研究领域带来的突然且巨大的影响的看法。</p> <blockquote> <p>在接下来的几个月里，编程代理将彻底改变漏洞研究的实践以及", "spotlight_comment_zh": ""}], "label_zh": "专家分析", "description_zh": "有实质深度的长篇专家分析和研究解读。"}, {"slug": "papers", "label": "Research Papers", "description": "Research papers and paper-trending signals tied to the current day.", "count": 0, "section_score": -1.0, "items": [], "label_zh": "研究论文", "description_zh": "与当日相关的研究论文及论文热度信号。"}, {"slug": "github", "label": "GitHub / Tools", "description": "Repositories, tooling launches, and builder momentum around practical AI systems.", "count": 6, "section_score": 7.374, "items": [{"id": "github_trend-846f7a514e74", "title": "Kuberwastaken/claurst", "summary_short": "Your favorite Terminal Coding Agent, now in Rust", "url": "https://github.com/Kuberwastaken/claurst", "canonical_url": "https://github.com/Kuberwastaken/claurst", "source_id": "github_trend", "source_name": "GitHub Trending Repos", "source_role": "github_trend", "source_type": "repository", "source_family": "github", "published_at": "2026-03-31T09:23:58Z", "tags": [], "authors": ["Kuberwastaken"], "signals": {"activity": 0, "github_stars": 8730, "hn_score": 0, "upvotes": 0, "daily_score": 0}, "signal_score": 7.726, "topic_refs": [{"topic_id": "af44265a1285", "slug": "kuberwastaken-claurst", "headline": "Kuberwastaken/claurst", "daily_route": "/hot/2026-04-04/topic/kuberwastaken-claurst/"}], "spotlight_kinds": [], "spotlight_primary_kind": "", "spotlight_primary_label": "", "spotlight_comment": "", "title_zh": "Kuberwastaken/claurst", "summary_short_zh": "你最喜欢的终端编程代理，现在用 Rust 编写", "spotlight_comment_zh": ""}, {"id": "github_trend-54d79fa24a69", "title": "milla-jovovich/mempalace", "summary_short": "The highest-scoring AI memory system ever benchmarked. And it's free", "url": "https://github.com/milla-jovovich/mempalace", "canonical_url": "https://github.com/milla-jovovich/mempalace", "source_id": "github_trend", "source_name": "GitHub Trending Repos", "source_role": "github_trend", "source_type": "repository", "source_family": "github", "published_at": "2026-04-05T01:12:07Z", "tags": ["ai", "chromadb", "llm", "mcp", "memory", "python"], "authors": ["milla-jovovich"], "signals": {"activity": 0, "github_stars": 22982, "hn_score": 0, "upvotes": 0, "daily_score": 0}, "signal_score": 3.35, "topic_refs": [], "spotlight_kinds": [], "spotlight_primary_kind": "", "spotlight_primary_label": "", "spotlight_comment": "", "title_zh": "milla-jovovich/mempalace", "summary_short_zh": "基准测试中得分最高的 AI 记忆系统。而且免费", "spotlight_comment_zh": ""}, {"id": "github_trend-3fa1090af0f1", "title": "JuliusBrussee/caveman", "summary_short": "🪨 why use many token when few token do trick — Claude Code skill that cuts 65% of tokens by talking like caveman", "url": "https://github.com/JuliusBrussee/caveman", "canonical_url": "https://github.com/JuliusBrussee/caveman", "source_id": "github_trend", "source_name": "GitHub Trending Repos", "source_role": "github_trend", "source_type": "repository", "source_family": "github", "published_at": "2026-04-04T10:03:00Z", "tags": ["ai", "anthropic", "caveman", "claude", "claude-code", "llm", "meme", "prompt-engineering", "skill", "tokens"], "authors": ["JuliusBrussee"], "signals": {"activity": 0, "github_stars": 6787, "hn_score": 0, "upvotes": 0, "daily_score": 0}, "signal_score": 3.35, "topic_refs": [], "spotlight_kinds": [], "spotlight_primary_kind": "", "spotlight_primary_label": "", "spotlight_comment": "", "title_zh": "JuliusBrussee/caveman", "summary_short_zh": "🪨 能少用 token 就别多用——Claude Code 技能，用穴居人说话方式减少 65% token", "spotlight_comment_zh": ""}, {"id": "github_trend-351e2aeb4776", "title": "sooryathejas/METATRON", "summary_short": "AI-powered penetration testing assistant using local LLM on linux (Parrot OS", "url": "https://github.com/sooryathejas/METATRON", "canonical_url": "https://github.com/sooryathejas/METATRON", "source_id": "github_trend", "source_name": "GitHub Trending Repos", "source_role": "github_trend", "source_type": "repository", "source_family": "github", "published_at": "2026-04-02T06:06:43Z", "tags": [], "authors": ["sooryathejas"], "signals": {"activity": 0, "github_stars": 1803, "hn_score": 0, "upvotes": 0, "daily_score": 0}, "signal_score": 3.35, "topic_refs": [], "spotlight_kinds": [], "spotlight_primary_kind": "", "spotlight_primary_label": "", "spotlight_comment": "", "title_zh": "sooryathejas/METATRON", "summary_short_zh": "在 Linux（Parrot OS）上使用本地 LLM 的 AI 驱动渗透测试助手", "spotlight_comment_zh": ""}, {"id": "github_trend-a975c4c65b40", "title": "HKUDS/OpenHarness", "summary_short": "\"OpenHarness: Open Agent Harness\"", "url": "https://github.com/HKUDS/OpenHarness", "canonical_url": "https://github.com/HKUDS/OpenHarness", "source_id": "github_trend", "source_name": "GitHub Trending Repos", "source_role": "github_trend", "source_type": "repository", "source_family": "github", "published_at": "2026-04-01T15:37:13Z", "tags": [], "authors": ["HKUDS"], "signals": {"activity": 0, "github_stars": 7533, "hn_score": 0, "upvotes": 0, "daily_score": 0}, "signal_score": 3.35, "topic_refs": [], "spotlight_kinds": [], "spotlight_primary_kind": "", "spotlight_primary_label": "", "spotlight_comment": "", "title_zh": "HKUDS/OpenHarness", "summary_short_zh": "“OpenHarness：开放式 Agent Harness”", "spotlight_comment_zh": ""}, {"id": "github_trend-7a41c4bc1293", "title": "JackChen-me/open-multi-agent", "summary_short": "TypeScript multi-agent framework — one runTeam() call from goal to result. Auto task decomposition, parallel execution. 3 dependencies, deploys anywhere Node.js runs", "url": "https://github.com/JackChen-me/open-multi-agent", "canonical_url": "https://github.com/JackChen-me/open-multi-agent", "source_id": "github_trend", "source_name": "GitHub Trending Repos", "source_role": "github_trend", "source_type": "repository", "source_family": "github", "published_at": "2026-03-31T19:07:34Z", "tags": ["agent-framework", "ai-agents", "anthropic", "claude", "gemma4", "llm", "model-agnostic", "multi-agent", "nodejs", "ollama", "openai", "orchestration", "structured-output", "task-scheduling", "tool-use", "typescript"], "authors": ["JackChen-me"], "signals": {"activity": 0, "github_stars": 5374, "hn_score": 0, "upvotes": 0, "daily_score": 0}, "signal_score": 3.35, "topic_refs": [], "spotlight_kinds": [], "spotlight_primary_kind": "", "spotlight_primary_label": "", "spotlight_comment": "", "title_zh": "JackChen-me/open-multi-agent", "summary_short_zh": "TypeScript 多智能体框架——只需一次 runTeam() 调用，即可从目标到结果。自动任务拆解、并行执行。仅 3 个依赖，可部署于任何支持 Node.js 的环境", "spotlight_comment_zh": ""}], "label_zh": "GitHub / 工具", "description_zh": "围绕实用 AI 系统的代码仓库、工具发布和开发者势头。"}, {"slug": "industry", "label": "Industry News", "description": "Curated industry coverage from newsletters, blogs, and community sources with substance.", "count": 3, "section_score": 6.842, "items": [{"id": "ainews-49666235df4a", "title": "Gemma 4 and Qwen3.5 on shared benchmarks", "summary_short": "The image provides a comparative analysis of AI models, specifically Qwen3.5-27B , Gemma 4 31B , Qwen3.5-35B-A3B , and Gemma 4 26B-A4B , across various performance benchmarks. These benchmarks include categories like Knowledge & Reasoning, Coding, Agentic & Tools, and Frontier Difficulty.", "url": "https://www.reddit.com/r/LocalLLaMA/comments/1saoyj7/gemma_4_and_qwen35_on_shared_benchmarks", "canonical_url": "https://www.reddit.com/r/LocalLLaMA/comments/1saoyj7/gemma_4_and_qwen35_on_shared_benchmarks", "source_id": "ainews", "source_name": "AINews", "source_role": "community_heat", "source_type": "roundup", "source_family": "industry", "published_at": "Fri, 03 Apr 2026 05:44:39 GMT", "tags": ["community-roundup", "google", "huggingface", "intel", "ollama", "unsloth", "gemma-4", "fchollet", "demishassabis", "clementdelangue", "quixiai", "googlegemma", "ggerganov", "osanseviero", "maartengr", "basecampbernie", "prince_canuma", "measure_plan", "kimmonismus", "anemll", "arena", "stochasticchasm", "reach_vb", "zeneca", "everlier", "erick_lindberg_", "anomalistg", "reasoning", "agentic-workflows", "multimodality", "on-device-ai", "local-inference", "model-benchmarking", "moe", "vision", "audio-processing", "memory-optimization", "open-source", "model-performance"], "authors": [], "signals": {"activity": 1223, "github_stars": 0, "hn_score": 0, "upvotes": 0, "daily_score": 0}, "signal_score": 6.456, "topic_refs": [{"topic_id": "097790176293", "slug": "gemma-4-and-qwen3-5-on-shared-benchmarks", "headline": "Gemma 4 and Qwen3.5 on shared benchmarks", "daily_route": "/hot/2026-04-04/topic/gemma-4-and-qwen3-5-on-shared-benchmarks/"}], "spotlight_kinds": [], "spotlight_primary_kind": "", "spotlight_primary_label": "", "spotlight_comment": "", "title_zh": "Gemma 4 与 Qwen3.5 在统一基准上的表现", "summary_short_zh": "该图片对多个 AI 模型进行了对比分析，具体包括 Qwen3.5-27B、Gemma 4 31B、Qwen3.5-35B-A3B 和 Gemma 4 26B-A4B，在多项性能基准上的表现。这些基准涵盖知识与推理、编程、Agentic 与工具，以及前沿难度等类别。", "spotlight_comment_zh": ""}, {"id": "ainews_twitter-7adbb99e810e", "title": "Inference infrastructure and real deployments got credible examples", "summary_short": "Baseten and OpenEvidence both claimed very large-scale production use in clinical settings, with OpenEvidence saying over 40% of U.S. physicians rely on it and Baseten powers inference for that workload ( OpenEvidence , Baseten ).", "url": "https://x.com/vllm_project/status/2039870472092049458", "canonical_url": "https://x.com/vllm_project/status/2039870472092049458", "source_id": "ainews_twitter", "source_name": "AINews AI Twitter Recap", "source_role": "community_heat", "source_type": "roundup", "source_family": "industry", "published_at": "Fri, 03 Apr 2026 05:44:39 GMT", "tags": ["ai-twitter-recap"], "authors": [], "signals": {"activity": 80, "github_stars": 0, "hn_score": 0, "upvotes": 0, "daily_score": 0}, "signal_score": 3.654, "topic_refs": [{"topic_id": "5b9d0420e7d5", "slug": "inference-infrastructure-and-real-deployments-got-credible-examples", "headline": "Inference infrastructure and real deployments got credible examples", "daily_route": "/hot/2026-04-04/topic/inference-infrastructure-and-real-deployments-got-credible-examples/"}], "spotlight_kinds": [], "spotlight_primary_kind": "", "spotlight_primary_label": "", "spotlight_comment": "", "title_zh": "推理基础设施和真实部署已有可信案例", "summary_short_zh": "Baseten 和 OpenEvidence 都声称已在临床场景中实现超大规模生产使用，其中 OpenEvidence 表示美国超过 40% 的医生依赖它，而 Baseten 为该工作负载提供推理支持（OpenEvidence、Baseten）。", "spotlight_comment_zh": ""}, {"id": "ainews-98dd81994c26", "title": "The release of Gemma-4 is significant for its seamless integration with Unsloth Studio, providing a streamlined environment for developers", "summary_short": "All GGUFs related to Gemma-4 can be accessed on Hugging Face , offering a comprehensive resource for those looking to implement or experiment with the model", "url": "https://huggingface.co/collections/unsloth/gemma-4", "canonical_url": "https://huggingface.co/collections/unsloth/gemma-4", "source_id": "ainews", "source_name": "AINews", "source_role": "community_heat", "source_type": "roundup", "source_family": "industry", "published_at": "Fri, 03 Apr 2026 05:44:39 GMT", "tags": ["community-roundup", "google", "huggingface", "intel", "ollama", "unsloth", "gemma-4", "fchollet", "demishassabis", "clementdelangue", "quixiai", "googlegemma", "ggerganov", "osanseviero", "maartengr", "basecampbernie", "prince_canuma", "measure_plan", "kimmonismus", "anemll", "arena", "stochasticchasm", "reach_vb", "zeneca", "everlier", "erick_lindberg_", "anomalistg", "reasoning", "agentic-workflows", "multimodality", "on-device-ai", "local-inference", "model-benchmarking", "moe", "vision", "audio-processing", "memory-optimization", "open-source", "model-performance"], "authors": [], "signals": {"activity": 0, "github_stars": 0, "hn_score": 0, "upvotes": 0, "daily_score": 0}, "signal_score": 3.171, "topic_refs": [{"topic_id": "9da9c26f07c4", "slug": "the-release-of-gemma-4-is-significant-for-its-seamless-integration-with-unsloth-studio-providing-a-streamlined-environment-for-developers", "headline": "The release of Gemma-4 is significant for its seamless integration with Unsloth Studio, providing a streamlined environment for developers", "daily_route": "/hot/2026-04-04/topic/the-release-of-gemma-4-is-significant-for-its-seamless-integration-with-unsloth-studio-providing-a-streamlined-environment-for-developers/"}], "spotlight_kinds": [], "spotlight_primary_kind": "", "spotlight_primary_label": "", "spotlight_comment": "", "title_zh": "Gemma-4 的发布意义重大，因为它与 Unsloth Studio 无缝集成，为开发者提供了更流畅的开发环境", "summary_short_zh": "所有与 Gemma-4 相关的 GGUF 都可在 Hugging Face 上获取，为希望实现或试验该模型的人提供了全面资源", "spotlight_comment_zh": ""}], "label_zh": "行业新闻", "description_zh": "精选自新闻通讯、博客和社区来源的行业报道，内容扎实。"}], "paper_spotlight": [], "topic_summary": [], "featured_topics": [{"topic_id": "fb266051a6ba", "slug": "openedclaude-claude-reviews-claude", "headline": "openedclaude/claude-reviews-claude", "category": "Product Release", "summary_short": "Claude reads its own source code — 17-chapter architectural deep-dive into Claude Code v2.1.88. EN/ZH bilingual", "why_it_matters": "This product release surfaced across 1 independent source(s).", "key_takeaways": ["Claude reads its own source code — 17-chapter architectural deep-dive into Claude Code v2.1.88. EN/ZH bilingual."], "scores": {"final": 10.0, "quality": 9.0, "heat": 3.0, "importance": 6.0, "occurrence": 2.95, "display_priority": 7.454, "confidence": 5.46}, "source_tier": "community", "source_names": ["GitHub Trending Repos"], "source_roles": ["github_trend"], "source_types": ["repository"], "llm_status": "featured", "evidence": [{"title": "openedclaude/claude-reviews-claude", "url": "https://github.com/openedclaude/claude-reviews-claude", "source_name": "GitHub Trending Repos", "published_at": "2026-03-31T12:58:46Z", "title_zh": "openedclaude/claude-reviews-claude"}], "route": "/hot/2026-04-04/topic/openedclaude-claude-reviews-claude/", "headline_zh": "openedclaude/claude-reviews-claude", "summary_short_zh": "Claude 阅读自己的源代码——对 Claude Code v2.1.88 的 17 章架构深度解析，中英双语", "why_it_matters_zh": "该产品发布出现在 1 个独立来源中。", "category_zh": "产品发布", "key_takeaways_zh": ["Claude 阅读自己的源代码——对 Claude Code v2.1.88 的 17 章架构深度解析，中英双语。"]}, {"topic_id": "1466d0b2e801", "slug": "windy3f3f3f3f-how-claude-code-works", "headline": "Windy3f3f3f3f/how-claude-code-works", "category": "Tooling", "summary_short": "Deep dive into Claude Code internals — architecture, agent loop, context engineering, and more. / 深入解析 Claude Code 源码：架构、Agent 循环、上下文工程、工具系统等", "why_it_matters": "This tooling surfaced across 1 independent source(s).", "key_takeaways": ["Deep dive into Claude Code internals — architecture, agent loop, context engineering, and more. / 深入解析 Claude Code 源码：架构、Agent 循环、上下文工程、工具系统等", "🔍 Claude Code 开源了 50 万行代码，读不动？用 ~3000 行 TypeScript 从零复现核心架构，11 章分步教程带你理解 coding agent 精髓。Build your own Claude Code from scratch."], "scores": {"final": 9.647, "quality": 9.0, "heat": 4.0, "importance": 6.0, "occurrence": 3.4, "display_priority": 7.463, "confidence": 5.354}, "source_tier": "community", "source_names": ["GitHub Trending Repos"], "source_roles": ["github_trend"], "source_types": ["repository"], "llm_status": "featured", "evidence": [{"title": "Windy3f3f3f3f/how-claude-code-works", "url": "https://github.com/Windy3f3f3f3f/how-claude-code-works", "source_name": "GitHub Trending Repos", "published_at": "2026-03-31T12:25:40Z", "title_zh": "Windy3f3f3f3f/how-claude-code-works"}, {"title": "Windy3f3f3f3f/claude-code-from-scratch", "url": "https://github.com/Windy3f3f3f3f/claude-code-from-scratch", "source_name": "GitHub Trending Repos", "published_at": "2026-03-31T12:26:06Z", "title_zh": "Windy3f3f3f3f/claude-code-from-scratch"}], "route": "/hot/2026-04-04/topic/windy3f3f3f3f-how-claude-code-works/", "headline_zh": "Windy3f3f3f3f/how-claude-code-works", "summary_short_zh": "深入解析 Claude Code 内部机制——架构、Agent 循环、上下文工程等。/ 深入解析 Claude Code 源码：架构、Agent 循环、上下文工程、工具系统等", "why_it_matters_zh": "该工具出现在 1 个独立来源中。", "category_zh": "工具", "key_takeaways_zh": ["深入解析 Claude Code 内部机制——架构、Agent 循环、上下文工程等。/ 深入解析 Claude Code 源码：架构、Agent 循环、上下文工程、工具系统等", "🔍 Claude Code 开源了 50 万行代码，读不动？用约 3000 行 TypeScript 从零复现核心架构，11 章分步教程带你理解 coding agent 精髓。Build your own Claude Code from scratch."]}, {"topic_id": "5bac535b26cf", "slug": "openai-takes-on-another-side-quest-buys-tech-focused-talk-show-tbpn", "headline": "OpenAI takes on another \"side quest,\" buys tech-focused talk show TBPN", "category": "Market Signal", "summary_short": "OpenAI says program will remain in Los Angeles and will be editorially independent", "why_it_matters": "This acquisition surfaced across 1 independent source(s).", "key_takeaways": ["OpenAI says program will remain in Los Angeles and will be editorially independent."], "scores": {"final": 9.5, "quality": 9.0, "heat": 3.0, "importance": 5.0, "occurrence": 2.95, "display_priority": 7.229, "confidence": 5.31}, "source_tier": "trusted_analysis", "source_names": ["Ars Technica AI"], "source_roles": ["editorial_depth"], "source_types": ["blog_analysis"], "llm_status": "featured", "evidence": [{"title": "OpenAI takes on another \"side quest,\" buys tech-focused talk show TBPN", "url": "https://arstechnica.com/ai/2026/04/openai-takes-on-another-side-quest-buys-tech-focused-talk-show-tbpn", "source_name": "Ars Technica AI", "published_at": "Fri, 03 Apr 2026 13:35:13 +0000", "title_zh": "OpenAI 又开启了一项“支线任务”，收购科技访谈节目 TBPN"}], "route": "/hot/2026-04-04/topic/openai-takes-on-another-side-quest-buys-tech-focused-talk-show-tbpn/", "headline_zh": "OpenAI 又开启了一项“支线任务”，收购科技访谈节目 TBPN", "summary_short_zh": "OpenAI 表示该节目将继续留在洛杉矶，并保持编辑独立性", "why_it_matters_zh": "该收购出现在 1 个独立来源中。", "category_zh": "市场信号", "key_takeaways_zh": ["OpenAI 表示该节目将继续留在洛杉矶，并保持编辑独立性。"]}, {"topic_id": "50c5e7c3b348", "slug": "openclaw-gives-users-yet-another-reason-to-be-freaked-out-about-security", "headline": "OpenClaw gives users yet another reason to be freaked out about security", "category": "Tooling", "summary_short": "The viral AI agentic tool let attackers silently gain admin unauthenticated access", "why_it_matters": "This tooling surfaced across 1 independent source(s).", "key_takeaways": ["The viral AI agentic tool let attackers silently gain admin unauthenticated access."], "scores": {"final": 5.75, "quality": 5.0, "heat": 3.0, "importance": 5.0, "occurrence": 2.95, "display_priority": 5.542, "confidence": 4.185}, "source_tier": "trusted_analysis", "source_names": ["Ars Technica AI"], "source_roles": ["editorial_depth"], "source_types": ["blog_analysis"], "llm_status": "featured", "evidence": [{"title": "OpenClaw gives users yet another reason to be freaked out about security", "url": "https://arstechnica.com/security/2026/04/heres-why-its-prudent-for-openclaw-users-to-assume-compromise", "source_name": "Ars Technica AI", "published_at": "Fri, 03 Apr 2026 20:30:15 +0000", "title_zh": "OpenClaw 又给了用户一个对安全问题感到不安的理由"}], "route": "/hot/2026-04-04/topic/openclaw-gives-users-yet-another-reason-to-be-freaked-out-about-security/", "headline_zh": "OpenClaw 又给了用户一个对安全问题感到不安的理由", "summary_short_zh": "这款爆红的 AI agent 工具让攻击者能够在未认证情况下静默获取管理员权限", "why_it_matters_zh": "该工具出现在 1 个独立来源中。", "category_zh": "工具", "key_takeaways_zh": ["这款爆红的 AI agent 工具让攻击者能够在未认证情况下静默获取管理员权限。"]}, {"topic_id": "809355c90764", "slug": "working-to-advance-the-nuclear-renaissance", "headline": "Working to advance the nuclear renaissance", "category": "Industry Update", "summary_short": "Dean Price, assistant professor in the Department of Nuclear Science and Engineering, sees a bright future for nuclear power, and believes AI can help us realize that vision", "why_it_matters": "This other surfaced across 1 independent source(s).", "key_takeaways": ["Dean Price, assistant professor in the Department of Nuclear Science and Engineering, sees a bright future for nuclear power, and believes AI can help us realize that vision."], "scores": {"final": 3.667, "quality": 3.0, "heat": 3.0, "importance": 5.0, "occurrence": 2.95, "display_priority": 4.604, "confidence": 3.56}, "source_tier": "trusted_analysis", "source_names": ["MIT News AI"], "source_roles": ["editorial_depth"], "source_types": ["blog_analysis"], "llm_status": "featured", "evidence": [{"title": "Working to advance the nuclear renaissance", "url": "https://news.mit.edu/2026/working-to-advance-nuclear-renaissance-dean-price-0403", "source_name": "MIT News AI", "published_at": "Fri, 03 Apr 2026 16:55:00 -0400", "title_zh": "致力于推动核能复兴"}], "route": "/hot/2026-04-04/topic/working-to-advance-the-nuclear-renaissance/", "headline_zh": "致力于推动核能复兴", "summary_short_zh": "核科学与工程系助理教授 Dean Price 看好核能的光明前景，并认为 AI 能帮助我们实现这一愿景", "why_it_matters_zh": "该其他内容出现在 1 个独立来源中。", "category_zh": "行业动态", "key_takeaways_zh": ["核科学与工程系助理教授 Dean Price 看好核能的光明前景，并认为 AI 能帮助我们实现这一愿景。"]}], "category_sections": [{"category": "Industry Update", "total_candidates": 7, "topics": [{"topic_id": "e4739ee799cf", "slug": "trump-ignores-biggest-reasons-his-ai-data-center-buildout-is-failing", "headline": "Trump ignores biggest reasons his AI data center buildout is failing", "category": "Industry Update", "summary_short": "Nearly 50% of data center projects delayed as China holds key to power infrastructure", "why_it_matters": "This industry move surfaced across 1 independent source(s).", "key_takeaways": [], "scores": {"final": 5.0, "quality": 4.0, "heat": 3.0, "importance": 5.0, "occurrence": 2.95, "display_priority": 4.204, "confidence": 3.96}, "source_tier": "trusted_analysis", "source_names": ["Ars Technica AI"], "source_roles": ["editorial_depth"], "source_types": ["blog_analysis"], "llm_status": "candidate", "evidence": [{"title": "Trump ignores biggest reasons his AI data center buildout is failing", "url": "https://arstechnica.com/tech-policy/2026/04/sad-trumps-ai-data-center-push-is-failing-blame-his-own-tariffs", "source_name": "Ars Technica AI", "published_at": "Fri, 03 Apr 2026 20:43:14 +0000", "title_zh": "Trump 无视其 AI 数据中心建设失败的最大原因"}], "route": "/hot/2026-04-04/topic/trump-ignores-biggest-reasons-his-ai-data-center-buildout-is-failing/", "headline_zh": "Trump 无视其 AI 数据中心建设失败的最大原因", "summary_short_zh": "近 50% 的数据中心项目被推迟，而中国掌握着电力基础设施的关键", "why_it_matters_zh": "这一行业动向出现在 1 个独立来源中。", "category_zh": "行业动态"}, {"topic_id": "5b9d0420e7d5", "slug": "inference-infrastructure-and-real-deployments-got-credible-examples", "headline": "Inference infrastructure and real deployments got credible examples", "category": "Industry Update", "summary_short": "Baseten and OpenEvidence both claimed very large-scale production use in clinical settings, with OpenEvidence saying over 40% of U.S. physicians rely on it and Baseten powers inference for that workload ( OpenEvidence , Baseten ).", "why_it_matters": "This industry move surfaced across 1 independent source(s).", "key_takeaways": [], "scores": {"final": 3.053, "quality": 3.0, "heat": 3.0, "importance": 2.0, "occurrence": 2.95, "display_priority": 3.328, "confidence": 3.376}, "source_tier": "community", "source_names": ["AINews AI Twitter Recap"], "source_roles": ["community_heat"], "source_types": ["roundup"], "llm_status": "candidate", "evidence": [{"title": "Inference infrastructure and real deployments got credible examples", "url": "https://x.com/vllm_project/status/2039870472092049458", "source_name": "AINews AI Twitter Recap", "published_at": "Fri, 03 Apr 2026 05:44:39 GMT", "title_zh": "推理基础设施和真实部署已有可信案例"}], "route": "/hot/2026-04-04/topic/inference-infrastructure-and-real-deployments-got-credible-examples/", "headline_zh": "推理基础设施和真实部署出现了可信案例", "summary_short_zh": "Baseten 和 OpenEvidence 都声称已在临床场景中实现超大规模生产使用，其中 OpenEvidence 表示超过 40% 的美国医生依赖它，而 Baseten 为该工作负载提供推理支持（OpenEvidence、Baseten）。", "why_it_matters_zh": "这一行业动态出现在 1 个独立来源中。", "category_zh": "行业动态"}, {"topic_id": "6a87e33e40e4", "slug": "the-cognitive-impact-of-coding-agents", "headline": "The cognitive impact of coding agents", "category": "Industry Update", "summary_short": "<p>A fun thing about <a href=\" a podcast</a> with a professional like Lenny Rachitsky is that his team know how to slice the resulting video up into TikTok-sized short form vertical videos.", "why_it_matters": "This tutorial surfaced across 1 independent source(s).", "key_takeaways": [], "scores": {"final": 2.667, "quality": 2.0, "heat": 3.0, "importance": 5.0, "occurrence": 2.95, "display_priority": 3.154, "confidence": 3.26}, "source_tier": "trusted_analysis", "source_names": ["Simon Willison's Blog"], "source_roles": ["editorial_depth"], "source_types": ["blog_analysis"], "llm_status": "candidate", "evidence": [{"title": "The cognitive impact of coding agents", "url": "https://simonwillison.net/2026/Apr/3/cognitive-cost", "source_name": "Simon Willison's Blog", "published_at": "2026-04-03T23:57:04+00:00", "title_zh": "编程代理的认知影响"}], "route": "/hot/2026-04-04/topic/the-cognitive-impact-of-coding-agents/", "headline_zh": "编程代理的认知影响", "summary_short_zh": "<p>与像 Lenny Rachitsky 这样的专业人士一起录制<a href=\" a podcast</a>的一件有趣的事是，他的团队知道如何把生成的视频切分成适合 TikTok 的竖屏短视频。", "why_it_matters_zh": "本教程出现在 1 个独立来源中。", "category_zh": "行业动态"}, {"topic_id": "8e62d6269fa9", "slug": "the-ecosystem-was-unusually-ready-on-day-0", "headline": "The ecosystem was unusually ready on day 0", "category": "Industry Update", "summary_short": "Support landed immediately across vLLM ( GPU, TPU, XPU simultaneously ), llama.cpp ( @ggerganov ), Ollama ( new models available ), Intel hardware ( Xeon, Xe GPU, Core Ultra ), Unsloth ( local run/fine-tune support ), Hugging Face Inference Endpoints ( one-click deploy ), and AI Studio / Google AI", "why_it_matters": "This other surfaced across 1 independent source(s).", "key_takeaways": [], "scores": {"final": 2.369, "quality": 2.0, "heat": 3.0, "importance": 2.0, "occurrence": 2.95, "display_priority": 3.02, "confidence": 3.171}, "source_tier": "community", "source_names": ["AINews AI Twitter Recap"], "source_roles": ["community_heat"], "source_types": ["roundup"], "llm_status": "candidate", "evidence": [{"title": "The ecosystem was unusually ready on day 0", "url": "https://x.com/GoogleAIStudio/status/2040090067709075732", "source_name": "AINews AI Twitter Recap", "published_at": "Fri, 03 Apr 2026 05:44:39 GMT", "title_zh": "生态系统在第 0 天就异常完善"}], "route": "/hot/2026-04-04/topic/the-ecosystem-was-unusually-ready-on-day-0/", "headline_zh": "生态系统在第 0 天就异常完善", "summary_short_zh": "支持立即覆盖 vLLM（同时支持 GPU、TPU、XPU）、llama.cpp（@ggerganov）、Ollama（新模型已可用）、Intel 硬件（Xeon、Xe GPU、Core Ultra）、Unsloth（本地运行/微调支持）、Hugging Face Inference Endpoints（一键部署）以及 AI Studio / Google AI", "why_it_matters_zh": "这条其他内容出现在 1 个独立来源中。", "category_zh": "行业动态"}, {"topic_id": "9da9c26f07c4", "slug": "the-release-of-gemma-4-is-significant-for-its-seamless-integration-with-unsloth-studio-providing-a-streamlined-environment-for-developers", "headline": "The release of Gemma-4 is significant for its seamless integration with Unsloth Studio, providing a streamlined environment for developers", "category": "Industry Update", "summary_short": "All GGUFs related to Gemma-4 can be accessed on Hugging Face , offering a comprehensive resource for those looking to implement or experiment with the model", "why_it_matters": "This other surfaced across 1 independent source(s).", "key_takeaways": [], "scores": {"final": 2.369, "quality": 2.0, "heat": 3.0, "importance": 2.0, "occurrence": 2.95, "display_priority": 3.02, "confidence": 3.171}, "source_tier": "community", "source_names": ["AINews"], "source_roles": ["community_heat"], "source_types": ["roundup"], "llm_status": "candidate", "evidence": [{"title": "The release of Gemma-4 is significant for its seamless integration with Unsloth Studio, providing a streamlined environment for developers", "url": "https://huggingface.co/collections/unsloth/gemma-4", "source_name": "AINews", "published_at": "Fri, 03 Apr 2026 05:44:39 GMT", "title_zh": "Gemma-4 的发布意义重大，因为它与 Unsloth Studio 无缝集成，为开发者提供了精简高效的环境"}], "route": "/hot/2026-04-04/topic/the-release-of-gemma-4-is-significant-for-its-seamless-integration-with-unsloth-studio-providing-a-streamlined-environment-for-developers/", "headline_zh": "Gemma-4 的发布意义重大，因为它与 Unsloth Studio 无缝集成，为开发者提供了精简高效的环境", "summary_short_zh": "所有与 Gemma-4 相关的 GGUF 都可在 Hugging Face 上获取，为希望实现或试验该模型的人提供了全面资源", "why_it_matters_zh": "这条其他内容出现在 1 个独立来源中。", "category_zh": "行业动态"}], "category_zh": "行业动态"}, {"category": "Research", "total_candidates": 1, "topics": [{"topic_id": "097790176293", "slug": "gemma-4-and-qwen3-5-on-shared-benchmarks", "headline": "Gemma 4 and Qwen3.5 on shared benchmarks", "category": "Research", "summary_short": "The image provides a comparative analysis of AI models, specifically Qwen3.5-27B , Gemma 4 31B , Qwen3.5-35B-A3B , and Gemma 4 26B-A4B , across various performance benchmarks. These benchmarks include categories like Knowledge & Reasoning, Coding, Agentic & Tools, and Frontier Difficulty.", "why_it_matters": "This research paper surfaced across 1 independent source(s).", "key_takeaways": [], "scores": {"final": 3.566, "quality": 3.0, "heat": 3.0, "importance": 2.0, "occurrence": 2.95, "display_priority": 3.559, "confidence": 3.53}, "source_tier": "community", "source_names": ["AINews"], "source_roles": ["community_heat"], "source_types": ["roundup"], "llm_status": "candidate", "evidence": [{"title": "Gemma 4 and Qwen3.5 on shared benchmarks", "url": "https://www.reddit.com/r/LocalLLaMA/comments/1saoyj7/gemma_4_and_qwen35_on_shared_benchmarks", "source_name": "AINews", "published_at": "Fri, 03 Apr 2026 05:44:39 GMT", "title_zh": "Gemma 4 与 Qwen3.5 在共享基准上的表现"}], "route": "/hot/2026-04-04/topic/gemma-4-and-qwen3-5-on-shared-benchmarks/", "headline_zh": "Gemma 4 与 Qwen3.5 在共享基准上的表现", "summary_short_zh": "该图像对多个 AI 模型进行了对比分析，具体包括 Qwen3.5-27B、Gemma 4 31B、Qwen3.5-35B-A3B 和 Gemma 4 26B-A4B，涵盖多项性能基准。这些基准包括知识与推理、编程、代理与工具，以及前沿难度等类别。", "why_it_matters_zh": "这篇研究论文出现在 1 个独立来源中。", "category_zh": "研究"}], "category_zh": "研究"}], "long_tail_sections": [{"category": "Industry Update", "total_candidates": 2, "topics": [{"topic_id": "f8d67ec78239", "slug": "cognitive-surrender-leads-ai-users-to-abandon-logical-thinking-research-finds", "headline": "\"Cognitive surrender\" leads AI users to abandon logical thinking, research finds", "category": "Industry Update", "summary_short": "", "why_it_matters": "This other surfaced across 1 independent source(s).", "key_takeaways": [], "scores": {"final": 2.369, "quality": 2.0, "heat": 3.0, "importance": 2.0, "occurrence": 2.95, "display_priority": 3.02, "confidence": 3.171}, "source_tier": "community", "source_names": ["Hacker News"], "source_roles": ["hn_discussion"], "source_types": ["discussion"], "llm_status": "candidate", "evidence": [{"title": "\"Cognitive surrender\" leads AI users to abandon logical thinking, research finds", "url": "https://arstechnica.com/ai/2026/04/research-finds-ai-users-scarily-willing-to-surrender-their-cognition-to-llms", "source_name": "Hacker News", "published_at": "2026-04-03T21:26:13Z", "title_zh": "研究发现，“认知投降”会导致 AI 用户放弃逻辑思考"}], "route": "/hot/2026-04-04/topic/cognitive-surrender-leads-ai-users-to-abandon-logical-thinking-research-finds/", "headline_zh": "研究发现，“认知投降”会导致 AI 用户放弃逻辑思考", "summary_short_zh": "", "why_it_matters_zh": "这条其他内容出现在 1 个独立来源中。", "category_zh": "行业动态"}, {"topic_id": "ee1ea5e74e6c", "slug": "vulnerability-research-is-cooked", "headline": "Vulnerability Research Is Cooked", "category": "Industry Update", "summary_short": "<p><strong><a href=\" Research Is Cooked</a></strong></p> Thomas Ptacek's take on the sudden and enormous impact the latest frontier models are having on the field of vulnerability research.</p> <blockquote> <p>Within the next few months, coding agents will drastically alter both the practice and", "why_it_matters": "This opinion surfaced across 1 independent source(s).", "key_takeaways": [], "scores": {"final": 2.0, "quality": 2.0, "heat": 3.0, "importance": 5.0, "occurrence": 2.95, "display_priority": 2.854, "confidence": 3.06}, "source_tier": "trusted_analysis", "source_names": ["Simon Willison's Blog"], "source_roles": ["editorial_depth"], "source_types": ["blog_analysis"], "llm_status": "candidate", "evidence": [{"title": "Vulnerability Research Is Cooked", "url": "https://simonwillison.net/2026/Apr/3/vulnerability-research-is-cooked", "source_name": "Simon Willison's Blog", "published_at": "2026-04-03T23:59:08+00:00", "title_zh": "漏洞研究完蛋了"}], "route": "/hot/2026-04-04/topic/vulnerability-research-is-cooked/", "headline_zh": "漏洞研究完蛋了", "summary_short_zh": "<p><strong><a href=\" Research Is Cooked</a></strong></p> Thomas Ptacek 对最新前沿模型正在给漏洞研究领域带来的突然且巨大影响的看法。</p> <blockquote> <p>在接下来的几个月里，编程代理将彻底改变实践以及", "why_it_matters_zh": "这篇观点文章出现在 1 个独立来源中。", "category_zh": "行业动态"}], "category_zh": "行业动态"}], "watchlist": [{"topic_id": "af44265a1285", "slug": "kuberwastaken-claurst", "headline": "Kuberwastaken/claurst", "category": "Tooling", "summary_short": "Your favorite Terminal Coding Agent, now in Rust", "why_it_matters": "This tooling surfaced across 1 independent source(s).", "key_takeaways": [], "scores": {"final": 6.785, "quality": 6.0, "heat": 3.0, "importance": 6.0, "occurrence": 2.95, "display_priority": 5.457, "confidence": 4.495}, "source_tier": "community", "source_names": ["GitHub Trending Repos"], "source_roles": ["github_trend"], "source_types": ["repository"], "llm_status": "watchlist", "evidence": [{"title": "Kuberwastaken/claurst", "url": "https://github.com/Kuberwastaken/claurst", "source_name": "GitHub Trending Repos", "published_at": "2026-03-31T09:23:58Z", "title_zh": "Kuberwastaken/claurst"}], "route": "/hot/2026-04-04/topic/kuberwastaken-claurst/", "headline_zh": "Kuberwastaken/claurst", "summary_short_zh": "你最喜欢的终端编程代理，现在用 Rust 编写", "why_it_matters_zh": "这款工具出现在 1 个独立来源中。", "category_zh": "工具"}, {"topic_id": "568a3282d2ce", "slug": "tvytlx-ai-agent-deep-dive", "headline": "tvytlx/ai-agent-deep-dive", "category": "Tooling", "summary_short": "AI Agent 源码深度研究报告", "why_it_matters": "This tooling surfaced across 1 independent source(s).", "key_takeaways": [], "scores": {"final": 6.785, "quality": 6.0, "heat": 3.0, "importance": 6.0, "occurrence": 2.95, "display_priority": 5.457, "confidence": 4.495}, "source_tier": "community", "source_names": ["GitHub Trending Repos"], "source_roles": ["github_trend"], "source_types": ["repository"], "llm_status": "watchlist", "evidence": [{"title": "tvytlx/ai-agent-deep-dive", "url": "https://github.com/tvytlx/ai-agent-deep-dive", "source_name": "GitHub Trending Repos", "published_at": "2026-03-31T11:27:01Z", "title_zh": "tvytlx/ai-agent-deep-dive"}], "route": "/hot/2026-04-04/topic/tvytlx-ai-agent-deep-dive/", "headline_zh": "tvytlx/ai-agent-deep-dive", "summary_short_zh": "AI Agent 源码深度研究报告", "why_it_matters_zh": "该工具在 1 个独立来源中出现。", "category_zh": "工具"}, {"topic_id": "727e82a52462", "slug": "lintsinghua-claude-code-book", "headline": "lintsinghua/claude-code-book", "category": "Tooling", "summary_short": "《御舆：解码 Agent Harness》42万字拆解 AI Agent 的Harness骨架与神经 —— Claude Code 架构深度剖析，15 章从对话循环到构建你自己的 Agent Harness。在线阅读网站：", "why_it_matters": "This tooling surfaced across 1 independent source(s).", "key_takeaways": [], "scores": {"final": 6.785, "quality": 6.0, "heat": 3.0, "importance": 6.0, "occurrence": 2.95, "display_priority": 5.457, "confidence": 4.495}, "source_tier": "community", "source_names": ["GitHub Trending Repos"], "source_roles": ["github_trend"], "source_types": ["repository"], "llm_status": "watchlist", "evidence": [{"title": "lintsinghua/claude-code-book", "url": "https://github.com/lintsinghua/claude-code-book", "source_name": "GitHub Trending Repos", "published_at": "2026-03-31T18:00:16Z", "title_zh": "lintsinghua/claude-code-book"}], "route": "/hot/2026-04-04/topic/lintsinghua-claude-code-book/", "headline_zh": "lintsinghua/claude-code-book", "summary_short_zh": "《御舆：解码 Agent Harness》42万字拆解 AI Agent 的Harness骨架与神经 —— Claude Code 架构深度剖析，15 章从对话循环到构建你自己的 Agent Harness。在线阅读网站：", "why_it_matters_zh": "该工具在 1 个独立来源中出现。", "category_zh": "工具"}], "x_buzz": [{"title": "Gemma 4 and Qwen3.5 on shared benchmarks", "summary": "Gemma 4 and Qwen3.5 on shared benchmarks (Activity: 1223): The image provides a comparative analysis of AI models, specifically Qwen3.5-27B , Gemma 4 31B , Qwen3.5-35B-A3B , and Gemma 4 26B-A4B , across various performance benchmarks. These benchmarks include categories like Knowledge & Reasoning, Coding, Agentic & Tools, and Frontier Difficulty. The Qwen models generally outperform the Gemma models , particularly excelling in the 'Frontier Difficulty without tools' category. This suggests that Qwen models have...", "url": "https://www.reddit.com/r/LocalLLaMA/comments/1saoyj7/gemma_4_and_qwen35_on_shared_benchmarks", "source_id": "ainews", "source_name": "AINews", "source_role": "community_heat", "linked_topic": ""}, {"title": "OpenAI takes on another \"side quest,\" buys tech-focused talk show TBPN", "summary": "OpenAI says program will remain in Los Angeles and will be editorially independent.", "url": "https://arstechnica.com/ai/2026/04/openai-takes-on-another-side-quest-buys-tech-focused-talk-show-tbpn", "source_id": "analysis_arstechnica_ai", "source_name": "Ars Technica AI", "source_role": "editorial_depth", "linked_topic": "OpenAI takes on another \"side quest,\" buys tech-focused talk show TBPN"}, {"title": "Working to advance the nuclear renaissance", "summary": "Dean Price, assistant professor in the Department of Nuclear Science and Engineering, sees a bright future for nuclear power, and believes AI can help us realize that vision.", "url": "https://news.mit.edu/2026/working-to-advance-nuclear-renaissance-dean-price-0403", "source_id": "analysis_mit_ai_news", "source_name": "MIT News AI", "source_role": "editorial_depth", "linked_topic": "Working to advance the nuclear renaissance"}, {"title": "OpenClaw gives users yet another reason to be freaked out about security", "summary": "The viral AI agentic tool let attackers silently gain admin unauthenticated access.", "url": "https://arstechnica.com/security/2026/04/heres-why-its-prudent-for-openclaw-users-to-assume-compromise", "source_id": "analysis_arstechnica_ai", "source_name": "Ars Technica AI", "source_role": "editorial_depth", "linked_topic": "OpenClaw gives users yet another reason to be freaked out about security"}, {"title": "The cognitive impact of coding agents", "summary": "<p>A fun thing about <a href=\"https://simonwillison.net/2026/Apr/2/lennys-podcast/\">recording a podcast</a> with a professional like Lenny Rachitsky is that his team know how to slice the resulting video up into TikTok-sized short form vertical videos. Here's <a href=\"https://x.com/lennysan/status/2039845666680176703\">one he shared on Twitter today</a> which ended up attracting over 1.1m views!</p> <p><video controls=\"controls\" poster=\"https://static.simonwillison.net/static/2026/cognitive-cost-poster.jpg\" preload=\"none\" src=\"https://static.simonwillison.net/static/2026/cognitive-cost.mp4\" style=\"display: block; width: 100%; height: auto; margin: 0 auto;\"></video> </p> <p>That was 48 seconds. Our <a href=\"https://simonwillison.net/2026/Apr/2/lennys-podcast/\">full conversation</a> lasted...", "url": "https://simonwillison.net/2026/Apr/3/cognitive-cost", "source_id": "analysis_simon_willison", "source_name": "Simon Willison's Blog", "source_role": "editorial_depth", "linked_topic": ""}]}
+{
+  "schema_version": 1,
+  "meta": {
+    "date": "2026-04-04",
+    "month": "2026-04",
+    "year": "2026",
+    "generated_at": "2026-04-08T12:02:06.476926+00:00",
+    "mode": "heuristic",
+    "summary": "• [Product Release] openedclaude/claude-reviews-claude — This product release surfaced across 1 independent source(s).\n• [Tooling] Windy3f3f3f3f/how-claude-code-works — This tooling surfaced across 1 independent source(s).\n• [Market Signal] OpenAI takes on another \"side quest,\" buys tech-focused talk show TBPN — This acquisition surfaced across 1 independent source(s).\n• [Tooling] OpenClaw gives users yet another reason to be freaked out about security — This tooling surfaced across 1 independent source(s).\n• [Industry Update] Working to advance the nuclear renaissance — This other surfaced across 1 independent source(s).",
+    "previous_date": "2026-04-03",
+    "next_date": "2026-04-05",
+    "paper_routes": {
+      "home": "../../",
+      "day": null,
+      "month": "../../archive/2026-04/",
+      "year": "../../archive/2026/"
+    },
+    "counts": {
+      "featured_topics": 5,
+      "topic_summary": 0,
+      "category_radar": 6,
+      "long_tail": 2,
+      "paper_spotlight": 0,
+      "x_buzz": 5,
+      "watchlist": 3,
+      "source_items": 16
+    },
+    "summary_zh": "• [产品发布] openedclaude/claude-reviews-claude —— 该产品发布出现在 1 个独立来源中。\n• [工具] Windy3f3f3f3f/how-claude-code-works —— 该工具出现在 1 个独立来源中。\n• [市场信号] OpenAI 开启又一个“支线任务”，收购科技类谈话节目 TBPN —— 该收购出现在 1 个独立来源中。\n• [工具] OpenClaw 让用户又多了一个对安全问题感到不安的理由 —— 该工具出现在 1 个独立来源中。\n• [行业更新] 致力于推动核能复兴 —— 该其他内容出现在 1 个独立来源中。"
+  },
+  "totals": {
+    "raw_items": 31,
+    "enriched_items": 31,
+    "stories": 24,
+    "featured": 5,
+    "watchlist": 3,
+    "category_topics": 6,
+    "long_tail_topics": 2,
+    "paper_spotlight_items": 0
+  },
+  "costs": {
+    "prompt": 0.0,
+    "completion": 0.0,
+    "total": 0.0
+  },
+  "usage": {
+    "llm": {
+      "provider": "OpenAI",
+      "billing_model": "disabled",
+      "screen_model": "gpt-5.4",
+      "summary_model": "gpt-5.4",
+      "requests": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "prompt_cost": 0.0,
+      "completion_cost": 0.0,
+      "total_cost": 0.0
+    },
+    "external": {
+      "local_papers": {
+        "provider": "Local cache",
+        "billing_model": "local",
+        "requests": 0,
+        "items": 0,
+        "estimated_cost": 0.0,
+        "cache_hit": false
+      },
+      "hf_papers": {
+        "provider": "Hugging Face",
+        "billing_model": "free",
+        "requests": 1,
+        "items": 12,
+        "estimated_cost": 0.0,
+        "cache_hit": false
+      },
+      "ainews": {
+        "provider": "AINews RSS",
+        "billing_model": "free",
+        "requests": 1,
+        "items": 13,
+        "estimated_cost": 0.0,
+        "cache_hit": false
+      },
+      "official_blogs": {
+        "provider": "Official blogs",
+        "billing_model": "free",
+        "requests": 31,
+        "items": 60,
+        "estimated_cost": 0.0,
+        "cache_hit": false
+      },
+      "roundup_sites": {
+        "provider": "Roundup sites",
+        "billing_model": "free",
+        "requests": 8,
+        "items": 13,
+        "estimated_cost": 0.0,
+        "cache_hit": false
+      },
+      "analysis_feeds": {
+        "provider": "Analysis RSS feeds",
+        "billing_model": "free",
+        "requests": 14,
+        "items": 15,
+        "estimated_cost": 0.0,
+        "cache_hit": false
+      },
+      "reddit": {
+        "provider": "Reddit JSON API",
+        "billing_model": "free",
+        "requests": 3,
+        "items": 15,
+        "estimated_cost": 0.0,
+        "cache_hit": false
+      },
+      "x_ainews_twitter": {
+        "provider": "AINews Twitter recap",
+        "billing_model": "free",
+        "requests": 1,
+        "items": 5,
+        "estimated_cost": 0.0,
+        "cache_hit": false
+      },
+      "x_paperpulse": {
+        "provider": "PaperPulse",
+        "billing_model": "free",
+        "requests": 1,
+        "items": 0,
+        "estimated_cost": 0.0,
+        "cache_hit": false
+      },
+      "x_official": {
+        "provider": "X API",
+        "billing_model": "quota",
+        "requests": 0,
+        "items": 0,
+        "estimated_cost": 0.0,
+        "cache_hit": false
+      },
+      "github_trend": {
+        "provider": "GitHub API",
+        "billing_model": "free",
+        "requests": 2,
+        "items": 15,
+        "estimated_cost": 0.0,
+        "cache_hit": false
+      },
+      "hn_discussion": {
+        "provider": "Hacker News API",
+        "billing_model": "free",
+        "requests": 6,
+        "items": 4,
+        "estimated_cost": 0.0,
+        "cache_hit": false
+      }
+    },
+    "summary": {
+      "external_requests": 68,
+      "x_requests": 2,
+      "estimated_external_cost": 0.0
+    }
+  },
+  "source_stats": {
+    "local_papers": 0,
+    "hf_papers": 12,
+    "ainews": 13,
+    "official_blogs": 60,
+    "roundup_sites": 13,
+    "analysis_feeds": 15,
+    "reddit": 15,
+    "x_ainews_twitter": 5,
+    "x_paperpulse": 0,
+    "x_official": 0,
+    "github_trend": 15,
+    "hn_discussion": 4
+  },
+  "source_section_counts": {
+    "official": 0,
+    "market-signals": 0,
+    "analysis": 7,
+    "papers": 0,
+    "github": 6,
+    "industry": 3
+  },
+  "source_sections": [
+    {
+      "slug": "official",
+      "label": "Official Updates",
+      "description": "Product, research, and platform updates from official vendor or lab channels.",
+      "count": 0,
+      "section_score": -1.0,
+      "items": [],
+      "label_zh": "官方更新",
+      "description_zh": "来自官方厂商或实验室渠道的产品、研究和平台更新。"
+    },
+    {
+      "slug": "market-signals",
+      "label": "Market Signals",
+      "description": "Funding rounds, acquisitions, valuations, and strategic moves in the AI industry.",
+      "count": 0,
+      "section_score": -1.0,
+      "items": [],
+      "label_zh": "市场信号",
+      "description_zh": "AI 行业的融资轮次、收购、估值和战略动向。"
+    },
+    {
+      "slug": "analysis",
+      "label": "Expert Analysis",
+      "description": "Long-form expert analysis and research explainers with substantive depth.",
+      "count": 7,
+      "section_score": 10.491,
+      "items": [
+        {
+          "id": "analysis_arstechnica_ai-b608ce56f87d",
+          "title": "OpenAI takes on another \"side quest,\" buys tech-focused talk show TBPN",
+          "summary_short": "OpenAI says program will remain in Los Angeles and will be editorially independent",
+          "url": "https://arstechnica.com/ai/2026/04/openai-takes-on-another-side-quest-buys-tech-focused-talk-show-tbpn",
+          "canonical_url": "https://arstechnica.com/ai/2026/04/openai-takes-on-another-side-quest-buys-tech-focused-talk-show-tbpn",
+          "source_id": "analysis_arstechnica_ai",
+          "source_name": "Ars Technica AI",
+          "source_role": "editorial_depth",
+          "source_type": "blog_analysis",
+          "source_family": "analysis",
+          "published_at": "Fri, 03 Apr 2026 13:35:13 +0000",
+          "tags": [
+            "analysis",
+            "deep-read"
+          ],
+          "authors": [],
+          "signals": {
+            "activity": 0,
+            "github_stars": 0,
+            "hn_score": 0,
+            "upvotes": 0,
+            "daily_score": 0
+          },
+          "signal_score": 6.868,
+          "topic_refs": [
+            {
+              "topic_id": "5bac535b26cf",
+              "slug": "openai-takes-on-another-side-quest-buys-tech-focused-talk-show-tbpn",
+              "headline": "OpenAI takes on another \"side quest,\" buys tech-focused talk show TBPN",
+              "daily_route": "/hot/2026-04-04/topic/openai-takes-on-another-side-quest-buys-tech-focused-talk-show-tbpn/"
+            }
+          ],
+          "spotlight_kinds": [],
+          "spotlight_primary_kind": "",
+          "spotlight_primary_label": "",
+          "spotlight_comment": "",
+          "title_zh": "OpenAI 又接了一个“支线任务”，收购科技类脱口秀 TBPN",
+          "summary_short_zh": "OpenAI 表示该节目将继续留在洛杉矶，并保持编辑独立性",
+          "spotlight_comment_zh": ""
+        },
+        {
+          "id": "analysis_arstechnica_ai-e8247e8a0372",
+          "title": "OpenClaw gives users yet another reason to be freaked out about security",
+          "summary_short": "The viral AI agentic tool let attackers silently gain admin unauthenticated access",
+          "url": "https://arstechnica.com/security/2026/04/heres-why-its-prudent-for-openclaw-users-to-assume-compromise",
+          "canonical_url": "https://arstechnica.com/security/2026/04/heres-why-its-prudent-for-openclaw-users-to-assume-compromise",
+          "source_id": "analysis_arstechnica_ai",
+          "source_name": "Ars Technica AI",
+          "source_role": "editorial_depth",
+          "source_type": "blog_analysis",
+          "source_family": "analysis",
+          "published_at": "Fri, 03 Apr 2026 20:30:15 +0000",
+          "tags": [
+            "analysis",
+            "deep-read"
+          ],
+          "authors": [],
+          "signals": {
+            "activity": 0,
+            "github_stars": 0,
+            "hn_score": 0,
+            "upvotes": 0,
+            "daily_score": 0
+          },
+          "signal_score": 6.227,
+          "topic_refs": [
+            {
+              "topic_id": "50c5e7c3b348",
+              "slug": "openclaw-gives-users-yet-another-reason-to-be-freaked-out-about-security",
+              "headline": "OpenClaw gives users yet another reason to be freaked out about security",
+              "daily_route": "/hot/2026-04-04/topic/openclaw-gives-users-yet-another-reason-to-be-freaked-out-about-security/"
+            }
+          ],
+          "spotlight_kinds": [],
+          "spotlight_primary_kind": "",
+          "spotlight_primary_label": "",
+          "spotlight_comment": "",
+          "title_zh": "OpenClaw 又给了用户一个对安全问题感到不安的理由",
+          "summary_short_zh": "这款爆火的 AI agent 工具让攻击者能够在未认证情况下静默获取管理员访问权限",
+          "spotlight_comment_zh": ""
+        },
+        {
+          "id": "analysis_mit_ai_news-50cb47c2127c",
+          "title": "Working to advance the nuclear renaissance",
+          "summary_short": "Dean Price, assistant professor in the Department of Nuclear Science and Engineering, sees a bright future for nuclear power, and believes AI can help us realize that vision",
+          "url": "https://news.mit.edu/2026/working-to-advance-nuclear-renaissance-dean-price-0403",
+          "canonical_url": "https://news.mit.edu/2026/working-to-advance-nuclear-renaissance-dean-price-0403",
+          "source_id": "analysis_mit_ai_news",
+          "source_name": "MIT News AI",
+          "source_role": "editorial_depth",
+          "source_type": "blog_analysis",
+          "source_family": "analysis",
+          "published_at": "Fri, 03 Apr 2026 16:55:00 -0400",
+          "tags": [
+            "analysis",
+            "deep-read"
+          ],
+          "authors": [],
+          "signals": {
+            "activity": 0,
+            "github_stars": 0,
+            "hn_score": 0,
+            "upvotes": 0,
+            "daily_score": 0
+          },
+          "signal_score": 5.73,
+          "topic_refs": [
+            {
+              "topic_id": "809355c90764",
+              "slug": "working-to-advance-the-nuclear-renaissance",
+              "headline": "Working to advance the nuclear renaissance",
+              "daily_route": "/hot/2026-04-04/topic/working-to-advance-the-nuclear-renaissance/"
+            }
+          ],
+          "spotlight_kinds": [],
+          "spotlight_primary_kind": "",
+          "spotlight_primary_label": "",
+          "spotlight_comment": "",
+          "title_zh": "致力于推动核能复兴",
+          "summary_short_zh": "核科学与工程系助理教授 Dean Price 看好核电的光明前景，并相信 AI 能帮助我们实现这一愿景",
+          "spotlight_comment_zh": ""
+        },
+        {
+          "id": "analysis_arstechnica_ai-b4c88914d562",
+          "title": "Trump ignores biggest reasons his AI data center buildout is failing",
+          "summary_short": "Nearly 50% of data center projects delayed as China holds key to power infrastructure",
+          "url": "https://arstechnica.com/tech-policy/2026/04/sad-trumps-ai-data-center-push-is-failing-blame-his-own-tariffs",
+          "canonical_url": "https://arstechnica.com/tech-policy/2026/04/sad-trumps-ai-data-center-push-is-failing-blame-his-own-tariffs",
+          "source_id": "analysis_arstechnica_ai",
+          "source_name": "Ars Technica AI",
+          "source_role": "editorial_depth",
+          "source_type": "blog_analysis",
+          "source_family": "analysis",
+          "published_at": "Fri, 03 Apr 2026 20:43:14 +0000",
+          "tags": [
+            "analysis",
+            "deep-read"
+          ],
+          "authors": [],
+          "signals": {
+            "activity": 0,
+            "github_stars": 0,
+            "hn_score": 0,
+            "upvotes": 0,
+            "daily_score": 0
+          },
+          "signal_score": 4.598,
+          "topic_refs": [
+            {
+              "topic_id": "e4739ee799cf",
+              "slug": "trump-ignores-biggest-reasons-his-ai-data-center-buildout-is-failing",
+              "headline": "Trump ignores biggest reasons his AI data center buildout is failing",
+              "daily_route": "/hot/2026-04-04/topic/trump-ignores-biggest-reasons-his-ai-data-center-buildout-is-failing/"
+            }
+          ],
+          "spotlight_kinds": [],
+          "spotlight_primary_kind": "",
+          "spotlight_primary_label": "",
+          "spotlight_comment": "",
+          "title_zh": "特朗普无视其 AI 数据中心建设失败的最大原因",
+          "summary_short_zh": "近 50% 的数据中心项目被推迟，而中国掌握着电力基础设施的关键",
+          "spotlight_comment_zh": ""
+        },
+        {
+          "id": "hn_discussion-b257cab6ff93",
+          "title": "\"Cognitive surrender\" leads AI users to abandon logical thinking, research finds",
+          "summary_short": "",
+          "url": "https://arstechnica.com/ai/2026/04/research-finds-ai-users-scarily-willing-to-surrender-their-cognition-to-llms",
+          "canonical_url": "https://arstechnica.com/ai/2026/04/research-finds-ai-users-scarily-willing-to-surrender-their-cognition-to-llms",
+          "source_id": "hn_discussion",
+          "source_name": "Hacker News",
+          "source_role": "hn_discussion",
+          "source_type": "discussion",
+          "source_family": "analysis",
+          "published_at": "2026-04-03T21:26:13Z",
+          "tags": [],
+          "authors": [
+            "Bender"
+          ],
+          "signals": {
+            "activity": 0,
+            "github_stars": 0,
+            "hn_score": 99,
+            "upvotes": 0,
+            "daily_score": 0
+          },
+          "signal_score": 4.341,
+          "topic_refs": [
+            {
+              "topic_id": "f8d67ec78239",
+              "slug": "cognitive-surrender-leads-ai-users-to-abandon-logical-thinking-research-finds",
+              "headline": "\"Cognitive surrender\" leads AI users to abandon logical thinking, research finds",
+              "daily_route": "/hot/2026-04-04/topic/cognitive-surrender-leads-ai-users-to-abandon-logical-thinking-research-finds/"
+            }
+          ],
+          "spotlight_kinds": [],
+          "spotlight_primary_kind": "",
+          "spotlight_primary_label": "",
+          "spotlight_comment": "",
+          "title_zh": "研究发现，“认知投降”会导致 AI 用户放弃逻辑思考",
+          "summary_short_zh": "",
+          "spotlight_comment_zh": ""
+        },
+        {
+          "id": "analysis_simon_willison-1b0fb1a3c39d",
+          "title": "The cognitive impact of coding agents",
+          "summary_short": "<p>A fun thing about <a href=\" a podcast</a> with a professional like Lenny Rachitsky is that his team know how to slice the resulting video up into TikTok-sized short form vertical videos.",
+          "url": "https://simonwillison.net/2026/Apr/3/cognitive-cost",
+          "canonical_url": "https://simonwillison.net/2026/Apr/3/cognitive-cost",
+          "source_id": "analysis_simon_willison",
+          "source_name": "Simon Willison's Blog",
+          "source_role": "editorial_depth",
+          "source_type": "blog_analysis",
+          "source_family": "analysis",
+          "published_at": "2026-04-03T23:57:04+00:00",
+          "tags": [
+            "analysis",
+            "deep-read"
+          ],
+          "authors": [],
+          "signals": {
+            "activity": 0,
+            "github_stars": 0,
+            "hn_score": 0,
+            "upvotes": 0,
+            "daily_score": 0
+          },
+          "signal_score": 4.042,
+          "topic_refs": [
+            {
+              "topic_id": "6a87e33e40e4",
+              "slug": "the-cognitive-impact-of-coding-agents",
+              "headline": "The cognitive impact of coding agents",
+              "daily_route": "/hot/2026-04-04/topic/the-cognitive-impact-of-coding-agents/"
+            }
+          ],
+          "spotlight_kinds": [],
+          "spotlight_primary_kind": "",
+          "spotlight_primary_label": "",
+          "spotlight_comment": "",
+          "title_zh": "编程代理的认知影响",
+          "summary_short_zh": "<p>和像 Lenny Rachitsky 这样的专业人士一起做 <a href=\" 一档播客</a> 的有趣之处在于，他的团队知道如何把生成的视频切成适合 TikTok 的短篇竖屏视频。",
+          "spotlight_comment_zh": ""
+        },
+        {
+          "id": "analysis_simon_willison-9d44563f9476",
+          "title": "Vulnerability Research Is Cooked",
+          "summary_short": "<p><strong><a href=\" Research Is Cooked</a></strong></p> Thomas Ptacek's take on the sudden and enormous impact the latest frontier models are having on the field of vulnerability research.</p> <blockquote> <p>Within the next few months, coding agents will drastically alter both the practice and",
+          "url": "https://simonwillison.net/2026/Apr/3/vulnerability-research-is-cooked",
+          "canonical_url": "https://simonwillison.net/2026/Apr/3/vulnerability-research-is-cooked",
+          "source_id": "analysis_simon_willison",
+          "source_name": "Simon Willison's Blog",
+          "source_role": "editorial_depth",
+          "source_type": "blog_analysis",
+          "source_family": "analysis",
+          "published_at": "2026-04-03T23:59:08+00:00",
+          "tags": [
+            "analysis",
+            "deep-read"
+          ],
+          "authors": [],
+          "signals": {
+            "activity": 0,
+            "github_stars": 0,
+            "hn_score": 0,
+            "upvotes": 0,
+            "daily_score": 0
+          },
+          "signal_score": 3.883,
+          "topic_refs": [
+            {
+              "topic_id": "ee1ea5e74e6c",
+              "slug": "vulnerability-research-is-cooked",
+              "headline": "Vulnerability Research Is Cooked",
+              "daily_route": "/hot/2026-04-04/topic/vulnerability-research-is-cooked/"
+            }
+          ],
+          "spotlight_kinds": [],
+          "spotlight_primary_kind": "",
+          "spotlight_primary_label": "",
+          "spotlight_comment": "",
+          "title_zh": "漏洞研究完了",
+          "summary_short_zh": "<p><strong><a href=\" 漏洞研究完了</a></strong></p> Thomas Ptacek 对最新前沿模型正在给漏洞研究领域带来的突然且巨大的影响的看法。</p> <blockquote> <p>在接下来的几个月里，编程代理将彻底改变漏洞研究的实践以及",
+          "spotlight_comment_zh": ""
+        }
+      ],
+      "label_zh": "专家分析",
+      "description_zh": "有实质深度的长篇专家分析和研究解读。"
+    },
+    {
+      "slug": "papers",
+      "label": "Research Papers",
+      "description": "Research papers and paper-trending signals tied to the current day.",
+      "count": 0,
+      "section_score": -1.0,
+      "items": [],
+      "label_zh": "研究论文",
+      "description_zh": "与当日相关的研究论文及论文热度信号。"
+    },
+    {
+      "slug": "github",
+      "label": "GitHub / Tools",
+      "description": "Repositories, tooling launches, and builder momentum around practical AI systems.",
+      "count": 6,
+      "section_score": 7.374,
+      "items": [
+        {
+          "id": "github_trend-846f7a514e74",
+          "title": "Kuberwastaken/claurst",
+          "summary_short": "Your favorite Terminal Coding Agent, now in Rust",
+          "url": "https://github.com/Kuberwastaken/claurst",
+          "canonical_url": "https://github.com/Kuberwastaken/claurst",
+          "source_id": "github_trend",
+          "source_name": "GitHub Trending Repos",
+          "source_role": "github_trend",
+          "source_type": "repository",
+          "source_family": "github",
+          "published_at": "2026-03-31T09:23:58Z",
+          "tags": [],
+          "authors": [
+            "Kuberwastaken"
+          ],
+          "signals": {
+            "activity": 0,
+            "github_stars": 8730,
+            "hn_score": 0,
+            "upvotes": 0,
+            "daily_score": 0
+          },
+          "signal_score": 7.726,
+          "topic_refs": [
+            {
+              "topic_id": "af44265a1285",
+              "slug": "kuberwastaken-claurst",
+              "headline": "Kuberwastaken/claurst",
+              "daily_route": "/hot/2026-04-04/topic/kuberwastaken-claurst/"
+            }
+          ],
+          "spotlight_kinds": [],
+          "spotlight_primary_kind": "",
+          "spotlight_primary_label": "",
+          "spotlight_comment": "",
+          "title_zh": "Kuberwastaken/claurst",
+          "summary_short_zh": "你最喜欢的终端编程代理，现在用 Rust 编写",
+          "spotlight_comment_zh": ""
+        },
+        {
+          "id": "github_trend-54d79fa24a69",
+          "title": "milla-jovovich/mempalace",
+          "summary_short": "The highest-scoring AI memory system ever benchmarked. And it's free",
+          "url": "https://github.com/milla-jovovich/mempalace",
+          "canonical_url": "https://github.com/milla-jovovich/mempalace",
+          "source_id": "github_trend",
+          "source_name": "GitHub Trending Repos",
+          "source_role": "github_trend",
+          "source_type": "repository",
+          "source_family": "github",
+          "published_at": "2026-04-05T01:12:07Z",
+          "tags": [
+            "ai",
+            "chromadb",
+            "llm",
+            "mcp",
+            "memory",
+            "python"
+          ],
+          "authors": [
+            "milla-jovovich"
+          ],
+          "signals": {
+            "activity": 0,
+            "github_stars": 22982,
+            "hn_score": 0,
+            "upvotes": 0,
+            "daily_score": 0
+          },
+          "signal_score": 3.35,
+          "topic_refs": [],
+          "spotlight_kinds": [],
+          "spotlight_primary_kind": "",
+          "spotlight_primary_label": "",
+          "spotlight_comment": "",
+          "title_zh": "milla-jovovich/mempalace",
+          "summary_short_zh": "基准测试中得分最高的 AI 记忆系统。而且免费",
+          "spotlight_comment_zh": ""
+        },
+        {
+          "id": "github_trend-3fa1090af0f1",
+          "title": "JuliusBrussee/caveman",
+          "summary_short": "🪨 why use many token when few token do trick — Claude Code skill that cuts 65% of tokens by talking like caveman",
+          "url": "https://github.com/JuliusBrussee/caveman",
+          "canonical_url": "https://github.com/JuliusBrussee/caveman",
+          "source_id": "github_trend",
+          "source_name": "GitHub Trending Repos",
+          "source_role": "github_trend",
+          "source_type": "repository",
+          "source_family": "github",
+          "published_at": "2026-04-04T10:03:00Z",
+          "tags": [
+            "ai",
+            "anthropic",
+            "caveman",
+            "claude",
+            "claude-code",
+            "llm",
+            "meme",
+            "prompt-engineering",
+            "skill",
+            "tokens"
+          ],
+          "authors": [
+            "JuliusBrussee"
+          ],
+          "signals": {
+            "activity": 0,
+            "github_stars": 6787,
+            "hn_score": 0,
+            "upvotes": 0,
+            "daily_score": 0
+          },
+          "signal_score": 3.35,
+          "topic_refs": [],
+          "spotlight_kinds": [],
+          "spotlight_primary_kind": "",
+          "spotlight_primary_label": "",
+          "spotlight_comment": "",
+          "title_zh": "JuliusBrussee/caveman",
+          "summary_short_zh": "🪨 能少用 token 就别多用——Claude Code 技能，用穴居人说话方式减少 65% token",
+          "spotlight_comment_zh": ""
+        },
+        {
+          "id": "github_trend-351e2aeb4776",
+          "title": "sooryathejas/METATRON",
+          "summary_short": "AI-powered penetration testing assistant using local LLM on linux (Parrot OS",
+          "url": "https://github.com/sooryathejas/METATRON",
+          "canonical_url": "https://github.com/sooryathejas/METATRON",
+          "source_id": "github_trend",
+          "source_name": "GitHub Trending Repos",
+          "source_role": "github_trend",
+          "source_type": "repository",
+          "source_family": "github",
+          "published_at": "2026-04-02T06:06:43Z",
+          "tags": [],
+          "authors": [
+            "sooryathejas"
+          ],
+          "signals": {
+            "activity": 0,
+            "github_stars": 1803,
+            "hn_score": 0,
+            "upvotes": 0,
+            "daily_score": 0
+          },
+          "signal_score": 3.35,
+          "topic_refs": [],
+          "spotlight_kinds": [],
+          "spotlight_primary_kind": "",
+          "spotlight_primary_label": "",
+          "spotlight_comment": "",
+          "title_zh": "sooryathejas/METATRON",
+          "summary_short_zh": "在 Linux（Parrot OS）上使用本地 LLM 的 AI 驱动渗透测试助手",
+          "spotlight_comment_zh": ""
+        },
+        {
+          "id": "github_trend-a975c4c65b40",
+          "title": "HKUDS/OpenHarness",
+          "summary_short": "\"OpenHarness: Open Agent Harness\"",
+          "url": "https://github.com/HKUDS/OpenHarness",
+          "canonical_url": "https://github.com/HKUDS/OpenHarness",
+          "source_id": "github_trend",
+          "source_name": "GitHub Trending Repos",
+          "source_role": "github_trend",
+          "source_type": "repository",
+          "source_family": "github",
+          "published_at": "2026-04-01T15:37:13Z",
+          "tags": [],
+          "authors": [
+            "HKUDS"
+          ],
+          "signals": {
+            "activity": 0,
+            "github_stars": 7533,
+            "hn_score": 0,
+            "upvotes": 0,
+            "daily_score": 0
+          },
+          "signal_score": 3.35,
+          "topic_refs": [],
+          "spotlight_kinds": [],
+          "spotlight_primary_kind": "",
+          "spotlight_primary_label": "",
+          "spotlight_comment": "",
+          "title_zh": "HKUDS/OpenHarness",
+          "summary_short_zh": "“OpenHarness：开放式 Agent Harness”",
+          "spotlight_comment_zh": ""
+        },
+        {
+          "id": "github_trend-7a41c4bc1293",
+          "title": "JackChen-me/open-multi-agent",
+          "summary_short": "TypeScript multi-agent framework — one runTeam() call from goal to result. Auto task decomposition, parallel execution. 3 dependencies, deploys anywhere Node.js runs",
+          "url": "https://github.com/JackChen-me/open-multi-agent",
+          "canonical_url": "https://github.com/JackChen-me/open-multi-agent",
+          "source_id": "github_trend",
+          "source_name": "GitHub Trending Repos",
+          "source_role": "github_trend",
+          "source_type": "repository",
+          "source_family": "github",
+          "published_at": "2026-03-31T19:07:34Z",
+          "tags": [
+            "agent-framework",
+            "ai-agents",
+            "anthropic",
+            "claude",
+            "gemma4",
+            "llm",
+            "model-agnostic",
+            "multi-agent",
+            "nodejs",
+            "ollama",
+            "openai",
+            "orchestration",
+            "structured-output",
+            "task-scheduling",
+            "tool-use",
+            "typescript"
+          ],
+          "authors": [
+            "JackChen-me"
+          ],
+          "signals": {
+            "activity": 0,
+            "github_stars": 5374,
+            "hn_score": 0,
+            "upvotes": 0,
+            "daily_score": 0
+          },
+          "signal_score": 3.35,
+          "topic_refs": [],
+          "spotlight_kinds": [],
+          "spotlight_primary_kind": "",
+          "spotlight_primary_label": "",
+          "spotlight_comment": "",
+          "title_zh": "JackChen-me/open-multi-agent",
+          "summary_short_zh": "TypeScript 多智能体框架——只需一次 runTeam() 调用，即可从目标到结果。自动任务拆解、并行执行。仅 3 个依赖，可部署于任何支持 Node.js 的环境",
+          "spotlight_comment_zh": ""
+        }
+      ],
+      "label_zh": "GitHub / 工具",
+      "description_zh": "围绕实用 AI 系统的代码仓库、工具发布和开发者势头。"
+    },
+    {
+      "slug": "industry",
+      "label": "Industry News",
+      "description": "Curated industry coverage from newsletters, blogs, and community sources with substance.",
+      "count": 3,
+      "section_score": 6.842,
+      "items": [
+        {
+          "id": "ainews-49666235df4a",
+          "title": "Gemma 4 and Qwen3.5 on shared benchmarks",
+          "summary_short": "The image provides a comparative analysis of AI models, specifically Qwen3.5-27B , Gemma 4 31B , Qwen3.5-35B-A3B , and Gemma 4 26B-A4B , across various performance benchmarks. These benchmarks include categories like Knowledge & Reasoning, Coding, Agentic & Tools, and Frontier Difficulty.",
+          "url": "https://www.reddit.com/r/LocalLLaMA/comments/1saoyj7/gemma_4_and_qwen35_on_shared_benchmarks",
+          "canonical_url": "https://www.reddit.com/r/LocalLLaMA/comments/1saoyj7/gemma_4_and_qwen35_on_shared_benchmarks",
+          "source_id": "ainews",
+          "source_name": "AINews",
+          "source_role": "community_heat",
+          "source_type": "roundup",
+          "source_family": "industry",
+          "published_at": "Fri, 03 Apr 2026 05:44:39 GMT",
+          "tags": [
+            "community-roundup",
+            "google",
+            "huggingface",
+            "intel",
+            "ollama",
+            "unsloth",
+            "gemma-4",
+            "fchollet",
+            "demishassabis",
+            "clementdelangue",
+            "quixiai",
+            "googlegemma",
+            "ggerganov",
+            "osanseviero",
+            "maartengr",
+            "basecampbernie",
+            "prince_canuma",
+            "measure_plan",
+            "kimmonismus",
+            "anemll",
+            "arena",
+            "stochasticchasm",
+            "reach_vb",
+            "zeneca",
+            "everlier",
+            "erick_lindberg_",
+            "anomalistg",
+            "reasoning",
+            "agentic-workflows",
+            "multimodality",
+            "on-device-ai",
+            "local-inference",
+            "model-benchmarking",
+            "moe",
+            "vision",
+            "audio-processing",
+            "memory-optimization",
+            "open-source",
+            "model-performance"
+          ],
+          "authors": [],
+          "signals": {
+            "activity": 1223,
+            "github_stars": 0,
+            "hn_score": 0,
+            "upvotes": 0,
+            "daily_score": 0
+          },
+          "signal_score": 6.456,
+          "topic_refs": [
+            {
+              "topic_id": "097790176293",
+              "slug": "gemma-4-and-qwen3-5-on-shared-benchmarks",
+              "headline": "Gemma 4 and Qwen3.5 on shared benchmarks",
+              "daily_route": "/hot/2026-04-04/topic/gemma-4-and-qwen3-5-on-shared-benchmarks/"
+            }
+          ],
+          "spotlight_kinds": [],
+          "spotlight_primary_kind": "",
+          "spotlight_primary_label": "",
+          "spotlight_comment": "",
+          "title_zh": "Gemma 4 与 Qwen3.5 在统一基准上的表现",
+          "summary_short_zh": "该图片对多个 AI 模型进行了对比分析，具体包括 Qwen3.5-27B、Gemma 4 31B、Qwen3.5-35B-A3B 和 Gemma 4 26B-A4B，在多项性能基准上的表现。这些基准涵盖知识与推理、编程、Agentic 与工具，以及前沿难度等类别。",
+          "spotlight_comment_zh": ""
+        },
+        {
+          "id": "ainews_twitter-7adbb99e810e",
+          "title": "Inference infrastructure and real deployments got credible examples",
+          "summary_short": "Baseten and OpenEvidence both claimed very large-scale production use in clinical settings, with OpenEvidence saying over 40% of U.S. physicians rely on it and Baseten powers inference for that workload ( OpenEvidence , Baseten ).",
+          "url": "https://x.com/vllm_project/status/2039870472092049458",
+          "canonical_url": "https://x.com/vllm_project/status/2039870472092049458",
+          "source_id": "ainews_twitter",
+          "source_name": "AINews AI Twitter Recap",
+          "source_role": "community_heat",
+          "source_type": "roundup",
+          "source_family": "industry",
+          "published_at": "Fri, 03 Apr 2026 05:44:39 GMT",
+          "tags": [
+            "ai-twitter-recap"
+          ],
+          "authors": [],
+          "signals": {
+            "activity": 80,
+            "github_stars": 0,
+            "hn_score": 0,
+            "upvotes": 0,
+            "daily_score": 0
+          },
+          "signal_score": 3.654,
+          "topic_refs": [
+            {
+              "topic_id": "5b9d0420e7d5",
+              "slug": "inference-infrastructure-and-real-deployments-got-credible-examples",
+              "headline": "Inference infrastructure and real deployments got credible examples",
+              "daily_route": "/hot/2026-04-04/topic/inference-infrastructure-and-real-deployments-got-credible-examples/"
+            }
+          ],
+          "spotlight_kinds": [],
+          "spotlight_primary_kind": "",
+          "spotlight_primary_label": "",
+          "spotlight_comment": "",
+          "title_zh": "推理基础设施和真实部署已有可信案例",
+          "summary_short_zh": "Baseten 和 OpenEvidence 都声称已在临床场景中实现超大规模生产使用，其中 OpenEvidence 表示美国超过 40% 的医生依赖它，而 Baseten 为该工作负载提供推理支持（OpenEvidence、Baseten）。",
+          "spotlight_comment_zh": ""
+        },
+        {
+          "id": "ainews-98dd81994c26",
+          "title": "The release of Gemma-4 is significant for its seamless integration with Unsloth Studio, providing a streamlined environment for developers",
+          "summary_short": "All GGUFs related to Gemma-4 can be accessed on Hugging Face , offering a comprehensive resource for those looking to implement or experiment with the model",
+          "url": "https://huggingface.co/collections/unsloth/gemma-4",
+          "canonical_url": "https://huggingface.co/collections/unsloth/gemma-4",
+          "source_id": "ainews",
+          "source_name": "AINews",
+          "source_role": "community_heat",
+          "source_type": "roundup",
+          "source_family": "industry",
+          "published_at": "Fri, 03 Apr 2026 05:44:39 GMT",
+          "tags": [
+            "community-roundup",
+            "google",
+            "huggingface",
+            "intel",
+            "ollama",
+            "unsloth",
+            "gemma-4",
+            "fchollet",
+            "demishassabis",
+            "clementdelangue",
+            "quixiai",
+            "googlegemma",
+            "ggerganov",
+            "osanseviero",
+            "maartengr",
+            "basecampbernie",
+            "prince_canuma",
+            "measure_plan",
+            "kimmonismus",
+            "anemll",
+            "arena",
+            "stochasticchasm",
+            "reach_vb",
+            "zeneca",
+            "everlier",
+            "erick_lindberg_",
+            "anomalistg",
+            "reasoning",
+            "agentic-workflows",
+            "multimodality",
+            "on-device-ai",
+            "local-inference",
+            "model-benchmarking",
+            "moe",
+            "vision",
+            "audio-processing",
+            "memory-optimization",
+            "open-source",
+            "model-performance"
+          ],
+          "authors": [],
+          "signals": {
+            "activity": 0,
+            "github_stars": 0,
+            "hn_score": 0,
+            "upvotes": 0,
+            "daily_score": 0
+          },
+          "signal_score": 3.171,
+          "topic_refs": [
+            {
+              "topic_id": "9da9c26f07c4",
+              "slug": "the-release-of-gemma-4-is-significant-for-its-seamless-integration-with-unsloth-studio-providing-a-streamlined-environment-for-developers",
+              "headline": "The release of Gemma-4 is significant for its seamless integration with Unsloth Studio, providing a streamlined environment for developers",
+              "daily_route": "/hot/2026-04-04/topic/the-release-of-gemma-4-is-significant-for-its-seamless-integration-with-unsloth-studio-providing-a-streamlined-environment-for-developers/"
+            }
+          ],
+          "spotlight_kinds": [],
+          "spotlight_primary_kind": "",
+          "spotlight_primary_label": "",
+          "spotlight_comment": "",
+          "title_zh": "Gemma-4 的发布意义重大，因为它与 Unsloth Studio 无缝集成，为开发者提供了更流畅的开发环境",
+          "summary_short_zh": "所有与 Gemma-4 相关的 GGUF 都可在 Hugging Face 上获取，为希望实现或试验该模型的人提供了全面资源",
+          "spotlight_comment_zh": ""
+        }
+      ],
+      "label_zh": "行业新闻",
+      "description_zh": "精选自新闻通讯、博客和社区来源的行业报道，内容扎实。"
+    }
+  ],
+  "paper_spotlight": [],
+  "topic_summary": [],
+  "featured_topics": [
+    {
+      "topic_id": "fb266051a6ba",
+      "slug": "openedclaude-claude-reviews-claude",
+      "headline": "openedclaude/claude-reviews-claude",
+      "category": "Product Release",
+      "summary_short": "Claude reads its own source code — 17-chapter architectural deep-dive into Claude Code v2.1.88. EN/ZH bilingual",
+      "why_it_matters": "This product release surfaced across 1 independent source(s).",
+      "key_takeaways": [
+        "Claude reads its own source code — 17-chapter architectural deep-dive into Claude Code v2.1.88. EN/ZH bilingual."
+      ],
+      "scores": {
+        "final": 10.0,
+        "quality": 9.0,
+        "heat": 3.0,
+        "importance": 6.0,
+        "occurrence": 2.95,
+        "display_priority": 7.454,
+        "confidence": 5.46
+      },
+      "source_tier": "community",
+      "source_names": [
+        "GitHub Trending Repos"
+      ],
+      "source_roles": [
+        "github_trend"
+      ],
+      "source_types": [
+        "repository"
+      ],
+      "llm_status": "featured",
+      "evidence": [
+        {
+          "title": "openedclaude/claude-reviews-claude",
+          "url": "https://github.com/openedclaude/claude-reviews-claude",
+          "source_name": "GitHub Trending Repos",
+          "published_at": "2026-03-31T12:58:46Z",
+          "title_zh": "openedclaude/claude-reviews-claude"
+        }
+      ],
+      "route": "/hot/2026-04-04/topic/openedclaude-claude-reviews-claude/",
+      "headline_zh": "openedclaude/claude-reviews-claude",
+      "summary_short_zh": "Claude 阅读自己的源代码——对 Claude Code v2.1.88 的 17 章架构深度解析，中英双语",
+      "why_it_matters_zh": "该产品发布出现在 1 个独立来源中。",
+      "category_zh": "产品发布",
+      "key_takeaways_zh": [
+        "Claude 阅读自己的源代码——对 Claude Code v2.1.88 的 17 章架构深度解析，中英双语。"
+      ]
+    },
+    {
+      "topic_id": "1466d0b2e801",
+      "slug": "windy3f3f3f3f-how-claude-code-works",
+      "headline": "Windy3f3f3f3f/how-claude-code-works",
+      "category": "Tooling",
+      "summary_short": "Deep dive into Claude Code internals — architecture, agent loop, context engineering, and more. / 深入解析 Claude Code 源码：架构、Agent 循环、上下文工程、工具系统等",
+      "why_it_matters": "This tooling surfaced across 1 independent source(s).",
+      "key_takeaways": [
+        "Deep dive into Claude Code internals — architecture, agent loop, context engineering, and more. / 深入解析 Claude Code 源码：架构、Agent 循环、上下文工程、工具系统等",
+        "🔍 Claude Code 开源了 50 万行代码，读不动？用 ~3000 行 TypeScript 从零复现核心架构，11 章分步教程带你理解 coding agent 精髓。Build your own Claude Code from scratch."
+      ],
+      "scores": {
+        "final": 9.647,
+        "quality": 9.0,
+        "heat": 4.0,
+        "importance": 6.0,
+        "occurrence": 3.4,
+        "display_priority": 7.463,
+        "confidence": 5.354
+      },
+      "source_tier": "community",
+      "source_names": [
+        "GitHub Trending Repos"
+      ],
+      "source_roles": [
+        "github_trend"
+      ],
+      "source_types": [
+        "repository"
+      ],
+      "llm_status": "featured",
+      "evidence": [
+        {
+          "title": "Windy3f3f3f3f/how-claude-code-works",
+          "url": "https://github.com/Windy3f3f3f3f/how-claude-code-works",
+          "source_name": "GitHub Trending Repos",
+          "published_at": "2026-03-31T12:25:40Z",
+          "title_zh": "Windy3f3f3f3f/how-claude-code-works"
+        },
+        {
+          "title": "Windy3f3f3f3f/claude-code-from-scratch",
+          "url": "https://github.com/Windy3f3f3f3f/claude-code-from-scratch",
+          "source_name": "GitHub Trending Repos",
+          "published_at": "2026-03-31T12:26:06Z",
+          "title_zh": "Windy3f3f3f3f/claude-code-from-scratch"
+        }
+      ],
+      "route": "/hot/2026-04-04/topic/windy3f3f3f3f-how-claude-code-works/",
+      "headline_zh": "Windy3f3f3f3f/how-claude-code-works",
+      "summary_short_zh": "深入解析 Claude Code 内部机制——架构、Agent 循环、上下文工程等。/ 深入解析 Claude Code 源码：架构、Agent 循环、上下文工程、工具系统等",
+      "why_it_matters_zh": "该工具出现在 1 个独立来源中。",
+      "category_zh": "工具",
+      "key_takeaways_zh": [
+        "深入解析 Claude Code 内部机制——架构、Agent 循环、上下文工程等。/ 深入解析 Claude Code 源码：架构、Agent 循环、上下文工程、工具系统等",
+        "🔍 Claude Code 开源了 50 万行代码，读不动？用约 3000 行 TypeScript 从零复现核心架构，11 章分步教程带你理解 coding agent 精髓。Build your own Claude Code from scratch."
+      ]
+    },
+    {
+      "topic_id": "5bac535b26cf",
+      "slug": "openai-takes-on-another-side-quest-buys-tech-focused-talk-show-tbpn",
+      "headline": "OpenAI takes on another \"side quest,\" buys tech-focused talk show TBPN",
+      "category": "Market Signal",
+      "summary_short": "OpenAI says program will remain in Los Angeles and will be editorially independent",
+      "why_it_matters": "This acquisition surfaced across 1 independent source(s).",
+      "key_takeaways": [
+        "OpenAI says program will remain in Los Angeles and will be editorially independent."
+      ],
+      "scores": {
+        "final": 9.5,
+        "quality": 9.0,
+        "heat": 3.0,
+        "importance": 5.0,
+        "occurrence": 2.95,
+        "display_priority": 7.229,
+        "confidence": 5.31
+      },
+      "source_tier": "trusted_analysis",
+      "source_names": [
+        "Ars Technica AI"
+      ],
+      "source_roles": [
+        "editorial_depth"
+      ],
+      "source_types": [
+        "blog_analysis"
+      ],
+      "llm_status": "featured",
+      "evidence": [
+        {
+          "title": "OpenAI takes on another \"side quest,\" buys tech-focused talk show TBPN",
+          "url": "https://arstechnica.com/ai/2026/04/openai-takes-on-another-side-quest-buys-tech-focused-talk-show-tbpn",
+          "source_name": "Ars Technica AI",
+          "published_at": "Fri, 03 Apr 2026 13:35:13 +0000",
+          "title_zh": "OpenAI 又开启了一项“支线任务”，收购科技访谈节目 TBPN"
+        }
+      ],
+      "route": "/hot/2026-04-04/topic/openai-takes-on-another-side-quest-buys-tech-focused-talk-show-tbpn/",
+      "headline_zh": "OpenAI 又开启了一项“支线任务”，收购科技访谈节目 TBPN",
+      "summary_short_zh": "OpenAI 表示该节目将继续留在洛杉矶，并保持编辑独立性",
+      "why_it_matters_zh": "该收购出现在 1 个独立来源中。",
+      "category_zh": "市场信号",
+      "key_takeaways_zh": [
+        "OpenAI 表示该节目将继续留在洛杉矶，并保持编辑独立性。"
+      ]
+    },
+    {
+      "topic_id": "50c5e7c3b348",
+      "slug": "openclaw-gives-users-yet-another-reason-to-be-freaked-out-about-security",
+      "headline": "OpenClaw gives users yet another reason to be freaked out about security",
+      "category": "Tooling",
+      "summary_short": "The viral AI agentic tool let attackers silently gain admin unauthenticated access",
+      "why_it_matters": "This tooling surfaced across 1 independent source(s).",
+      "key_takeaways": [
+        "The viral AI agentic tool let attackers silently gain admin unauthenticated access."
+      ],
+      "scores": {
+        "final": 5.75,
+        "quality": 5.0,
+        "heat": 3.0,
+        "importance": 5.0,
+        "occurrence": 2.95,
+        "display_priority": 5.542,
+        "confidence": 4.185
+      },
+      "source_tier": "trusted_analysis",
+      "source_names": [
+        "Ars Technica AI"
+      ],
+      "source_roles": [
+        "editorial_depth"
+      ],
+      "source_types": [
+        "blog_analysis"
+      ],
+      "llm_status": "featured",
+      "evidence": [
+        {
+          "title": "OpenClaw gives users yet another reason to be freaked out about security",
+          "url": "https://arstechnica.com/security/2026/04/heres-why-its-prudent-for-openclaw-users-to-assume-compromise",
+          "source_name": "Ars Technica AI",
+          "published_at": "Fri, 03 Apr 2026 20:30:15 +0000",
+          "title_zh": "OpenClaw 又给了用户一个对安全问题感到不安的理由"
+        }
+      ],
+      "route": "/hot/2026-04-04/topic/openclaw-gives-users-yet-another-reason-to-be-freaked-out-about-security/",
+      "headline_zh": "OpenClaw 又给了用户一个对安全问题感到不安的理由",
+      "summary_short_zh": "这款爆红的 AI agent 工具让攻击者能够在未认证情况下静默获取管理员权限",
+      "why_it_matters_zh": "该工具出现在 1 个独立来源中。",
+      "category_zh": "工具",
+      "key_takeaways_zh": [
+        "这款爆红的 AI agent 工具让攻击者能够在未认证情况下静默获取管理员权限。"
+      ]
+    },
+    {
+      "topic_id": "809355c90764",
+      "slug": "working-to-advance-the-nuclear-renaissance",
+      "headline": "Working to advance the nuclear renaissance",
+      "category": "Industry Update",
+      "summary_short": "Dean Price, assistant professor in the Department of Nuclear Science and Engineering, sees a bright future for nuclear power, and believes AI can help us realize that vision",
+      "why_it_matters": "This other surfaced across 1 independent source(s).",
+      "key_takeaways": [
+        "Dean Price, assistant professor in the Department of Nuclear Science and Engineering, sees a bright future for nuclear power, and believes AI can help us realize that vision."
+      ],
+      "scores": {
+        "final": 3.667,
+        "quality": 3.0,
+        "heat": 3.0,
+        "importance": 5.0,
+        "occurrence": 2.95,
+        "display_priority": 4.604,
+        "confidence": 3.56
+      },
+      "source_tier": "trusted_analysis",
+      "source_names": [
+        "MIT News AI"
+      ],
+      "source_roles": [
+        "editorial_depth"
+      ],
+      "source_types": [
+        "blog_analysis"
+      ],
+      "llm_status": "featured",
+      "evidence": [
+        {
+          "title": "Working to advance the nuclear renaissance",
+          "url": "https://news.mit.edu/2026/working-to-advance-nuclear-renaissance-dean-price-0403",
+          "source_name": "MIT News AI",
+          "published_at": "Fri, 03 Apr 2026 16:55:00 -0400",
+          "title_zh": "致力于推动核能复兴"
+        }
+      ],
+      "route": "/hot/2026-04-04/topic/working-to-advance-the-nuclear-renaissance/",
+      "headline_zh": "致力于推动核能复兴",
+      "summary_short_zh": "核科学与工程系助理教授 Dean Price 看好核能的光明前景，并认为 AI 能帮助我们实现这一愿景",
+      "why_it_matters_zh": "该其他内容出现在 1 个独立来源中。",
+      "category_zh": "行业动态",
+      "key_takeaways_zh": [
+        "核科学与工程系助理教授 Dean Price 看好核能的光明前景，并认为 AI 能帮助我们实现这一愿景。"
+      ]
+    }
+  ],
+  "category_sections": [
+    {
+      "category": "Industry Update",
+      "total_candidates": 7,
+      "topics": [
+        {
+          "topic_id": "e4739ee799cf",
+          "slug": "trump-ignores-biggest-reasons-his-ai-data-center-buildout-is-failing",
+          "headline": "Trump ignores biggest reasons his AI data center buildout is failing",
+          "category": "Industry Update",
+          "summary_short": "Nearly 50% of data center projects delayed as China holds key to power infrastructure",
+          "why_it_matters": "This industry move surfaced across 1 independent source(s).",
+          "key_takeaways": [],
+          "scores": {
+            "final": 5.0,
+            "quality": 4.0,
+            "heat": 3.0,
+            "importance": 5.0,
+            "occurrence": 2.95,
+            "display_priority": 4.204,
+            "confidence": 3.96
+          },
+          "source_tier": "trusted_analysis",
+          "source_names": [
+            "Ars Technica AI"
+          ],
+          "source_roles": [
+            "editorial_depth"
+          ],
+          "source_types": [
+            "blog_analysis"
+          ],
+          "llm_status": "candidate",
+          "evidence": [
+            {
+              "title": "Trump ignores biggest reasons his AI data center buildout is failing",
+              "url": "https://arstechnica.com/tech-policy/2026/04/sad-trumps-ai-data-center-push-is-failing-blame-his-own-tariffs",
+              "source_name": "Ars Technica AI",
+              "published_at": "Fri, 03 Apr 2026 20:43:14 +0000",
+              "title_zh": "Trump 无视其 AI 数据中心建设失败的最大原因"
+            }
+          ],
+          "route": "/hot/2026-04-04/topic/trump-ignores-biggest-reasons-his-ai-data-center-buildout-is-failing/",
+          "headline_zh": "Trump 无视其 AI 数据中心建设失败的最大原因",
+          "summary_short_zh": "近 50% 的数据中心项目被推迟，而中国掌握着电力基础设施的关键",
+          "why_it_matters_zh": "这一行业动向出现在 1 个独立来源中。",
+          "category_zh": "行业动态"
+        },
+        {
+          "topic_id": "5b9d0420e7d5",
+          "slug": "inference-infrastructure-and-real-deployments-got-credible-examples",
+          "headline": "Inference infrastructure and real deployments got credible examples",
+          "category": "Industry Update",
+          "summary_short": "Baseten and OpenEvidence both claimed very large-scale production use in clinical settings, with OpenEvidence saying over 40% of U.S. physicians rely on it and Baseten powers inference for that workload ( OpenEvidence , Baseten ).",
+          "why_it_matters": "This industry move surfaced across 1 independent source(s).",
+          "key_takeaways": [],
+          "scores": {
+            "final": 3.053,
+            "quality": 3.0,
+            "heat": 3.0,
+            "importance": 2.0,
+            "occurrence": 2.95,
+            "display_priority": 3.328,
+            "confidence": 3.376
+          },
+          "source_tier": "community",
+          "source_names": [
+            "AINews AI Twitter Recap"
+          ],
+          "source_roles": [
+            "community_heat"
+          ],
+          "source_types": [
+            "roundup"
+          ],
+          "llm_status": "candidate",
+          "evidence": [
+            {
+              "title": "Inference infrastructure and real deployments got credible examples",
+              "url": "https://x.com/vllm_project/status/2039870472092049458",
+              "source_name": "AINews AI Twitter Recap",
+              "published_at": "Fri, 03 Apr 2026 05:44:39 GMT",
+              "title_zh": "推理基础设施和真实部署已有可信案例"
+            }
+          ],
+          "route": "/hot/2026-04-04/topic/inference-infrastructure-and-real-deployments-got-credible-examples/",
+          "headline_zh": "推理基础设施和真实部署出现了可信案例",
+          "summary_short_zh": "Baseten 和 OpenEvidence 都声称已在临床场景中实现超大规模生产使用，其中 OpenEvidence 表示超过 40% 的美国医生依赖它，而 Baseten 为该工作负载提供推理支持（OpenEvidence、Baseten）。",
+          "why_it_matters_zh": "这一行业动态出现在 1 个独立来源中。",
+          "category_zh": "行业动态"
+        },
+        {
+          "topic_id": "6a87e33e40e4",
+          "slug": "the-cognitive-impact-of-coding-agents",
+          "headline": "The cognitive impact of coding agents",
+          "category": "Industry Update",
+          "summary_short": "<p>A fun thing about <a href=\" a podcast</a> with a professional like Lenny Rachitsky is that his team know how to slice the resulting video up into TikTok-sized short form vertical videos.",
+          "why_it_matters": "This tutorial surfaced across 1 independent source(s).",
+          "key_takeaways": [],
+          "scores": {
+            "final": 2.667,
+            "quality": 2.0,
+            "heat": 3.0,
+            "importance": 5.0,
+            "occurrence": 2.95,
+            "display_priority": 3.154,
+            "confidence": 3.26
+          },
+          "source_tier": "trusted_analysis",
+          "source_names": [
+            "Simon Willison's Blog"
+          ],
+          "source_roles": [
+            "editorial_depth"
+          ],
+          "source_types": [
+            "blog_analysis"
+          ],
+          "llm_status": "candidate",
+          "evidence": [
+            {
+              "title": "The cognitive impact of coding agents",
+              "url": "https://simonwillison.net/2026/Apr/3/cognitive-cost",
+              "source_name": "Simon Willison's Blog",
+              "published_at": "2026-04-03T23:57:04+00:00",
+              "title_zh": "编程代理的认知影响"
+            }
+          ],
+          "route": "/hot/2026-04-04/topic/the-cognitive-impact-of-coding-agents/",
+          "headline_zh": "编程代理的认知影响",
+          "summary_short_zh": "<p>与像 Lenny Rachitsky 这样的专业人士一起录制<a href=\" a podcast</a>的一件有趣的事是，他的团队知道如何把生成的视频切分成适合 TikTok 的竖屏短视频。",
+          "why_it_matters_zh": "本教程出现在 1 个独立来源中。",
+          "category_zh": "行业动态"
+        },
+        {
+          "topic_id": "8e62d6269fa9",
+          "slug": "the-ecosystem-was-unusually-ready-on-day-0",
+          "headline": "The ecosystem was unusually ready on day 0",
+          "category": "Industry Update",
+          "summary_short": "Support landed immediately across vLLM ( GPU, TPU, XPU simultaneously ), llama.cpp ( @ggerganov ), Ollama ( new models available ), Intel hardware ( Xeon, Xe GPU, Core Ultra ), Unsloth ( local run/fine-tune support ), Hugging Face Inference Endpoints ( one-click deploy ), and AI Studio / Google AI",
+          "why_it_matters": "This other surfaced across 1 independent source(s).",
+          "key_takeaways": [],
+          "scores": {
+            "final": 2.369,
+            "quality": 2.0,
+            "heat": 3.0,
+            "importance": 2.0,
+            "occurrence": 2.95,
+            "display_priority": 3.02,
+            "confidence": 3.171
+          },
+          "source_tier": "community",
+          "source_names": [
+            "AINews AI Twitter Recap"
+          ],
+          "source_roles": [
+            "community_heat"
+          ],
+          "source_types": [
+            "roundup"
+          ],
+          "llm_status": "candidate",
+          "evidence": [
+            {
+              "title": "The ecosystem was unusually ready on day 0",
+              "url": "https://x.com/GoogleAIStudio/status/2040090067709075732",
+              "source_name": "AINews AI Twitter Recap",
+              "published_at": "Fri, 03 Apr 2026 05:44:39 GMT",
+              "title_zh": "生态系统在第 0 天就异常完善"
+            }
+          ],
+          "route": "/hot/2026-04-04/topic/the-ecosystem-was-unusually-ready-on-day-0/",
+          "headline_zh": "生态系统在第 0 天就异常完善",
+          "summary_short_zh": "支持立即覆盖 vLLM（同时支持 GPU、TPU、XPU）、llama.cpp（@ggerganov）、Ollama（新模型已可用）、Intel 硬件（Xeon、Xe GPU、Core Ultra）、Unsloth（本地运行/微调支持）、Hugging Face Inference Endpoints（一键部署）以及 AI Studio / Google AI",
+          "why_it_matters_zh": "这条其他内容出现在 1 个独立来源中。",
+          "category_zh": "行业动态"
+        },
+        {
+          "topic_id": "9da9c26f07c4",
+          "slug": "the-release-of-gemma-4-is-significant-for-its-seamless-integration-with-unsloth-studio-providing-a-streamlined-environment-for-developers",
+          "headline": "The release of Gemma-4 is significant for its seamless integration with Unsloth Studio, providing a streamlined environment for developers",
+          "category": "Industry Update",
+          "summary_short": "All GGUFs related to Gemma-4 can be accessed on Hugging Face , offering a comprehensive resource for those looking to implement or experiment with the model",
+          "why_it_matters": "This other surfaced across 1 independent source(s).",
+          "key_takeaways": [],
+          "scores": {
+            "final": 2.369,
+            "quality": 2.0,
+            "heat": 3.0,
+            "importance": 2.0,
+            "occurrence": 2.95,
+            "display_priority": 3.02,
+            "confidence": 3.171
+          },
+          "source_tier": "community",
+          "source_names": [
+            "AINews"
+          ],
+          "source_roles": [
+            "community_heat"
+          ],
+          "source_types": [
+            "roundup"
+          ],
+          "llm_status": "candidate",
+          "evidence": [
+            {
+              "title": "The release of Gemma-4 is significant for its seamless integration with Unsloth Studio, providing a streamlined environment for developers",
+              "url": "https://huggingface.co/collections/unsloth/gemma-4",
+              "source_name": "AINews",
+              "published_at": "Fri, 03 Apr 2026 05:44:39 GMT",
+              "title_zh": "Gemma-4 的发布意义重大，因为它与 Unsloth Studio 无缝集成，为开发者提供了精简高效的环境"
+            }
+          ],
+          "route": "/hot/2026-04-04/topic/the-release-of-gemma-4-is-significant-for-its-seamless-integration-with-unsloth-studio-providing-a-streamlined-environment-for-developers/",
+          "headline_zh": "Gemma-4 的发布意义重大，因为它与 Unsloth Studio 无缝集成，为开发者提供了精简高效的环境",
+          "summary_short_zh": "所有与 Gemma-4 相关的 GGUF 都可在 Hugging Face 上获取，为希望实现或试验该模型的人提供了全面资源",
+          "why_it_matters_zh": "这条其他内容出现在 1 个独立来源中。",
+          "category_zh": "行业动态"
+        }
+      ],
+      "category_zh": "行业动态"
+    },
+    {
+      "category": "Research",
+      "total_candidates": 1,
+      "topics": [
+        {
+          "topic_id": "097790176293",
+          "slug": "gemma-4-and-qwen3-5-on-shared-benchmarks",
+          "headline": "Gemma 4 and Qwen3.5 on shared benchmarks",
+          "category": "Research",
+          "summary_short": "The image provides a comparative analysis of AI models, specifically Qwen3.5-27B , Gemma 4 31B , Qwen3.5-35B-A3B , and Gemma 4 26B-A4B , across various performance benchmarks. These benchmarks include categories like Knowledge & Reasoning, Coding, Agentic & Tools, and Frontier Difficulty.",
+          "why_it_matters": "This research paper surfaced across 1 independent source(s).",
+          "key_takeaways": [],
+          "scores": {
+            "final": 3.566,
+            "quality": 3.0,
+            "heat": 3.0,
+            "importance": 2.0,
+            "occurrence": 2.95,
+            "display_priority": 3.559,
+            "confidence": 3.53
+          },
+          "source_tier": "community",
+          "source_names": [
+            "AINews"
+          ],
+          "source_roles": [
+            "community_heat"
+          ],
+          "source_types": [
+            "roundup"
+          ],
+          "llm_status": "candidate",
+          "evidence": [
+            {
+              "title": "Gemma 4 and Qwen3.5 on shared benchmarks",
+              "url": "https://www.reddit.com/r/LocalLLaMA/comments/1saoyj7/gemma_4_and_qwen35_on_shared_benchmarks",
+              "source_name": "AINews",
+              "published_at": "Fri, 03 Apr 2026 05:44:39 GMT",
+              "title_zh": "Gemma 4 与 Qwen3.5 在共享基准上的表现"
+            }
+          ],
+          "route": "/hot/2026-04-04/topic/gemma-4-and-qwen3-5-on-shared-benchmarks/",
+          "headline_zh": "Gemma 4 与 Qwen3.5 在共享基准上的表现",
+          "summary_short_zh": "该图像对多个 AI 模型进行了对比分析，具体包括 Qwen3.5-27B、Gemma 4 31B、Qwen3.5-35B-A3B 和 Gemma 4 26B-A4B，涵盖多项性能基准。这些基准包括知识与推理、编程、代理与工具，以及前沿难度等类别。",
+          "why_it_matters_zh": "这篇研究论文出现在 1 个独立来源中。",
+          "category_zh": "研究"
+        }
+      ],
+      "category_zh": "研究"
+    }
+  ],
+  "long_tail_sections": [
+    {
+      "category": "Industry Update",
+      "total_candidates": 2,
+      "topics": [
+        {
+          "topic_id": "f8d67ec78239",
+          "slug": "cognitive-surrender-leads-ai-users-to-abandon-logical-thinking-research-finds",
+          "headline": "\"Cognitive surrender\" leads AI users to abandon logical thinking, research finds",
+          "category": "Industry Update",
+          "summary_short": "",
+          "why_it_matters": "This other surfaced across 1 independent source(s).",
+          "key_takeaways": [],
+          "scores": {
+            "final": 2.369,
+            "quality": 2.0,
+            "heat": 3.0,
+            "importance": 2.0,
+            "occurrence": 2.95,
+            "display_priority": 3.02,
+            "confidence": 3.171
+          },
+          "source_tier": "community",
+          "source_names": [
+            "Hacker News"
+          ],
+          "source_roles": [
+            "hn_discussion"
+          ],
+          "source_types": [
+            "discussion"
+          ],
+          "llm_status": "candidate",
+          "evidence": [
+            {
+              "title": "\"Cognitive surrender\" leads AI users to abandon logical thinking, research finds",
+              "url": "https://arstechnica.com/ai/2026/04/research-finds-ai-users-scarily-willing-to-surrender-their-cognition-to-llms",
+              "source_name": "Hacker News",
+              "published_at": "2026-04-03T21:26:13Z",
+              "title_zh": "研究发现，“认知投降”会导致 AI 用户放弃逻辑思考"
+            }
+          ],
+          "route": "/hot/2026-04-04/topic/cognitive-surrender-leads-ai-users-to-abandon-logical-thinking-research-finds/",
+          "headline_zh": "研究发现，“认知投降”会导致 AI 用户放弃逻辑思考",
+          "summary_short_zh": "",
+          "why_it_matters_zh": "这条其他内容出现在 1 个独立来源中。",
+          "category_zh": "行业动态"
+        },
+        {
+          "topic_id": "ee1ea5e74e6c",
+          "slug": "vulnerability-research-is-cooked",
+          "headline": "Vulnerability Research Is Cooked",
+          "category": "Industry Update",
+          "summary_short": "<p><strong><a href=\" Research Is Cooked</a></strong></p> Thomas Ptacek's take on the sudden and enormous impact the latest frontier models are having on the field of vulnerability research.</p> <blockquote> <p>Within the next few months, coding agents will drastically alter both the practice and",
+          "why_it_matters": "This opinion surfaced across 1 independent source(s).",
+          "key_takeaways": [],
+          "scores": {
+            "final": 2.0,
+            "quality": 2.0,
+            "heat": 3.0,
+            "importance": 5.0,
+            "occurrence": 2.95,
+            "display_priority": 2.854,
+            "confidence": 3.06
+          },
+          "source_tier": "trusted_analysis",
+          "source_names": [
+            "Simon Willison's Blog"
+          ],
+          "source_roles": [
+            "editorial_depth"
+          ],
+          "source_types": [
+            "blog_analysis"
+          ],
+          "llm_status": "candidate",
+          "evidence": [
+            {
+              "title": "Vulnerability Research Is Cooked",
+              "url": "https://simonwillison.net/2026/Apr/3/vulnerability-research-is-cooked",
+              "source_name": "Simon Willison's Blog",
+              "published_at": "2026-04-03T23:59:08+00:00",
+              "title_zh": "漏洞研究完蛋了"
+            }
+          ],
+          "route": "/hot/2026-04-04/topic/vulnerability-research-is-cooked/",
+          "headline_zh": "漏洞研究完蛋了",
+          "summary_short_zh": "<p><strong><a href=\" Research Is Cooked</a></strong></p> Thomas Ptacek 对最新前沿模型正在给漏洞研究领域带来的突然且巨大影响的看法。</p> <blockquote> <p>在接下来的几个月里，编程代理将彻底改变实践以及",
+          "why_it_matters_zh": "这篇观点文章出现在 1 个独立来源中。",
+          "category_zh": "行业动态"
+        }
+      ],
+      "category_zh": "行业动态"
+    }
+  ],
+  "watchlist": [
+    {
+      "topic_id": "af44265a1285",
+      "slug": "kuberwastaken-claurst",
+      "headline": "Kuberwastaken/claurst",
+      "category": "Tooling",
+      "summary_short": "Your favorite Terminal Coding Agent, now in Rust",
+      "why_it_matters": "This tooling surfaced across 1 independent source(s).",
+      "key_takeaways": [],
+      "scores": {
+        "final": 6.785,
+        "quality": 6.0,
+        "heat": 3.0,
+        "importance": 6.0,
+        "occurrence": 2.95,
+        "display_priority": 5.457,
+        "confidence": 4.495
+      },
+      "source_tier": "community",
+      "source_names": [
+        "GitHub Trending Repos"
+      ],
+      "source_roles": [
+        "github_trend"
+      ],
+      "source_types": [
+        "repository"
+      ],
+      "llm_status": "watchlist",
+      "evidence": [
+        {
+          "title": "Kuberwastaken/claurst",
+          "url": "https://github.com/Kuberwastaken/claurst",
+          "source_name": "GitHub Trending Repos",
+          "published_at": "2026-03-31T09:23:58Z",
+          "title_zh": "Kuberwastaken/claurst"
+        }
+      ],
+      "route": "/hot/2026-04-04/topic/kuberwastaken-claurst/",
+      "headline_zh": "Kuberwastaken/claurst",
+      "summary_short_zh": "你最喜欢的终端编程代理，现在用 Rust 编写",
+      "why_it_matters_zh": "这款工具出现在 1 个独立来源中。",
+      "category_zh": "工具"
+    },
+    {
+      "topic_id": "568a3282d2ce",
+      "slug": "tvytlx-ai-agent-deep-dive",
+      "headline": "tvytlx/ai-agent-deep-dive",
+      "category": "Tooling",
+      "summary_short": "AI Agent 源码深度研究报告",
+      "why_it_matters": "This tooling surfaced across 1 independent source(s).",
+      "key_takeaways": [],
+      "scores": {
+        "final": 6.785,
+        "quality": 6.0,
+        "heat": 3.0,
+        "importance": 6.0,
+        "occurrence": 2.95,
+        "display_priority": 5.457,
+        "confidence": 4.495
+      },
+      "source_tier": "community",
+      "source_names": [
+        "GitHub Trending Repos"
+      ],
+      "source_roles": [
+        "github_trend"
+      ],
+      "source_types": [
+        "repository"
+      ],
+      "llm_status": "watchlist",
+      "evidence": [
+        {
+          "title": "tvytlx/ai-agent-deep-dive",
+          "url": "https://github.com/tvytlx/ai-agent-deep-dive",
+          "source_name": "GitHub Trending Repos",
+          "published_at": "2026-03-31T11:27:01Z",
+          "title_zh": "tvytlx/ai-agent-deep-dive"
+        }
+      ],
+      "route": "/hot/2026-04-04/topic/tvytlx-ai-agent-deep-dive/",
+      "headline_zh": "tvytlx/ai-agent-deep-dive",
+      "summary_short_zh": "AI Agent 源码深度研究报告",
+      "why_it_matters_zh": "该工具在 1 个独立来源中出现。",
+      "category_zh": "工具"
+    },
+    {
+      "topic_id": "727e82a52462",
+      "slug": "lintsinghua-claude-code-book",
+      "headline": "lintsinghua/claude-code-book",
+      "category": "Tooling",
+      "summary_short": "《御舆：解码 Agent Harness》42万字拆解 AI Agent 的Harness骨架与神经 —— Claude Code 架构深度剖析，15 章从对话循环到构建你自己的 Agent Harness。在线阅读网站：",
+      "why_it_matters": "This tooling surfaced across 1 independent source(s).",
+      "key_takeaways": [],
+      "scores": {
+        "final": 6.785,
+        "quality": 6.0,
+        "heat": 3.0,
+        "importance": 6.0,
+        "occurrence": 2.95,
+        "display_priority": 5.457,
+        "confidence": 4.495
+      },
+      "source_tier": "community",
+      "source_names": [
+        "GitHub Trending Repos"
+      ],
+      "source_roles": [
+        "github_trend"
+      ],
+      "source_types": [
+        "repository"
+      ],
+      "llm_status": "watchlist",
+      "evidence": [
+        {
+          "title": "lintsinghua/claude-code-book",
+          "url": "https://github.com/lintsinghua/claude-code-book",
+          "source_name": "GitHub Trending Repos",
+          "published_at": "2026-03-31T18:00:16Z",
+          "title_zh": "lintsinghua/claude-code-book"
+        }
+      ],
+      "route": "/hot/2026-04-04/topic/lintsinghua-claude-code-book/",
+      "headline_zh": "lintsinghua/claude-code-book",
+      "summary_short_zh": "《御舆：解码 Agent Harness》42万字拆解 AI Agent 的Harness骨架与神经 —— Claude Code 架构深度剖析，15 章从对话循环到构建你自己的 Agent Harness。在线阅读网站：",
+      "why_it_matters_zh": "该工具在 1 个独立来源中出现。",
+      "category_zh": "工具"
+    }
+  ],
+  "x_buzz": [
+    {
+      "title": "Gemma 4 and Qwen3.5 on shared benchmarks",
+      "summary": "Gemma 4 and Qwen3.5 on shared benchmarks (Activity: 1223): The image provides a comparative analysis of AI models, specifically Qwen3.5-27B , Gemma 4 31B , Qwen3.5-35B-A3B , and Gemma 4 26B-A4B , across various performance benchmarks. These benchmarks include categories like Knowledge & Reasoning, Coding, Agentic & Tools, and Frontier Difficulty. The Qwen models generally outperform the Gemma models , particularly excelling in the 'Frontier Difficulty without tools' category. This suggests that Qwen models have...",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1saoyj7/gemma_4_and_qwen35_on_shared_benchmarks",
+      "source_id": "ainews",
+      "source_name": "AINews",
+      "source_role": "community_heat",
+      "linked_topic": ""
+    },
+    {
+      "title": "OpenAI takes on another \"side quest,\" buys tech-focused talk show TBPN",
+      "summary": "OpenAI says program will remain in Los Angeles and will be editorially independent.",
+      "url": "https://arstechnica.com/ai/2026/04/openai-takes-on-another-side-quest-buys-tech-focused-talk-show-tbpn",
+      "source_id": "analysis_arstechnica_ai",
+      "source_name": "Ars Technica AI",
+      "source_role": "editorial_depth",
+      "linked_topic": "OpenAI takes on another \"side quest,\" buys tech-focused talk show TBPN"
+    },
+    {
+      "title": "Working to advance the nuclear renaissance",
+      "summary": "Dean Price, assistant professor in the Department of Nuclear Science and Engineering, sees a bright future for nuclear power, and believes AI can help us realize that vision.",
+      "url": "https://news.mit.edu/2026/working-to-advance-nuclear-renaissance-dean-price-0403",
+      "source_id": "analysis_mit_ai_news",
+      "source_name": "MIT News AI",
+      "source_role": "editorial_depth",
+      "linked_topic": "Working to advance the nuclear renaissance"
+    },
+    {
+      "title": "OpenClaw gives users yet another reason to be freaked out about security",
+      "summary": "The viral AI agentic tool let attackers silently gain admin unauthenticated access.",
+      "url": "https://arstechnica.com/security/2026/04/heres-why-its-prudent-for-openclaw-users-to-assume-compromise",
+      "source_id": "analysis_arstechnica_ai",
+      "source_name": "Ars Technica AI",
+      "source_role": "editorial_depth",
+      "linked_topic": "OpenClaw gives users yet another reason to be freaked out about security"
+    },
+    {
+      "title": "The cognitive impact of coding agents",
+      "summary": "<p>A fun thing about <a href=\"https://simonwillison.net/2026/Apr/2/lennys-podcast/\">recording a podcast</a> with a professional like Lenny Rachitsky is that his team know how to slice the resulting video up into TikTok-sized short form vertical videos. Here's <a href=\"https://x.com/lennysan/status/2039845666680176703\">one he shared on Twitter today</a> which ended up attracting over 1.1m views!</p> <p><video controls=\"controls\" poster=\"https://static.simonwillison.net/static/2026/cognitive-cost-poster.jpg\" preload=\"none\" src=\"https://static.simonwillison.net/static/2026/cognitive-cost.mp4\" style=\"display: block; width: 100%; height: auto; margin: 0 auto;\"></video> </p> <p>That was 48 seconds. Our <a href=\"https://simonwillison.net/2026/Apr/2/lennys-podcast/\">full conversation</a> lasted...",
+      "url": "https://simonwillison.net/2026/Apr/3/cognitive-cost",
+      "source_id": "analysis_simon_willison",
+      "source_name": "Simon Willison's Blog",
+      "source_role": "editorial_depth",
+      "linked_topic": ""
+    }
+  ]
+}

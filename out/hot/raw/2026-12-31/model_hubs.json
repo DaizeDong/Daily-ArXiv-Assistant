@@ -1,0 +1,72 @@
+[
+  {
+    "source_id": "hf_models_inclusionai",
+    "source_name": "Ant Ling on Hugging Face",
+    "source_role": "official_news",
+    "source_type": "model_release",
+    "title": "Ant Ling released LLaDA3.0-Air-Preview",
+    "summary": "Weights for inclusionAI/LLaDA3.0-Air-Preview appeared on the hub. Pipeline tags: safetensors, llada3_moe_vl, llada, mixture-of-experts, block-diffusion, self-speculative-decoding. 214 downloads, 45 likes at collection time.",
+    "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+    "canonical_url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+    "published_at": "2026-12-30T08:16:34.000Z",
+    "tags": [
+      "safetensors",
+      "llada3_moe_vl",
+      "llada",
+      "mixture-of-experts",
+      "block-diffusion",
+      "self-speculative-decoding",
+      "sglang",
+      "image-text-to-text",
+      "conversational",
+      "custom_code",
+      "zh",
+      "en"
+    ],
+    "authors": [],
+    "metadata": {
+      "is_official": true,
+      "publisher": "Ant Ling",
+      "model_id": "inclusionAI/LLaDA3.0-Air-Preview",
+      "downloads": 214,
+      "likes": 45
+    },
+    "verified_first_date": null,
+    "provenance": ""
+  },
+  {
+    "source_id": "hf_models_inclusionai",
+    "source_name": "Ant Ling on Hugging Face",
+    "source_role": "official_news",
+    "source_type": "model_release",
+    "title": "Ant Ling released LLaDA3.0-Live-GUFF",
+    "summary": "Weights for inclusionAI/LLaDA3.0-Live-GUFF appeared on the hub. Pipeline tags: gguf, speech-to-speech, llada, full-duplex, audio-to-audio, zh. 0 downloads, 5 likes at collection time.",
+    "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Live-GUFF",
+    "canonical_url": "https://huggingface.co/inclusionAI/LLaDA3.0-Live-GUFF",
+    "published_at": "2026-12-30T08:13:26.000Z",
+    "tags": [
+      "gguf",
+      "speech-to-speech",
+      "llada",
+      "full-duplex",
+      "audio-to-audio",
+      "zh",
+      "en",
+      "arxiv:2612.44721",
+      "base_model:inclusionAI/LLaDA3.0-Live",
+      "base_model:quantized:inclusionAI/LLaDA3.0-Live",
+      "endpoints_compatible",
+      "region:us"
+    ],
+    "authors": [],
+    "metadata": {
+      "is_official": true,
+      "publisher": "Ant Ling",
+      "model_id": "inclusionAI/LLaDA3.0-Live-GUFF",
+      "downloads": 0,
+      "likes": 5
+    },
+    "verified_first_date": null,
+    "provenance": ""
+  }
+]

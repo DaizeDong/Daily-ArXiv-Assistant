@@ -6,35 +6,147 @@
     "year": "../../archive/2026/"
   },
   "totals": {
-    "days": 1,
-    "featured_topics": 5,
-    "source_items": 26,
-    "topic_summary": 1
+    "days": 193,
+    "featured_topics": 928,
+    "source_items": 6105,
+    "topic_summary": 368
   },
   "source_section_totals": {
-    "official": 7,
-    "market-signals": 0,
-    "analysis": 8,
-    "papers": 0,
-    "github": 6,
-    "industry": 5
+    "official": 1291,
+    "market-signals": 233,
+    "analysis": 1446,
+    "papers": 995,
+    "github": 1111,
+    "industry": 1029
   },
   "months": [
     {
-      "month": "2026-09",
-      "days": 1,
-      "featured_topics": 5,
-      "source_items": 26,
-      "topic_summary": 1,
+      "month": "2026-03",
+      "days": 13,
+      "featured_topics": 60,
+      "source_items": 297,
+      "topic_summary": 11,
       "source_section_totals": {
-        "official": 7,
+        "official": 47,
         "market-signals": 0,
+        "analysis": 31,
+        "papers": 132,
+        "github": 39,
+        "industry": 48
+      },
+      "route": "/hot/2026-03/"
+    },
+    {
+      "month": "2026-04",
+      "days": 29,
+      "featured_topics": 145,
+      "source_items": 1068,
+      "topic_summary": 86,
+      "source_section_totals": {
+        "official": 206,
+        "market-signals": 40,
+        "analysis": 215,
+        "papers": 274,
+        "github": 172,
+        "industry": 161
+      },
+      "route": "/hot/2026-04/"
+    },
+    {
+      "month": "2026-05",
+      "days": 29,
+      "featured_topics": 145,
+      "source_items": 972,
+      "topic_summary": 59,
+      "source_section_totals": {
+        "official": 196,
+        "market-signals": 36,
+        "analysis": 224,
+        "papers": 198,
+        "github": 168,
+        "industry": 150
+      },
+      "route": "/hot/2026-05/"
+    },
+    {
+      "month": "2026-06",
+      "days": 30,
+      "featured_topics": 150,
+      "source_items": 939,
+      "topic_summary": 47,
+      "source_section_totals": {
+        "official": 205,
+        "market-signals": 48,
+        "analysis": 240,
+        "papers": 114,
+        "github": 180,
+        "industry": 152
+      },
+      "route": "/hot/2026-06/"
+    },
+    {
+      "month": "2026-07",
+      "days": 31,
+      "featured_topics": 155,
+      "source_items": 933,
+      "topic_summary": 60,
+      "source_section_totals": {
+        "official": 197,
+        "market-signals": 39,
+        "analysis": 248,
+        "papers": 93,
+        "github": 186,
+        "industry": 170
+      },
+      "route": "/hot/2026-07/"
+    },
+    {
+      "month": "2026-08",
+      "days": 31,
+      "featured_topics": 155,
+      "source_items": 949,
+      "topic_summary": 50,
+      "source_section_totals": {
+        "official": 212,
+        "market-signals": 40,
+        "analysis": 248,
+        "papers": 91,
+        "github": 186,
+        "industry": 172
+      },
+      "route": "/hot/2026-08/"
+    },
+    {
+      "month": "2026-09",
+      "days": 29,
+      "featured_topics": 115,
+      "source_items": 905,
+      "topic_summary": 53,
+      "source_section_totals": {
+        "official": 218,
+        "market-signals": 29,
+        "analysis": 232,
+        "papers": 81,
+        "github": 174,
+        "industry": 171
+      },
+      "route": "/hot/2026-09/"
+    },
+    {
+      "month": "2026-12",
+      "days": 1,
+      "featured_topics": 3,
+      "source_items": 42,
+      "topic_summary": 2,
+      "source_section_totals": {
+        "official": 10,
+        "market-signals": 1,
         "analysis": 8,
-        "papers": 0,
+        "papers": 12,
         "github": 6,
         "industry": 5
       },
-      "route": "/hot/2026-09/"
+      "route": "/hot/2026-12/"
     }
   ]
 }

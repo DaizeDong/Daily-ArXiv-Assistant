@@ -1,0 +1,363 @@
+[
+  {
+    "source_id": "aws_ai_blog",
+    "source_name": "AWS AI Blog",
+    "source_role": "official_news",
+    "source_type": "official_blog",
+    "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+    "summary": "Amazon SageMaker AI inference recommendations now run on your Amazon SageMaker HyperPod clusters. A recommendation job benchmarks candidate serving configurations on a node it adds to your cluster, against your own traffic, and returns a ranked, deployment-ready Kubernetes manifest for each one.",
+    "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters",
+    "canonical_url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters",
+    "published_at": "Wed, 30 Dec 2026 23:30:18 +0000",
+    "tags": [],
+    "authors": [],
+    "metadata": {
+      "is_official": true,
+      "publisher": "AWS AI Blog"
+    },
+    "verified_first_date": null,
+    "provenance": ""
+  },
+  {
+    "source_id": "aws_ai_blog",
+    "source_name": "AWS AI Blog",
+    "source_role": "official_news",
+    "source_type": "official_blog",
+    "title": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
+    "summary": "Senpex, a last-mile delivery platform across the US and Canada, built a self-serve logistics agent on Amazon Bedrock AgentCore. Dispatchers now query live operational data in plain language, often in under 60 seconds, and driver performance reports generate automatically. See how New Math Data built the MCP server.",
+    "url": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore",
+    "canonical_url": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore",
+    "published_at": "Wed, 30 Dec 2026 19:26:23 +0000",
+    "tags": [],
+    "authors": [],
+    "metadata": {
+      "is_official": true,
+      "publisher": "AWS AI Blog"
+    },
+    "verified_first_date": null,
+    "provenance": ""
+  },
+  {
+    "source_id": "aws_ai_blog",
+    "source_name": "AWS AI Blog",
+    "source_role": "official_news",
+    "source_type": "official_blog",
+    "title": "Dropbox transforms product launch process with AWS Quick",
+    "summary": "Learn how Dropbox used AWS Quick to automate product launch readiness. The Launch Readiness Content Orchestration Platform (LRCOP) replaces a 40-hour manual process of compiling release notes, FAQs, and support guides from more than 20 systems with an AI pipeline built on AWS Quick Flows and Knowledge Bases that non-technical teams own.",
+    "url": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick",
+    "canonical_url": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick",
+    "published_at": "Wed, 30 Dec 2026 16:32:47 +0000",
+    "tags": [],
+    "authors": [],
+    "metadata": {
+      "is_official": true,
+      "publisher": "AWS AI Blog"
+    },
+    "verified_first_date": null,
+    "provenance": ""
+  },
+  {
+    "source_id": "aws_ai_blog",
+    "source_name": "AWS AI Blog",
+    "source_role": "official_news",
+    "source_type": "official_blog",
+    "title": "From first sign-in to working app: AWS Quick User Group – Bengaluru",
+    "summary": "Recap of the first AWS Quick User Group meetup in India and the APAC region, held in Bengaluru on October 13, 2026. Ninety-nine attendees, most seeing agentic AI for the first time, each built a working app in one afternoon. See how a consultant uses AWS Quick each week, what beginners built, and how to start with the free web version and the self-paced workshop.",
+    "url": "https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru",
+    "canonical_url": "https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru",
+    "published_at": "Wed, 30 Dec 2026 16:30:52 +0000",
+    "tags": [],
+    "authors": [],
+    "metadata": {
+      "is_official": true,
+      "publisher": "AWS AI Blog"
+    },
+    "verified_first_date": null,
+    "provenance": ""
+  },
+  {
+    "source_id": "stability_blog",
+    "source_name": "Stability AI Blog",
+    "source_role": "official_news",
+    "source_type": "official_blog",
+    "title": "Make an audio model yours: Introducing Signature Models",
+    "summary": "Adapt Stable Audio 3 to your signature sound and start training in minutes. Learn how to train and use your first model here.",
+    "url": "https://stability.ai/news-updates/introducing-stable-audio-signature-models",
+    "canonical_url": "https://stability.ai/news-updates/introducing-stable-audio-signature-models",
+    "published_at": null,
+    "tags": [],
+    "authors": [],
+    "metadata": {
+      "is_official": true,
+      "publisher": "Stability AI Blog"
+    },
+    "verified_first_date": null,
+    "provenance": ""
+  },
+  {
+    "source_id": "stability_blog",
+    "source_name": "Stability AI Blog",
+    "source_role": "official_news",
+    "source_type": "official_blog",
+    "title": "The Entertainment Industry’s Biggest Names Back Stability AI in Latest Funding Round",
+    "summary": "We've closed our Series B, bringing total funding to $232M under new leadership. This round welcomes entertainment titans Electronic Arts, Sony Music Group, Universal Music Group, Warner Music Group, and more.",
+    "url": "https://stability.ai/news-updates/stability-ai-latest-funding-backed-by-entertainment-industry-biggest-names",
+    "canonical_url": "https://stability.ai/news-updates/stability-ai-latest-funding-backed-by-entertainment-industry-biggest-names",
+    "published_at": null,
+    "tags": [],
+    "authors": [],
+    "metadata": {
+      "is_official": true,
+      "publisher": "Stability AI Blog"
+    },
+    "verified_first_date": null,
+    "provenance": ""
+  },
+  {
+    "source_id": "stability_blog",
+    "source_name": "Stability AI Blog",
+    "source_role": "official_news",
+    "source_type": "official_blog",
+    "title": "Sharing a new way to work with Stable Audio",
+    "summary": "We’re sharing two new ways for you to use Stable Audio 3.0. We now have a DAW plugin and a more advanced generation experience on StableAudio.com .",
+    "url": "https://stability.ai/news-updates/sharing-a-new-way-to-work-with-stable-audio",
+    "canonical_url": "https://stability.ai/news-updates/sharing-a-new-way-to-work-with-stable-audio",
+    "published_at": null,
+    "tags": [],
+    "authors": [],
+    "metadata": {
+      "is_official": true,
+      "publisher": "Stability AI Blog"
+    },
+    "verified_first_date": null,
+    "provenance": ""
+  },
+  {
+    "source_id": "stability_blog",
+    "source_name": "Stability AI Blog",
+    "source_role": "official_news",
+    "source_type": "official_blog",
+    "title": "Meet Stable Audio 3.0, the model family built for artistic experimentation with open-weight models",
+    "summary": "We're releasing Stable Audio 3.0, a model family trained on fully licensed data, designed to be the foundation for what the audio community builds next.",
+    "url": "https://stability.ai/news-updates/meet-stable-audio-3-the-model-family-built-for-artistic-experimentation-with-open-weight-models",
+    "canonical_url": "https://stability.ai/news-updates/meet-stable-audio-3-the-model-family-built-for-artistic-experimentation-with-open-weight-models",
+    "published_at": null,
+    "tags": [],
+    "authors": [],
+    "metadata": {
+      "is_official": true,
+      "publisher": "Stability AI Blog"
+    },
+    "verified_first_date": null,
+    "provenance": ""
+  },
+  {
+    "source_id": "stability_blog",
+    "source_name": "Stability AI Blog",
+    "source_role": "official_news",
+    "source_type": "official_blog",
+    "title": "Introducing Brand Studio: The creative production platform powered by your brand",
+    "summary": "We’re excited to introduce Brand Studio by Stability AI, the end-to-end creative production platform powered by your brand.",
+    "url": "https://stability.ai/news-updates/brand-studio-by-stability-ai-creative-production-platform-for-brands",
+    "canonical_url": "https://stability.ai/news-updates/brand-studio-by-stability-ai-creative-production-platform-for-brands",
+    "published_at": null,
+    "tags": [],
+    "authors": [],
+    "metadata": {
+      "is_official": true,
+      "publisher": "Stability AI Blog"
+    },
+    "verified_first_date": null,
+    "provenance": ""
+  },
+  {
+    "source_id": "stability_blog",
+    "source_name": "Stability AI Blog",
+    "source_role": "official_news",
+    "source_type": "official_blog",
+    "title": "Stability AI Joins the Tech Coalition",
+    "summary": "We’re pleased to share that Stability AI has joined the Tech Coalition, a global alliance of leading technology companies working together to combat online child sexual exploitation and abuse.",
+    "url": "https://stability.ai/news-updates/stability-ai-joins-the-tech-coalition",
+    "canonical_url": "https://stability.ai/news-updates/stability-ai-joins-the-tech-coalition",
+    "published_at": null,
+    "tags": [],
+    "authors": [],
+    "metadata": {
+      "is_official": true,
+      "publisher": "Stability AI Blog"
+    },
+    "verified_first_date": null,
+    "provenance": ""
+  },
+  {
+    "source_id": "stability_blog",
+    "source_name": "Stability AI Blog",
+    "source_role": "official_news",
+    "source_type": "official_blog",
+    "title": "Warner Music Group and Stability AI Join Forces To Build The Next Generation Of Responsible AI Tools For Music Creation",
+    "summary": "Warner Music Group and Stability AI today announced a collaborative effort to advance the use of responsible AI in music creation, combining WMG’s long-standing advocacy for principled innovation with Stability AI’s expertise and leadership in commercially-safe generative audio.",
+    "url": "https://stability.ai/news-updates/warner-music-group-and-stability-ai-join-forces-to-build-next-gen-tools",
+    "canonical_url": "https://stability.ai/news-updates/warner-music-group-and-stability-ai-join-forces-to-build-next-gen-tools",
+    "published_at": null,
+    "tags": [],
+    "authors": [],
+    "metadata": {
+      "is_official": true,
+      "publisher": "Stability AI Blog"
+    },
+    "verified_first_date": null,
+    "provenance": ""
+  },
+  {
+    "source_id": "stability_blog",
+    "source_name": "Stability AI Blog",
+    "source_role": "official_news",
+    "source_type": "official_blog",
+    "title": "Universal Music Group and Stability AI Announce Strategic Alliance to Co-Develop Professional AI Music Creation Tools",
+    "summary": "Universal Music Group and Stability AI today announced a strategic alliance to develop next-generation professional music creation tools, powered by responsibly trained generative AI and built to support the creative process of artists, producers and songwriters globally.",
+    "url": "https://stability.ai/news-updates/universal-music-group-and-stability-ai-announce-strategic-alliance",
+    "canonical_url": "https://stability.ai/news-updates/universal-music-group-and-stability-ai-announce-strategic-alliance",
+    "published_at": null,
+    "tags": [],
+    "authors": [],
+    "metadata": {
+      "is_official": true,
+      "publisher": "Stability AI Blog"
+    },
+    "verified_first_date": null,
+    "provenance": ""
+  },
+  {
+    "source_id": "huggingface_blog",
+    "source_name": "Hugging Face Blog",
+    "source_role": "official_news",
+    "source_type": "official_blog",
+    "title": "Kreflux-Reward-27B: Scaling Single-Pass Scalar Reward Modeling on Qwen3.5-27B",
+    "summary": "",
+    "url": "https://huggingface.co/blog/Kreflux/kreflux-reward-27b",
+    "canonical_url": "https://huggingface.co/blog/Kreflux/kreflux-reward-27b",
+    "published_at": "2026-12-30T17:48:12+00:00",
+    "tags": [],
+    "authors": [],
+    "metadata": {
+      "is_official": true,
+      "publisher": "Hugging Face Blog"
+    },
+    "verified_first_date": null,
+    "provenance": ""
+  },
+  {
+    "source_id": "huggingface_blog",
+    "source_name": "Hugging Face Blog",
+    "source_role": "official_news",
+    "source_type": "official_blog",
+    "title": "Open audio AI 2026 in 42 releases, and what's next",
+    "summary": "",
+    "url": "https://huggingface.co/blog/bezzam/audio-2026",
+    "canonical_url": "https://huggingface.co/blog/bezzam/audio-2026",
+    "published_at": "2026-12-30T11:41:22+00:00",
+    "tags": [],
+    "authors": [],
+    "metadata": {
+      "is_official": true,
+      "publisher": "Hugging Face Blog"
+    },
+    "verified_first_date": null,
+    "provenance": ""
+  },
+  {
+    "source_id": "huggingface_blog",
+    "source_name": "Hugging Face Blog",
+    "source_role": "official_news",
+    "source_type": "official_blog",
+    "title": "LingYu Real-World Robotics Dataset V1.1.0 — 47 Tasks & Long-Horizon Demonstrations",
+    "summary": "",
+    "url": "https://huggingface.co/blog/LingYu-Robotics/lingyu-real-world-robotics-dataset-v110-47-tasks",
+    "canonical_url": "https://huggingface.co/blog/LingYu-Robotics/lingyu-real-world-robotics-dataset-v110-47-tasks",
+    "published_at": "2026-12-30T05:49:56+00:00",
+    "tags": [],
+    "authors": [],
+    "metadata": {
+      "is_official": true,
+      "publisher": "Hugging Face Blog"
+    },
+    "verified_first_date": null,
+    "provenance": ""
+  },
+  {
+    "source_id": "xai_blog",
+    "source_name": "xAI Blog",
+    "source_role": "official_news",
+    "source_type": "official_blog",
+    "title": "Introducing Grok 5",
+    "summary": "Product Dec 31, 2026",
+    "url": "https://x.ai/news/grok-5",
+    "canonical_url": "https://x.ai/news/grok-5",
+    "published_at": "2026-12-31T00:00:00+00:00",
+    "tags": [],
+    "authors": [],
+    "metadata": {
+      "is_official": true,
+      "publisher": "xAI Blog"
+    },
+    "verified_first_date": null,
+    "provenance": ""
+  },
+  {
+    "source_id": "cerebras_blog",
+    "source_name": "Cerebras Blog",
+    "source_role": "official_news",
+    "source_type": "official_blog",
+    "title": "Investor Relations",
+    "summary": "",
+    "url": "https://investors.cerebras.ai",
+    "canonical_url": "https://investors.cerebras.ai",
+    "published_at": null,
+    "tags": [],
+    "authors": [],
+    "metadata": {
+      "is_official": true,
+      "publisher": "Cerebras Blog"
+    },
+    "verified_first_date": null,
+    "provenance": ""
+  },
+  {
+    "source_id": "minimax_blog",
+    "source_name": "MiniMax",
+    "source_role": "official_news",
+    "source_type": "official_blog",
+    "title": "MiniMax Code",
+    "summary": "",
+    "url": "https://agent.minimax.io",
+    "canonical_url": "https://agent.minimax.io",
+    "published_at": null,
+    "tags": [],
+    "authors": [],
+    "metadata": {
+      "is_official": true,
+      "publisher": "MiniMax"
+    },
+    "verified_first_date": null,
+    "provenance": ""
+  },
+  {
+    "source_id": "minimax_blog",
+    "source_name": "MiniMax",
+    "source_role": "official_news",
+    "source_type": "official_blog",
+    "title": "API Platform",
+    "summary": "",
+    "url": "https://platform.minimax.io/console/home",
+    "canonical_url": "https://platform.minimax.io/console/home",
+    "published_at": null,
+    "tags": [],
+    "authors": [],
+    "metadata": {
+      "is_official": true,
+      "publisher": "MiniMax"
+    },
+    "verified_first_date": null,
+    "provenance": ""
+  }
+]

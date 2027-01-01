@@ -1,0 +1,2910 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2027-01-01T10:22:51.517171+00:00",
+  "mode": "openai",
+  "enrichment": {
+    "backend": "llmcall",
+    "batches": 4,
+    "batches_failed": 0,
+    "batches_llm": 4,
+    "errors": [],
+    "items": 78,
+    "items_heuristic": 0,
+    "items_llm": 78,
+    "llm_ok": true,
+    "mode_requested": "openai",
+    "path": "llm",
+    "provider": "cc"
+  },
+  "summary": "• [Product Release] Introducing Grok 5 — This product release surfaced across 1 independent source(s).\n• [Product Release] 清华三兄弟：Skydive还需要更本质的创新 — This product release surfaced across 1 independent source(s).\n• [Research] Learning When to Forget at Long Contexts — This research paper surfaced across 1 independent source(s).",
+  "source_stats": {
+    "ainews": 0,
+    "analysis_feeds": 17,
+    "github_trend": 15,
+    "hf_papers": 12,
+    "hn_discussion": 5,
+    "local_papers": 24,
+    "model_hubs": 2,
+    "official_blogs": 19,
+    "reddit": 0,
+    "roundup_sites": 13,
+    "x_ainews_twitter": 0,
+    "x_twitterapi": 0
+  },
+  "manifest": {
+    "synthesize_model": "claude-sonnet-5",
+    "synthesize_rejected": [
+      "a7e010a3914b",
+      "3a8bd879c8b3",
+      "6d1b25b7c48e"
+    ],
+    "synthesize_temperature": 0
+  },
+  "totals": {
+    "raw_items": 94,
+    "enriched_items": 0,
+    "stories": 0,
+    "featured": 3,
+    "watchlist": 0,
+    "category_topics": 15,
+    "long_tail_topics": 8,
+    "paper_spotlight_items": 7
+  },
+  "costs": {
+    "prompt": 0.0,
+    "completion": 0.0,
+    "total": 0.0
+  },
+  "usage": {
+    "llm": {
+      "provider": "cc",
+      "backend": "llmcall",
+      "billing_model": "quota",
+      "screen_model": "gpt-5.6",
+      "summary_model": "gpt-5.6",
+      "requests": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "prompt_cost": 0.0,
+      "completion_cost": 0.0,
+      "total_cost": 0.0
+    },
+    "external": {
+      "ainews": {
+        "provider": "AINews RSS",
+        "billing_model": "free",
+        "requests": 1,
+        "items": 0,
+        "estimated_cost": 0.0,
+        "cache_hit": false
+      },
+      "analysis_feeds": {
+        "provider": "Analysis RSS feeds",
+        "billing_model": "free",
+        "requests": 14,
+        "items": 17,
+        "estimated_cost": 0.0,
+        "cache_hit": false
+      },
+      "github_trend": {
+        "provider": "GitHub API",
+        "billing_model": "free",
+        "requests": 2,
+        "items": 15,
+        "estimated_cost": 0.0,
+        "cache_hit": false
+      },
+      "hf_papers": {
+        "provider": "Hugging Face",
+        "billing_model": "free",
+        "requests": 1,
+        "items": 12,
+        "estimated_cost": 0.0,
+        "cache_hit": false
+      },
+      "hn_discussion": {
+        "provider": "Hacker News API",
+        "billing_model": "free",
+        "requests": 6,
+        "items": 5,
+        "estimated_cost": 0.0,
+        "cache_hit": false
+      },
+      "local_papers": {
+        "provider": "Local cache",
+        "billing_model": "local",
+        "requests": 0,
+        "items": 24,
+        "estimated_cost": 0.0,
+        "cache_hit": false
+      },
+      "model_hubs": {
+        "provider": "Hugging Face model index",
+        "billing_model": "free",
+        "requests": 20,
+        "items": 2,
+        "estimated_cost": 0.0,
+        "cache_hit": false
+      },
+      "official_blogs": {
+        "provider": "Official blogs",
+        "billing_model": "free",
+        "requests": 30,
+        "items": 19,
+        "estimated_cost": 0.0,
+        "cache_hit": false
+      },
+      "reddit": {
+        "provider": "Reddit JSON API",
+        "billing_model": "free",
+        "requests": 0,
+        "items": 0,
+        "estimated_cost": 0.0,
+        "cache_hit": false
+      },
+      "roundup_sites": {
+        "provider": "Roundup sites",
+        "billing_model": "free",
+        "requests": 8,
+        "items": 13,
+        "estimated_cost": 0.0,
+        "cache_hit": false
+      },
+      "x_ainews_twitter": {
+        "provider": "AINews Twitter recap",
+        "billing_model": "free",
+        "requests": 1,
+        "items": 0,
+        "estimated_cost": 0.0,
+        "cache_hit": false
+      },
+      "x_twitterapi": {
+        "provider": "twitterapi.io",
+        "billing_model": "metered",
+        "requests": 0,
+        "items": 0,
+        "estimated_cost": 0.0,
+        "cache_hit": false
+      }
+    },
+    "summary": {
+      "external_requests": 83,
+      "x_requests": 1,
+      "estimated_external_cost": 0.0
+    }
+  },
+  "top_topics": [
+    {
+      "ACTIONABILITY": 4.0,
+      "ARTIFACT_BOOST": 0.5,
+      "CONFIDENCE": 6.36,
+      "CROSS_SOURCE_RESONANCE": 1.5,
+      "DISPLAY_PRIORITY": 7.844,
+      "ENGINEERING_PENALTY": 0.0,
+      "EVIDENCE_STRENGTH": 5.6,
+      "FINAL_SCORE": 10.0,
+      "FRONTIERNESS": 10.0,
+      "HEADLINE": "Introducing Grok 5",
+      "HEAT": 3,
+      "HYPE_PENALTY": 0.3,
+      "IMPORTANCE": 9,
+      "KEEP_IN_DAILY_HOTSPOTS": true,
+      "KEY_TAKEAWAYS": [
+        "Product Dec 31, 2026"
+      ],
+      "LLM_STATUS": "featured",
+      "OCCURRENCE_SCORE": 2.95,
+      "PRIMARY_CATEGORY": "Product Release",
+      "QUALITY": 9,
+      "SECONDARY_CATEGORIES": [],
+      "SHORT_COMMENT": "xAI announced Grok 5 in a product post on its official blog dated December 31, 2026. The item provides no details on capabilities, pricing, or availability.",
+      "SUBSTANCE_PENALTY": 0.0,
+      "TECHNICAL_DEPTH": 7.0,
+      "TOPIC_ID": "a7e010a3914b",
+      "WATCHLIST": false,
+      "WHY_IT_MATTERS": "This product release surfaced across 1 independent source(s).",
+      "cluster_id": "a7e010a3914b",
+      "event_type": "product_release",
+      "items": [
+        {
+          "authors": [],
+          "canonical_url": "https://x.ai/news/grok-5",
+          "metadata": {
+            "is_official": true,
+            "publisher": "xAI Blog"
+          },
+          "provenance": "",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "source_id": "xai_blog",
+          "source_name": "xAI Blog",
+          "source_role": "official_news",
+          "source_type": "official_blog",
+          "summary": "Product Dec 31, 2026",
+          "tags": [],
+          "title": "Introducing Grok 5",
+          "url": "https://x.ai/news/grok-5",
+          "verified_first_date": "2026-12-31T00:00:00+00:00"
+        }
+      ],
+      "published_at": "2026-12-31T00:00:00+00:00",
+      "source_ids": [
+        "xai_blog"
+      ],
+      "source_names": [
+        "xAI Blog"
+      ],
+      "source_roles": [
+        "official_news"
+      ],
+      "source_types": [
+        "official_blog"
+      ],
+      "summary": "xAI announced Grok 5 in a product post on its official blog dated December 31, 2026. The item provides no details on capabilities, pricing, or availability.",
+      "tags": [],
+      "title": "Introducing Grok 5"
+    },
+    {
+      "ACTIONABILITY": 2.0,
+      "ARTIFACT_BOOST": 0.5,
+      "CONFIDENCE": 5.316,
+      "CROSS_SOURCE_RESONANCE": 1.5,
+      "DISPLAY_PRIORITY": 7.238,
+      "ENGINEERING_PENALTY": 0.0,
+      "EVIDENCE_STRENGTH": 4.1,
+      "FINAL_SCORE": 9.52,
+      "FRONTIERNESS": 7.76,
+      "HEADLINE": "清华三兄弟：Skydive还需要更本质的创新",
+      "HEAT": 3,
+      "HYPE_PENALTY": 0.3,
+      "IMPORTANCE": 4,
+      "KEEP_IN_DAILY_HOTSPOTS": true,
+      "KEY_TAKEAWAYS": [],
+      "LLM_STATUS": "featured",
+      "OCCURRENCE_SCORE": 2.95,
+      "PRIMARY_CATEGORY": "Product Release",
+      "QUALITY": 9,
+      "SECONDARY_CATEGORIES": [],
+      "SHORT_COMMENT": "QbitAI reports that XeeAGI, described as a spatiotemporally sparse vision large model, has been unveiled. The headline refers to three 'brothers' from Tsinghua and states that Skydive still needs more fundamental innovation.",
+      "SUBSTANCE_PENALTY": 0.0,
+      "TECHNICAL_DEPTH": 6.76,
+      "TOPIC_ID": "3a8bd879c8b3",
+      "WATCHLIST": false,
+      "WHY_IT_MATTERS": "This product release surfaced across 1 independent source(s).",
+      "cluster_id": "3a8bd879c8b3",
+      "event_type": "product_release",
+      "items": [
+        {
+          "authors": [],
+          "canonical_url": "https://www.qbitai.com/2026/12/520348.html",
+          "metadata": {
+            "feed_id": "qbitai",
+            "feed_source": "https://www.qbitai.com/feed",
+            "signal_tier": "trusted_analysis",
+            "source_quality": 1.3
+          },
+          "provenance": "",
+          "published_at": "Thu, 31 Dec 2026 07:40:32 +0000",
+          "source_id": "analysis_qbitai",
+          "source_name": "量子位 (QbitAI)",
+          "source_role": "editorial_depth",
+          "source_type": "blog_analysis",
+          "summary": "时空稀疏视觉大模型XeeAGI，面世了",
+          "tags": [
+            "analysis",
+            "deep-read"
+          ],
+          "title": "清华三兄弟：Skydive还需要更本质的创新",
+          "url": "https://www.qbitai.com/2026/12/520348.html",
+          "verified_first_date": "Thu, 31 Dec 2026 07:40:32 +0000"
+        }
+      ],
+      "published_at": "Thu, 31 Dec 2026 07:40:32 +0000",
+      "source_ids": [
+        "analysis_qbitai"
+      ],
+      "source_names": [
+        "量子位 (QbitAI)"
+      ],
+      "source_roles": [
+        "editorial_depth"
+      ],
+      "source_types": [
+        "blog_analysis"
+      ],
+      "summary": "QbitAI reports that XeeAGI, described as a spatiotemporally sparse vision large model, has been unveiled. The headline refers to three 'brothers' from Tsinghua and states that Skydive still needs more fundamental innovation.",
+      "tags": [
+        "analysis",
+        "deep-read"
+      ],
+      "title": "清华三兄弟：Skydive还需要更本质的创新"
+    },
+    {
+      "ACTIONABILITY": 2.0,
+      "ARTIFACT_BOOST": 0.0,
+      "CONFIDENCE": 5.31,
+      "CROSS_SOURCE_RESONANCE": 1.5,
+      "DISPLAY_PRIORITY": 7.229,
+      "ENGINEERING_PENALTY": 0.0,
+      "EVIDENCE_STRENGTH": 4.1,
+      "FINAL_SCORE": 9.5,
+      "FRONTIERNESS": 8.75,
+      "HEADLINE": "Learning When to Forget at Long Contexts",
+      "HEAT": 3,
+      "HYPE_PENALTY": 0.3,
+      "IMPORTANCE": 6,
+      "KEEP_IN_DAILY_HOTSPOTS": true,
+      "KEY_TAKEAWAYS": [
+        "A cheap, FlashAttention-compatible answer to the recency-versus-recall trade-off in position encodings, with large reported RULER gains and released kernels."
+      ],
+      "LLM_STATUS": "featured",
+      "OCCURRENCE_SCORE": 2.95,
+      "PRIMARY_CATEGORY": "Research",
+      "QUALITY": 10,
+      "SECONDARY_CATEGORIES": [],
+      "SHORT_COMMENT": "The paper presents a low-cost, FlashAttention-compatible method addressing the recency-versus-recall trade-off in position encodings at long context lengths. It reports large gains on RULER and releases kernels.",
+      "SUBSTANCE_PENALTY": 0.0,
+      "TECHNICAL_DEPTH": 6.75,
+      "TOPIC_ID": "6d1b25b7c48e",
+      "WATCHLIST": false,
+      "WHY_IT_MATTERS": "This research paper surfaced across 1 independent source(s).",
+      "cluster_id": "6d1b25b7c48e",
+      "event_type": "research_paper",
+      "items": [
+        {
+          "authors": [
+            "Jatin Prakash",
+            "Aviv Bick",
+            "Luke McDermott",
+            "Rajesh Ranganath",
+            "Albert Gu",
+            "Nimit Sohoni"
+          ],
+          "canonical_url": "https://arxiv.org/abs/2612.49109",
+          "metadata": {
+            "arxiv_id": "2612.49109",
+            "comment": "Positional-scheme design: QDecay lets each query set its own decay strength, separating ALiBi's recency bias from NoPE-like reach, with under 0.1% extra parameters and no reported short-context cost.",
+            "daily_score": 15,
+            "novelty": 7,
+            "primary_topic_id": "architecture_training",
+            "primary_topic_label": "Architecture and Training Dynamics",
+            "relevance": 8,
+            "spotlight_comment": "A cheap, FlashAttention-compatible answer to the recency-versus-recall trade-off in position encodings, with large reported RULER gains and released kernels.",
+            "spotlight_kinds": [
+              "daily_hot"
+            ],
+            "spotlight_primary_kind": "daily_hot",
+            "spotlight_primary_label": "Daily Hot Papers"
+          },
+          "provenance": "",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "source_id": "local_hotspot_papers",
+          "source_name": "Daily Hotspot Papers",
+          "source_role": "paper_trending",
+          "source_type": "paper",
+          "summary": "A cheap, FlashAttention-compatible answer to the recency-versus-recall trade-off in position encodings, with large reported RULER gains and released kernels.",
+          "tags": [
+            "architecture_training",
+            "Architecture and Training Dynamics",
+            "daily_hot",
+            "Daily Hot Papers"
+          ],
+          "title": "Learning When to Forget at Long Contexts",
+          "url": "https://arxiv.org/abs/2612.49109",
+          "verified_first_date": "2026-12-31T00:00:00+00:00"
+        }
+      ],
+      "published_at": "2026-12-31T00:00:00+00:00",
+      "source_ids": [
+        "local_hotspot_papers"
+      ],
+      "source_names": [
+        "Daily Hotspot Papers"
+      ],
+      "source_roles": [
+        "paper_trending"
+      ],
+      "source_types": [
+        "paper"
+      ],
+      "summary": "The paper presents a low-cost, FlashAttention-compatible method addressing the recency-versus-recall trade-off in position encodings at long context lengths. It reports large gains on RULER and releases kernels.",
+      "tags": [
+        "Architecture and Training Dynamics",
+        "Daily Hot Papers",
+        "architecture_training",
+        "daily_hot"
+      ],
+      "title": "Learning When to Forget at Long Contexts"
+    }
+  ],
+  "featured_topics": [
+    {
+      "ACTIONABILITY": 4.0,
+      "ARTIFACT_BOOST": 0.5,
+      "CONFIDENCE": 6.36,
+      "CROSS_SOURCE_RESONANCE": 1.5,
+      "DISPLAY_PRIORITY": 7.844,
+      "ENGINEERING_PENALTY": 0.0,
+      "EVIDENCE_STRENGTH": 5.6,
+      "FINAL_SCORE": 10.0,
+      "FRONTIERNESS": 10.0,
+      "HEADLINE": "Introducing Grok 5",
+      "HEAT": 3,
+      "HYPE_PENALTY": 0.3,
+      "IMPORTANCE": 9,
+      "KEEP_IN_DAILY_HOTSPOTS": true,
+      "KEY_TAKEAWAYS": [
+        "Product Dec 31, 2026"
+      ],
+      "LLM_STATUS": "featured",
+      "OCCURRENCE_SCORE": 2.95,
+      "PRIMARY_CATEGORY": "Product Release",
+      "QUALITY": 9,
+      "SECONDARY_CATEGORIES": [],
+      "SHORT_COMMENT": "xAI announced Grok 5 in a product post on its official blog dated December 31, 2026. The item provides no details on capabilities, pricing, or availability.",
+      "SUBSTANCE_PENALTY": 0.0,
+      "TECHNICAL_DEPTH": 7.0,
+      "TOPIC_ID": "a7e010a3914b",
+      "WATCHLIST": false,
+      "WHY_IT_MATTERS": "This product release surfaced across 1 independent source(s).",
+      "cluster_id": "a7e010a3914b",
+      "event_type": "product_release",
+      "items": [
+        {
+          "authors": [],
+          "canonical_url": "https://x.ai/news/grok-5",
+          "metadata": {
+            "is_official": true,
+            "publisher": "xAI Blog"
+          },
+          "provenance": "",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "source_id": "xai_blog",
+          "source_name": "xAI Blog",
+          "source_role": "official_news",
+          "source_type": "official_blog",
+          "summary": "Product Dec 31, 2026",
+          "tags": [],
+          "title": "Introducing Grok 5",
+          "url": "https://x.ai/news/grok-5",
+          "verified_first_date": "2026-12-31T00:00:00+00:00"
+        }
+      ],
+      "published_at": "2026-12-31T00:00:00+00:00",
+      "source_ids": [
+        "xai_blog"
+      ],
+      "source_names": [
+        "xAI Blog"
+      ],
+      "source_roles": [
+        "official_news"
+      ],
+      "source_types": [
+        "official_blog"
+      ],
+      "summary": "xAI announced Grok 5 in a product post on its official blog dated December 31, 2026. The item provides no details on capabilities, pricing, or availability.",
+      "tags": [],
+      "title": "Introducing Grok 5"
+    },
+    {
+      "ACTIONABILITY": 2.0,
+      "ARTIFACT_BOOST": 0.5,
+      "CONFIDENCE": 5.316,
+      "CROSS_SOURCE_RESONANCE": 1.5,
+      "DISPLAY_PRIORITY": 7.238,
+      "ENGINEERING_PENALTY": 0.0,
+      "EVIDENCE_STRENGTH": 4.1,
+      "FINAL_SCORE": 9.52,
+      "FRONTIERNESS": 7.76,
+      "HEADLINE": "清华三兄弟：Skydive还需要更本质的创新",
+      "HEAT": 3,
+      "HYPE_PENALTY": 0.3,
+      "IMPORTANCE": 4,
+      "KEEP_IN_DAILY_HOTSPOTS": true,
+      "KEY_TAKEAWAYS": [],
+      "LLM_STATUS": "featured",
+      "OCCURRENCE_SCORE": 2.95,
+      "PRIMARY_CATEGORY": "Product Release",
+      "QUALITY": 9,
+      "SECONDARY_CATEGORIES": [],
+      "SHORT_COMMENT": "QbitAI reports that XeeAGI, described as a spatiotemporally sparse vision large model, has been unveiled. The headline refers to three 'brothers' from Tsinghua and states that Skydive still needs more fundamental innovation.",
+      "SUBSTANCE_PENALTY": 0.0,
+      "TECHNICAL_DEPTH": 6.76,
+      "TOPIC_ID": "3a8bd879c8b3",
+      "WATCHLIST": false,
+      "WHY_IT_MATTERS": "This product release surfaced across 1 independent source(s).",
+      "cluster_id": "3a8bd879c8b3",
+      "event_type": "product_release",
+      "items": [
+        {
+          "authors": [],
+          "canonical_url": "https://www.qbitai.com/2026/12/520348.html",
+          "metadata": {
+            "feed_id": "qbitai",
+            "feed_source": "https://www.qbitai.com/feed",
+            "signal_tier": "trusted_analysis",
+            "source_quality": 1.3
+          },
+          "provenance": "",
+          "published_at": "Thu, 31 Dec 2026 07:40:32 +0000",
+          "source_id": "analysis_qbitai",
+          "source_name": "量子位 (QbitAI)",
+          "source_role": "editorial_depth",
+          "source_type": "blog_analysis",
+          "summary": "时空稀疏视觉大模型XeeAGI，面世了",
+          "tags": [
+            "analysis",
+            "deep-read"
+          ],
+          "title": "清华三兄弟：Skydive还需要更本质的创新",
+          "url": "https://www.qbitai.com/2026/12/520348.html",
+          "verified_first_date": "Thu, 31 Dec 2026 07:40:32 +0000"
+        }
+      ],
+      "published_at": "Thu, 31 Dec 2026 07:40:32 +0000",
+      "source_ids": [
+        "analysis_qbitai"
+      ],
+      "source_names": [
+        "量子位 (QbitAI)"
+      ],
+      "source_roles": [
+        "editorial_depth"
+      ],
+      "source_types": [
+        "blog_analysis"
+      ],
+      "summary": "QbitAI reports that XeeAGI, described as a spatiotemporally sparse vision large model, has been unveiled. The headline refers to three 'brothers' from Tsinghua and states that Skydive still needs more fundamental innovation.",
+      "tags": [
+        "analysis",
+        "deep-read"
+      ],
+      "title": "清华三兄弟：Skydive还需要更本质的创新"
+    },
+    {
+      "ACTIONABILITY": 2.0,
+      "ARTIFACT_BOOST": 0.0,
+      "CONFIDENCE": 5.31,
+      "CROSS_SOURCE_RESONANCE": 1.5,
+      "DISPLAY_PRIORITY": 7.229,
+      "ENGINEERING_PENALTY": 0.0,
+      "EVIDENCE_STRENGTH": 4.1,
+      "FINAL_SCORE": 9.5,
+      "FRONTIERNESS": 8.75,
+      "HEADLINE": "Learning When to Forget at Long Contexts",
+      "HEAT": 3,
+      "HYPE_PENALTY": 0.3,
+      "IMPORTANCE": 6,
+      "KEEP_IN_DAILY_HOTSPOTS": true,
+      "KEY_TAKEAWAYS": [
+        "A cheap, FlashAttention-compatible answer to the recency-versus-recall trade-off in position encodings, with large reported RULER gains and released kernels."
+      ],
+      "LLM_STATUS": "featured",
+      "OCCURRENCE_SCORE": 2.95,
+      "PRIMARY_CATEGORY": "Research",
+      "QUALITY": 10,
+      "SECONDARY_CATEGORIES": [],
+      "SHORT_COMMENT": "The paper presents a low-cost, FlashAttention-compatible method addressing the recency-versus-recall trade-off in position encodings at long context lengths. It reports large gains on RULER and releases kernels.",
+      "SUBSTANCE_PENALTY": 0.0,
+      "TECHNICAL_DEPTH": 6.75,
+      "TOPIC_ID": "6d1b25b7c48e",
+      "WATCHLIST": false,
+      "WHY_IT_MATTERS": "This research paper surfaced across 1 independent source(s).",
+      "cluster_id": "6d1b25b7c48e",
+      "event_type": "research_paper",
+      "items": [
+        {
+          "authors": [
+            "Jatin Prakash",
+            "Aviv Bick",
+            "Luke McDermott",
+            "Rajesh Ranganath",
+            "Albert Gu",
+            "Nimit Sohoni"
+          ],
+          "canonical_url": "https://arxiv.org/abs/2612.49109",
+          "metadata": {
+            "arxiv_id": "2612.49109",
+            "comment": "Positional-scheme design: QDecay lets each query set its own decay strength, separating ALiBi's recency bias from NoPE-like reach, with under 0.1% extra parameters and no reported short-context cost.",
+            "daily_score": 15,
+            "novelty": 7,
+            "primary_topic_id": "architecture_training",
+            "primary_topic_label": "Architecture and Training Dynamics",
+            "relevance": 8,
+            "spotlight_comment": "A cheap, FlashAttention-compatible answer to the recency-versus-recall trade-off in position encodings, with large reported RULER gains and released kernels.",
+            "spotlight_kinds": [
+              "daily_hot"
+            ],
+            "spotlight_primary_kind": "daily_hot",
+            "spotlight_primary_label": "Daily Hot Papers"
+          },
+          "provenance": "",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "source_id": "local_hotspot_papers",
+          "source_name": "Daily Hotspot Papers",
+          "source_role": "paper_trending",
+          "source_type": "paper",
+          "summary": "A cheap, FlashAttention-compatible answer to the recency-versus-recall trade-off in position encodings, with large reported RULER gains and released kernels.",
+          "tags": [
+            "architecture_training",
+            "Architecture and Training Dynamics",
+            "daily_hot",
+            "Daily Hot Papers"
+          ],
+          "title": "Learning When to Forget at Long Contexts",
+          "url": "https://arxiv.org/abs/2612.49109",
+          "verified_first_date": "2026-12-31T00:00:00+00:00"
+        }
+      ],
+      "published_at": "2026-12-31T00:00:00+00:00",
+      "source_ids": [
+        "local_hotspot_papers"
+      ],
+      "source_names": [
+        "Daily Hotspot Papers"
+      ],
+      "source_roles": [
+        "paper_trending"
+      ],
+      "source_types": [
+        "paper"
+      ],
+      "summary": "The paper presents a low-cost, FlashAttention-compatible method addressing the recency-versus-recall trade-off in position encodings at long context lengths. It reports large gains on RULER and releases kernels.",
+      "tags": [
+        "Architecture and Training Dynamics",
+        "Daily Hot Papers",
+        "architecture_training",
+        "daily_hot"
+      ],
+      "title": "Learning When to Forget at Long Contexts"
+    }
+  ],
+  "category_sections": [
+    {
+      "category": "Product Release",
+      "total_candidates": 3,
+      "topics": [
+        {
+          "ACTIONABILITY": 4.0,
+          "ARTIFACT_BOOST": 0.5,
+          "CONFIDENCE": 4.879,
+          "CROSS_SOURCE_RESONANCE": 1.5,
+          "DISPLAY_PRIORITY": 4.79,
+          "ENGINEERING_PENALTY": 0.0,
+          "EVIDENCE_STRENGTH": 5.6,
+          "FINAL_SCORE": 5.062,
+          "FRONTIERNESS": 7.531,
+          "HEADLINE": "Ant Ling released LLaDA3.0-Air-Preview",
+          "HEAT": 4,
+          "HYPE_PENALTY": 0.3,
+          "IMPORTANCE": 6,
+          "KEEP_IN_DAILY_HOTSPOTS": false,
+          "KEY_TAKEAWAYS": [],
+          "LLM_STATUS": "candidate",
+          "OCCURRENCE_SCORE": 3.4,
+          "PRIMARY_CATEGORY": "Product Release",
+          "QUALITY": 5,
+          "SECONDARY_CATEGORIES": [],
+          "SHORT_COMMENT": "Ant Ling published weights for inclusionAI/LLaDA3.0-Air-Preview on Hugging Face, tagged as a mixture-of-experts, block-diffusion model with self-speculative decoding. The repository had 214 downloads at collection time.",
+          "SUBSTANCE_PENALTY": 0.0,
+          "TECHNICAL_DEPTH": 4.531,
+          "TOPIC_ID": "6b98859a2bad",
+          "WATCHLIST": false,
+          "WHY_IT_MATTERS": "This product release surfaced across 1 independent source(s).",
+          "cluster_id": "6b98859a2bad",
+          "event_type": "product_release",
+          "items": [
+            {
+              "authors": [],
+              "canonical_url": "https://huggingface.co/inclusionAI/LLaDA3.0-Live-GUFF",
+              "metadata": {
+                "downloads": 0,
+                "is_official": true,
+                "likes": 5,
+                "model_id": "inclusionAI/LLaDA3.0-Live-GUFF",
+                "publisher": "Ant Ling"
+              },
+              "provenance": "",
+              "published_at": "2026-12-30T08:13:26.000Z",
+              "source_id": "hf_models_inclusionai",
+              "source_name": "Ant Ling on Hugging Face",
+              "source_role": "official_news",
+              "source_type": "model_release",
+              "summary": "Weights for inclusionAI/LLaDA3.0-Live-GUFF appeared on the hub. Pipeline tags: gguf, speech-to-speech, llada, full-duplex, audio-to-audio, zh. 0 downloads, 5 likes at collection time.",
+              "tags": [
+                "gguf",
+                "speech-to-speech",
+                "llada",
+                "full-duplex",
+                "audio-to-audio",
+                "zh",
+                "en",
+                "arxiv:2612.44721",
+                "base_model:inclusionAI/LLaDA3.0-Live",
+                "base_model:quantized:inclusionAI/LLaDA3.0-Live",
+                "endpoints_compatible",
+                "region:us"
+              ],
+              "title": "Ant Ling released LLaDA3.0-Live-GUFF",
+              "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Live-GUFF",
+              "verified_first_date": "2026-12-30T08:13:26.000Z"
+            },
+            {
+              "authors": [],
+              "canonical_url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+              "metadata": {
+                "downloads": 214,
+                "is_official": true,
+                "likes": 45,
+                "model_id": "inclusionAI/LLaDA3.0-Air-Preview",
+                "publisher": "Ant Ling"
+              },
+              "provenance": "",
+              "published_at": "2026-12-30T08:16:34.000Z",
+              "source_id": "hf_models_inclusionai",
+              "source_name": "Ant Ling on Hugging Face",
+              "source_role": "official_news",
+              "source_type": "model_release",
+              "summary": "Weights for inclusionAI/LLaDA3.0-Air-Preview appeared on the hub. Pipeline tags: safetensors, llada3_moe_vl, llada, mixture-of-experts, block-diffusion, self-speculative-decoding. 214 downloads, 45 likes at collection time.",
+              "tags": [
+                "safetensors",
+                "llada3_moe_vl",
+                "llada",
+                "mixture-of-experts",
+                "block-diffusion",
+                "self-speculative-decoding",
+                "sglang",
+                "image-text-to-text",
+                "conversational",
+                "custom_code",
+                "zh",
+                "en"
+              ],
+              "title": "Ant Ling released LLaDA3.0-Air-Preview",
+              "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+              "verified_first_date": "2026-12-30T08:16:34.000Z"
+            }
+          ],
+          "published_at": "2026-12-30T08:16:34.000Z",
+          "source_ids": [
+            "hf_models_inclusionai"
+          ],
+          "source_names": [
+            "Ant Ling on Hugging Face"
+          ],
+          "source_roles": [
+            "official_news"
+          ],
+          "source_types": [
+            "model_release"
+          ],
+          "summary": "Ant Ling published weights for inclusionAI/LLaDA3.0-Air-Preview on Hugging Face, tagged as a mixture-of-experts, block-diffusion model with self-speculative decoding. The repository had 214 downloads at collection time.",
+          "tags": [
+            "arxiv:2612.44721",
+            "audio-to-audio",
+            "base_model:inclusionAI/LLaDA3.0-Live",
+            "base_model:quantized:inclusionAI/LLaDA3.0-Live",
+            "block-diffusion",
+            "conversational",
+            "custom_code",
+            "en",
+            "endpoints_compatible",
+            "full-duplex",
+            "gguf",
+            "image-text-to-text",
+            "llada",
+            "llada3_moe_vl",
+            "mixture-of-experts",
+            "region:us",
+            "safetensors",
+            "self-speculative-decoding",
+            "sglang",
+            "speech-to-speech",
+            "zh"
+          ],
+          "title": "Ant Ling released LLaDA3.0-Air-Preview"
+        },
+        {
+          "ACTIONABILITY": 4.0,
+          "ARTIFACT_BOOST": 0.5,
+          "CONFIDENCE": 4.868,
+          "CROSS_SOURCE_RESONANCE": 1.5,
+          "DISPLAY_PRIORITY": 4.607,
+          "ENGINEERING_PENALTY": 0.0,
+          "EVIDENCE_STRENGTH": 5.6,
+          "FINAL_SCORE": 5.028,
+          "FRONTIERNESS": 7.514,
+          "HEADLINE": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+          "HEAT": 3,
+          "HYPE_PENALTY": 0.3,
+          "IMPORTANCE": 5,
+          "KEEP_IN_DAILY_HOTSPOTS": false,
+          "KEY_TAKEAWAYS": [],
+          "LLM_STATUS": "candidate",
+          "OCCURRENCE_SCORE": 2.95,
+          "PRIMARY_CATEGORY": "Product Release",
+          "QUALITY": 5,
+          "SECONDARY_CATEGORIES": [],
+          "SHORT_COMMENT": "Amazon SageMaker AI optimized generative AI inference recommendations are now available on SageMaker HyperPod clusters. A recommendation job benchmarks candidate serving configurations on a node that it adds to the cluster.",
+          "SUBSTANCE_PENALTY": 0.0,
+          "TECHNICAL_DEPTH": 4.514,
+          "TOPIC_ID": "b178bdb76f24",
+          "WATCHLIST": false,
+          "WHY_IT_MATTERS": "This product release surfaced across 1 independent source(s).",
+          "cluster_id": "b178bdb76f24",
+          "event_type": "product_release",
+          "items": [
+            {
+              "authors": [],
+              "canonical_url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters",
+              "metadata": {
+                "is_official": true,
+                "publisher": "AWS AI Blog"
+              },
+              "provenance": "",
+              "published_at": "Wed, 30 Dec 2026 23:30:18 +0000",
+              "source_id": "aws_ai_blog",
+              "source_name": "AWS AI Blog",
+              "source_role": "official_news",
+              "source_type": "official_blog",
+              "summary": "Amazon SageMaker AI inference recommendations now run on your Amazon SageMaker HyperPod clusters. A recommendation job benchmarks candidate serving configurations on a node it adds to your cluster, against your own traffic, and returns a ranked, deployment-ready Kubernetes manifest for each one.",
+              "tags": [],
+              "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+              "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters",
+              "verified_first_date": "Wed, 30 Dec 2026 23:30:18 +0000"
+            }
+          ],
+          "published_at": "Wed, 30 Dec 2026 23:30:18 +0000",
+          "source_ids": [
+            "aws_ai_blog"
+          ],
+          "source_names": [
+            "AWS AI Blog"
+          ],
+          "source_roles": [
+            "official_news"
+          ],
+          "source_types": [
+            "official_blog"
+          ],
+          "summary": "Amazon SageMaker AI optimized generative AI inference recommendations are now available on SageMaker HyperPod clusters. A recommendation job benchmarks candidate serving configurations on a node that it adds to the cluster.",
+          "tags": [],
+          "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters"
+        },
+        {
+          "ACTIONABILITY": 4.0,
+          "ARTIFACT_BOOST": 0.5,
+          "CONFIDENCE": 4.867,
+          "CROSS_SOURCE_RESONANCE": 1.5,
+          "DISPLAY_PRIORITY": 4.605,
+          "ENGINEERING_PENALTY": 0.0,
+          "EVIDENCE_STRENGTH": 5.6,
+          "FINAL_SCORE": 5.024,
+          "FRONTIERNESS": 7.512,
+          "HEADLINE": "Kreflux-Reward-27B: Scaling Single-Pass Scalar Reward Modeling on Qwen3.5-27B",
+          "HEAT": 3,
+          "HYPE_PENALTY": 0.3,
+          "IMPORTANCE": 4,
+          "KEEP_IN_DAILY_HOTSPOTS": false,
+          "KEY_TAKEAWAYS": [],
+          "LLM_STATUS": "candidate",
+          "OCCURRENCE_SCORE": 2.95,
+          "PRIMARY_CATEGORY": "Product Release",
+          "QUALITY": 5,
+          "SECONDARY_CATEGORIES": [],
+          "SHORT_COMMENT": "A Hugging Face Blog post presents Kreflux-Reward-27B. Its title describes work on scaling single-pass scalar reward modeling on Qwen3.5-27B.",
+          "SUBSTANCE_PENALTY": 0.0,
+          "TECHNICAL_DEPTH": 4.512,
+          "TOPIC_ID": "e3a255a32fa0",
+          "WATCHLIST": false,
+          "WHY_IT_MATTERS": "This product release surfaced across 1 independent source(s).",
+          "cluster_id": "e3a255a32fa0",
+          "event_type": "product_release",
+          "items": [
+            {
+              "authors": [],
+              "canonical_url": "https://huggingface.co/blog/Kreflux/kreflux-reward-27b",
+              "metadata": {
+                "is_official": true,
+                "publisher": "Hugging Face Blog"
+              },
+              "provenance": "",
+              "published_at": "2026-12-30T17:48:12+00:00",
+              "source_id": "huggingface_blog",
+              "source_name": "Hugging Face Blog",
+              "source_role": "official_news",
+              "source_type": "official_blog",
+              "summary": "",
+              "tags": [],
+              "title": "Kreflux-Reward-27B: Scaling Single-Pass Scalar Reward Modeling on Qwen3.5-27B",
+              "url": "https://huggingface.co/blog/Kreflux/kreflux-reward-27b",
+              "verified_first_date": "2026-12-30T17:48:12+00:00"
+            }
+          ],
+          "published_at": "2026-12-30T17:48:12+00:00",
+          "source_ids": [
+            "huggingface_blog"
+          ],
+          "source_names": [
+            "Hugging Face Blog"
+          ],
+          "source_roles": [
+            "official_news"
+          ],
+          "source_types": [
+            "official_blog"
+          ],
+          "summary": "A Hugging Face Blog post presents Kreflux-Reward-27B. Its title describes work on scaling single-pass scalar reward modeling on Qwen3.5-27B.",
+          "tags": [],
+          "title": "Kreflux-Reward-27B: Scaling Single-Pass Scalar Reward Modeling on Qwen3.5-27B"
+        }
+      ]
+    },
+    {
+      "category": "Industry Update",
+      "total_candidates": 17,
+      "topics": [
+        {
+          "ACTIONABILITY": 2.0,
+          "ARTIFACT_BOOST": 0.0,
+          "CONFIDENCE": 4.71,
+          "CROSS_SOURCE_RESONANCE": 1.5,
+          "DISPLAY_PRIORITY": 5.329,
+          "ENGINEERING_PENALTY": 0.0,
+          "EVIDENCE_STRENGTH": 4.1,
+          "FINAL_SCORE": 7.501,
+          "FRONTIERNESS": 6.751,
+          "HEADLINE": "这年头具身大模型的就业面，属实有点广了啊…",
+          "HEAT": 3,
+          "HYPE_PENALTY": 0.3,
+          "IMPORTANCE": 3,
+          "KEEP_IN_DAILY_HOTSPOTS": false,
+          "KEY_TAKEAWAYS": [],
+          "LLM_STATUS": "candidate",
+          "OCCURRENCE_SCORE": 2.95,
+          "PRIMARY_CATEGORY": "Industry Update",
+          "QUALITY": 7,
+          "SECONDARY_CATEGORIES": [],
+          "SHORT_COMMENT": "QbitAI reports that embodied large models are being applied to new industry work tasks. The item does not name a specific company, model, or task.",
+          "SUBSTANCE_PENALTY": 0.0,
+          "TECHNICAL_DEPTH": 5.751,
+          "TOPIC_ID": "d8b92dec23ef",
+          "WATCHLIST": false,
+          "WHY_IT_MATTERS": "This industry move surfaced across 1 independent source(s).",
+          "cluster_id": "d8b92dec23ef",
+          "event_type": "industry_move",
+          "items": [
+            {
+              "authors": [],
+              "canonical_url": "https://www.qbitai.com/2026/12/520408.html",
+              "metadata": {
+                "feed_id": "qbitai",
+                "feed_source": "https://www.qbitai.com/feed",
+                "signal_tier": "trusted_analysis",
+                "source_quality": 1.3
+              },
+              "provenance": "",
+              "published_at": "Thu, 31 Dec 2026 08:16:03 +0000",
+              "source_id": "analysis_qbitai",
+              "source_name": "量子位 (QbitAI)",
+              "source_role": "editorial_depth",
+              "source_type": "blog_analysis",
+              "summary": "模型能力用于新的行业作业任务",
+              "tags": [
+                "analysis",
+                "deep-read"
+              ],
+              "title": "这年头具身大模型的就业面，属实有点广了啊…",
+              "url": "https://www.qbitai.com/2026/12/520408.html",
+              "verified_first_date": "Thu, 31 Dec 2026 08:16:03 +0000"
+            }
+          ],
+          "published_at": "Thu, 31 Dec 2026 08:16:03 +0000",
+          "source_ids": [
+            "analysis_qbitai"
+          ],
+          "source_names": [
+            "量子位 (QbitAI)"
+          ],
+          "source_roles": [
+            "editorial_depth"
+          ],
+          "source_types": [
+            "blog_analysis"
+          ],
+          "summary": "QbitAI reports that embodied large models are being applied to new industry work tasks. The item does not name a specific company, model, or task.",
+          "tags": [
+            "analysis",
+            "deep-read"
+          ],
+          "title": "这年头具身大模型的就业面，属实有点广了啊…"
+        },
+        {
+          "ACTIONABILITY": 2.0,
+          "ARTIFACT_BOOST": 0.0,
+          "CONFIDENCE": 4.249,
+          "CROSS_SOURCE_RESONANCE": 1.5,
+          "DISPLAY_PRIORITY": 4.638,
+          "ENGINEERING_PENALTY": 0.0,
+          "EVIDENCE_STRENGTH": 4.1,
+          "FINAL_SCORE": 5.964,
+          "FRONTIERNESS": 5.982,
+          "HEADLINE": "5 min read Anthropic's week goes from bad to worse",
+          "HEAT": 3,
+          "HYPE_PENALTY": 0.3,
+          "IMPORTANCE": 2,
+          "KEEP_IN_DAILY_HOTSPOTS": false,
+          "KEY_TAKEAWAYS": [],
+          "LLM_STATUS": "candidate",
+          "OCCURRENCE_SCORE": 2.95,
+          "PRIMARY_CATEGORY": "Industry Update",
+          "QUALITY": 5,
+          "SECONDARY_CATEGORIES": [],
+          "SHORT_COMMENT": "A Superhuman AI headline says Anthropic's week went from bad to worse. The item includes no details about the underlying events.",
+          "SUBSTANCE_PENALTY": 0.0,
+          "TECHNICAL_DEPTH": 4.982,
+          "TOPIC_ID": "04c0fdac2e42",
+          "WATCHLIST": false,
+          "WHY_IT_MATTERS": "This other surfaced across 1 independent source(s).",
+          "cluster_id": "04c0fdac2e42",
+          "event_type": "other",
+          "items": [
+            {
+              "authors": [],
+              "canonical_url": "https://www.superhuman.ai/p/anthropic-s-week-goes-from-bad-to-worse",
+              "metadata": {
+                "roundup_site": "Superhuman AI"
+              },
+              "provenance": "",
+              "published_at": "2026-12-31T00:00:00-05:00",
+              "source_id": "superhuman_ai",
+              "source_name": "Superhuman AI",
+              "source_role": "headline_consensus",
+              "source_type": "roundup",
+              "summary": "",
+              "tags": [],
+              "title": "5 min read Anthropic's week goes from bad to worse",
+              "url": "https://www.superhuman.ai/p/anthropic-s-week-goes-from-bad-to-worse",
+              "verified_first_date": "2026-12-31T00:00:00Z"
+            }
+          ],
+          "published_at": "2026-12-31T00:00:00-05:00",
+          "source_ids": [
+            "superhuman_ai"
+          ],
+          "source_names": [
+            "Superhuman AI"
+          ],
+          "source_roles": [
+            "headline_consensus"
+          ],
+          "source_types": [
+            "roundup"
+          ],
+          "summary": "A Superhuman AI headline says Anthropic's week went from bad to worse. The item includes no details about the underlying events.",
+          "tags": [],
+          "title": "5 min read Anthropic's week goes from bad to worse"
+        },
+        {
+          "ACTIONABILITY": 2.0,
+          "ARTIFACT_BOOST": 0.0,
+          "CONFIDENCE": 4.16,
+          "CROSS_SOURCE_RESONANCE": 1.5,
+          "DISPLAY_PRIORITY": 4.504,
+          "ENGINEERING_PENALTY": 0.0,
+          "EVIDENCE_STRENGTH": 4.1,
+          "FINAL_SCORE": 5.667,
+          "FRONTIERNESS": 5.833,
+          "HEADLINE": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
+          "HEAT": 3,
+          "HYPE_PENALTY": 0.3,
+          "IMPORTANCE": 4,
+          "KEEP_IN_DAILY_HOTSPOTS": false,
+          "KEY_TAKEAWAYS": [],
+          "LLM_STATUS": "candidate",
+          "OCCURRENCE_SCORE": 2.95,
+          "PRIMARY_CATEGORY": "Industry Update",
+          "QUALITY": 5,
+          "SECONDARY_CATEGORIES": [],
+          "SHORT_COMMENT": "Alexandr Wang trended online over remarks described as 'anti-human', including the quoted line 'We really are a bunch of idiots.' The headline also attributes to Wang the view that AI startups will all be knocked out by the tech giants.",
+          "SUBSTANCE_PENALTY": 0.0,
+          "TECHNICAL_DEPTH": 4.833,
+          "TOPIC_ID": "ed6faf861273",
+          "WATCHLIST": false,
+          "WHY_IT_MATTERS": "This opinion surfaced across 1 independent source(s).",
+          "cluster_id": "ed6faf861273",
+          "event_type": "opinion",
+          "items": [
+            {
+              "authors": [],
+              "canonical_url": "https://www.qbitai.com/2026/12/520409.html",
+              "metadata": {
+                "feed_id": "qbitai",
+                "feed_source": "https://www.qbitai.com/feed",
+                "signal_tier": "trusted_analysis",
+                "source_quality": 1.3
+              },
+              "provenance": "",
+              "published_at": "Thu, 31 Dec 2026 08:08:17 +0000",
+              "source_id": "analysis_qbitai",
+              "source_name": "量子位 (QbitAI)",
+              "source_role": "editorial_depth",
+              "source_type": "blog_analysis",
+              "summary": "「我们真是一群弱智。」",
+              "tags": [
+                "analysis",
+                "deep-read"
+              ],
+              "title": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
+              "url": "https://www.qbitai.com/2026/12/520409.html",
+              "verified_first_date": "Thu, 31 Dec 2026 08:08:17 +0000"
+            }
+          ],
+          "published_at": "Thu, 31 Dec 2026 08:08:17 +0000",
+          "source_ids": [
+            "analysis_qbitai"
+          ],
+          "source_names": [
+            "量子位 (QbitAI)"
+          ],
+          "source_roles": [
+            "editorial_depth"
+          ],
+          "source_types": [
+            "blog_analysis"
+          ],
+          "summary": "Alexandr Wang trended online over remarks described as 'anti-human', including the quoted line 'We really are a bunch of idiots.' The headline also attributes to Wang the view that AI startups will all be knocked out by the tech giants.",
+          "tags": [
+            "analysis",
+            "deep-read"
+          ],
+          "title": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞"
+        },
+        {
+          "ACTIONABILITY": 2.0,
+          "ARTIFACT_BOOST": 0.0,
+          "CONFIDENCE": 4.139,
+          "CROSS_SOURCE_RESONANCE": 1.5,
+          "DISPLAY_PRIORITY": 4.473,
+          "ENGINEERING_PENALTY": 0.0,
+          "EVIDENCE_STRENGTH": 4.1,
+          "FINAL_SCORE": 5.598,
+          "FRONTIERNESS": 5.799,
+          "HEADLINE": "马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗",
+          "HEAT": 3,
+          "HYPE_PENALTY": 0.3,
+          "IMPORTANCE": 3,
+          "KEEP_IN_DAILY_HOTSPOTS": false,
+          "KEY_TAKEAWAYS": [],
+          "LLM_STATUS": "candidate",
+          "OCCURRENCE_SCORE": 2.95,
+          "PRIMARY_CATEGORY": "Industry Update",
+          "QUALITY": 5,
+          "SECONDARY_CATEGORIES": [],
+          "SHORT_COMMENT": "Ma Weidu commented on AI short dramas, saying Chinese aesthetic taste has been moving from the refined to the popular for three thousand years. The item places AI short dramas in a line that runs from Tang poetry and Song lyrics through Yuan opera and Ming-Qing novels.",
+          "SUBSTANCE_PENALTY": 0.0,
+          "TECHNICAL_DEPTH": 4.799,
+          "TOPIC_ID": "d4cd50ad0df1",
+          "WATCHLIST": false,
+          "WHY_IT_MATTERS": "This opinion surfaced across 1 independent source(s).",
+          "cluster_id": "d4cd50ad0df1",
+          "event_type": "opinion",
+          "items": [
+            {
+              "authors": [],
+              "canonical_url": "https://www.qbitai.com/2026/12/520392.html",
+              "metadata": {
+                "feed_id": "qbitai",
+                "feed_source": "https://www.qbitai.com/feed",
+                "signal_tier": "trusted_analysis",
+                "source_quality": 1.3
+              },
+              "provenance": "",
+              "published_at": "Thu, 31 Dec 2026 07:51:19 +0000",
+              "source_id": "analysis_qbitai",
+              "source_name": "量子位 (QbitAI)",
+              "source_role": "editorial_depth",
+              "source_type": "blog_analysis",
+              "summary": "唐诗、宋词、元曲、明清小说、AI短剧。",
+              "tags": [
+                "analysis",
+                "deep-read"
+              ],
+              "title": "马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗",
+              "url": "https://www.qbitai.com/2026/12/520392.html",
+              "verified_first_date": "Thu, 31 Dec 2026 07:51:19 +0000"
+            }
+          ],
+          "published_at": "Thu, 31 Dec 2026 07:51:19 +0000",
+          "source_ids": [
+            "analysis_qbitai"
+          ],
+          "source_names": [
+            "量子位 (QbitAI)"
+          ],
+          "source_roles": [
+            "editorial_depth"
+          ],
+          "source_types": [
+            "blog_analysis"
+          ],
+          "summary": "Ma Weidu commented on AI short dramas, saying Chinese aesthetic taste has been moving from the refined to the popular for three thousand years. The item places AI short dramas in a line that runs from Tang poetry and Song lyrics through Yuan opera and Ming-Qing novels.",
+          "tags": [
+            "analysis",
+            "deep-read"
+          ],
+          "title": "马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗"
+        },
+        {
+          "ACTIONABILITY": 2.0,
+          "ARTIFACT_BOOST": 0.0,
+          "CONFIDENCE": 6.224,
+          "CROSS_SOURCE_RESONANCE": 3.9,
+          "DISPLAY_PRIORITY": 5.78,
+          "ENGINEERING_PENALTY": 0.0,
+          "EVIDENCE_STRENGTH": 6.2,
+          "FINAL_SCORE": 5.014,
+          "FRONTIERNESS": 5.507,
+          "HEADLINE": "4 min read Google gets hacked in first AI theft of its kind",
+          "HEAT": 6,
+          "HYPE_PENALTY": 0.3,
+          "IMPORTANCE": 5,
+          "KEEP_IN_DAILY_HOTSPOTS": false,
+          "KEY_TAKEAWAYS": [],
+          "LLM_STATUS": "candidate",
+          "OCCURRENCE_SCORE": 6.05,
+          "PRIMARY_CATEGORY": "Industry Update",
+          "QUALITY": 5,
+          "SECONDARY_CATEGORIES": [],
+          "SHORT_COMMENT": "Superhuman AI reports that Google was hacked in what its headline calls the first AI theft of its kind. The item gives no details about what was taken or who was responsible.",
+          "SUBSTANCE_PENALTY": 0.0,
+          "TECHNICAL_DEPTH": 4.507,
+          "TOPIC_ID": "1db35274b0fe",
+          "WATCHLIST": false,
+          "WHY_IT_MATTERS": "This industry move surfaced across 2 independent source(s).",
+          "cluster_id": "1db35274b0fe",
+          "event_type": "industry_move",
+          "items": [
+            {
+              "authors": [],
+              "canonical_url": "https://www.superhuman.ai/p/google-gets-hacked-in-first-ai-theft-of-its-kind",
+              "metadata": {
+                "roundup_site": "Superhuman AI"
+              },
+              "provenance": "",
+              "published_at": "2026-12-31T00:00:00-05:00",
+              "source_id": "superhuman_ai",
+              "source_name": "Superhuman AI",
+              "source_role": "headline_consensus",
+              "source_type": "roundup",
+              "summary": "",
+              "tags": [],
+              "title": "4 min read Google gets hacked in first AI theft of its kind",
+              "url": "https://www.superhuman.ai/p/google-gets-hacked-in-first-ai-theft-of-its-kind",
+              "verified_first_date": "2026-12-30T00:00:00Z"
+            },
+            {
+              "authors": [],
+              "canonical_url": "https://simonwillison.net/2026/Dec/30/helen-toner",
+              "metadata": {
+                "feed_id": "simon_willison",
+                "feed_source": "https://simonwillison.net/atom/everything",
+                "signal_tier": "trusted_analysis",
+                "source_quality": 1.3
+              },
+              "provenance": "",
+              "published_at": "2026-12-30T12:44:22+00:00",
+              "source_id": "analysis_simon_willison",
+              "source_name": "Simon Willison's Blog",
+              "source_role": "editorial_depth",
+              "source_type": "blog_analysis",
+              "summary": "<blockquote cite=\"https://twitter.com/hlntnr/status/2138042531569188966\"><p>If Google's model weights were <em>not</em> stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company.</p></blockquote> <p class=\"cite\">&mdash; <a href=\"https://twitter.com/hlntnr/status/2138042531569188966\">Helen Toner</a>, responding to Google's frustratingly vague announcement <a href=\"https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/\">Unauthorized exfiltration from a testing environment</a></p> <p>Tags: <a href=\"https://simonwillison.net/tags/ai-ethics\">ai-ethics</a>, <a href=\"https://s...",
+              "tags": [
+                "analysis",
+                "deep-read"
+              ],
+              "title": "Quoting Helen Toner",
+              "url": "https://simonwillison.net/2026/Dec/30/helen-toner",
+              "verified_first_date": "2026-12-30T12:44:22+00:00"
+            },
+            {
+              "authors": [],
+              "canonical_url": "https://simonwillison.net/2026/Dec/30/amos-wenger",
+              "metadata": {
+                "feed_id": "simon_willison",
+                "feed_source": "https://simonwillison.net/atom/everything",
+                "signal_tier": "trusted_analysis",
+                "source_quality": 1.3
+              },
+              "provenance": "",
+              "published_at": "2026-12-30T01:19:23+00:00",
+              "source_id": "analysis_simon_willison",
+              "source_name": "Simon Willison's Blog",
+              "source_role": "editorial_depth",
+              "source_type": "blog_analysis",
+              "summary": "<blockquote cite=\"https://fasterthanli.me/articles/where-to-find-me-2027\"><p>I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age.</p> <p>For me, it feels like I’ve graduated to a new level of agency.</p> <p>I never wanted to be a software engineer, or an artisanal coder.</p> <p>As a kid? I wanted to be an <em>inventor</em>.</p></blockquote> <p class=\"cite\">&mdash; <a href=\"https://fasterthanli.me/articles/where-to-find-me-2027\">Amos Wenger</a></p> <p>Tags: <a href=\"https://simonwillison.net/tags/ai-assisted-programming\">ai-assisted-programming</a>, <a href=\"https://simonwillison.net/tags/llms\">llms</a>, <a...",
+              "tags": [
+                "analysis",
+                "deep-read"
+              ],
+              "title": "Quoting Amos Wenger",
+              "url": "https://simonwillison.net/2026/Dec/30/amos-wenger",
+              "verified_first_date": "2026-12-30T01:19:23+00:00"
+            }
+          ],
+          "published_at": "2026-12-31T00:00:00-05:00",
+          "source_ids": [
+            "analysis_simon_willison",
+            "superhuman_ai"
+          ],
+          "source_names": [
+            "Simon Willison's Blog",
+            "Superhuman AI"
+          ],
+          "source_roles": [
+            "editorial_depth",
+            "headline_consensus"
+          ],
+          "source_types": [
+            "blog_analysis",
+            "roundup"
+          ],
+          "summary": "Superhuman AI reports that Google was hacked in what its headline calls the first AI theft of its kind. The item gives no details about what was taken or who was responsible.",
+          "tags": [
+            "analysis",
+            "deep-read"
+          ],
+          "title": "4 min read Google gets hacked in first AI theft of its kind"
+        }
+      ]
+    },
+    {
+      "category": "Tooling",
+      "total_candidates": 2,
+      "topics": [
+        {
+          "ACTIONABILITY": 4.0,
+          "ARTIFACT_BOOST": 0.0,
+          "CONFIDENCE": 4.866,
+          "CROSS_SOURCE_RESONANCE": 1.5,
+          "DISPLAY_PRIORITY": 4.771,
+          "ENGINEERING_PENALTY": 0.0,
+          "EVIDENCE_STRENGTH": 5.6,
+          "FINAL_SCORE": 5.019,
+          "FRONTIERNESS": 7.51,
+          "HEADLINE": "Dropbox transforms product launch process with AWS Quick",
+          "HEAT": 4,
+          "HYPE_PENALTY": 0.3,
+          "IMPORTANCE": 2,
+          "KEEP_IN_DAILY_HOTSPOTS": false,
+          "KEY_TAKEAWAYS": [],
+          "LLM_STATUS": "candidate",
+          "OCCURRENCE_SCORE": 3.4,
+          "PRIMARY_CATEGORY": "Tooling",
+          "QUALITY": 5,
+          "SECONDARY_CATEGORIES": [],
+          "SHORT_COMMENT": "Dropbox used AWS Quick to automate product launch readiness through its Launch Readiness Content Orchestration Platform (LRCOP). The platform replaces a 40-hour manual process of compiling release notes, FAQs and other launch content.",
+          "SUBSTANCE_PENALTY": 0.0,
+          "TECHNICAL_DEPTH": 4.51,
+          "TOPIC_ID": "898cc0b90b95",
+          "WATCHLIST": false,
+          "WHY_IT_MATTERS": "This tooling surfaced across 1 independent source(s).",
+          "cluster_id": "898cc0b90b95",
+          "event_type": "tooling",
+          "items": [
+            {
+              "authors": [],
+              "canonical_url": "https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru",
+              "metadata": {
+                "is_official": true,
+                "publisher": "AWS AI Blog"
+              },
+              "provenance": "",
+              "published_at": "Wed, 30 Dec 2026 16:30:52 +0000",
+              "source_id": "aws_ai_blog",
+              "source_name": "AWS AI Blog",
+              "source_role": "official_news",
+              "source_type": "official_blog",
+              "summary": "Recap of the first AWS Quick User Group meetup in India and the APAC region, held in Bengaluru on October 13, 2026. Ninety-nine attendees, most seeing agentic AI for the first time, each built a working app in one afternoon. See how a consultant uses AWS Quick each week, what beginners built, and how to start with the free web version and the self-paced workshop.",
+              "tags": [],
+              "title": "From first sign-in to working app: AWS Quick User Group – Bengaluru",
+              "url": "https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru",
+              "verified_first_date": "Wed, 30 Dec 2026 16:30:52 +0000"
+            },
+            {
+              "authors": [],
+              "canonical_url": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick",
+              "metadata": {
+                "is_official": true,
+                "publisher": "AWS AI Blog"
+              },
+              "provenance": "",
+              "published_at": "Wed, 30 Dec 2026 16:32:47 +0000",
+              "source_id": "aws_ai_blog",
+              "source_name": "AWS AI Blog",
+              "source_role": "official_news",
+              "source_type": "official_blog",
+              "summary": "Learn how Dropbox used AWS Quick to automate product launch readiness. The Launch Readiness Content Orchestration Platform (LRCOP) replaces a 40-hour manual process of compiling release notes, FAQs, and support guides from more than 20 systems with an AI pipeline built on AWS Quick Flows and Knowledge Bases that non-technical teams own.",
+              "tags": [],
+              "title": "Dropbox transforms product launch process with AWS Quick",
+              "url": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick",
+              "verified_first_date": "Wed, 30 Dec 2026 16:32:47 +0000"
+            }
+          ],
+          "published_at": "Wed, 30 Dec 2026 16:32:47 +0000",
+          "source_ids": [
+            "aws_ai_blog"
+          ],
+          "source_names": [
+            "AWS AI Blog"
+          ],
+          "source_roles": [
+            "official_news"
+          ],
+          "source_types": [
+            "official_blog"
+          ],
+          "summary": "Dropbox used AWS Quick to automate product launch readiness through its Launch Readiness Content Orchestration Platform (LRCOP). The platform replaces a 40-hour manual process of compiling release notes, FAQs and other launch content.",
+          "tags": [],
+          "title": "Dropbox transforms product launch process with AWS Quick"
+        },
+        {
+          "ACTIONABILITY": 4.0,
+          "ARTIFACT_BOOST": 0.0,
+          "CONFIDENCE": 4.86,
+          "CROSS_SOURCE_RESONANCE": 1.5,
+          "DISPLAY_PRIORITY": 4.594,
+          "ENGINEERING_PENALTY": 0.0,
+          "EVIDENCE_STRENGTH": 5.6,
+          "FINAL_SCORE": 5.0,
+          "FRONTIERNESS": 7.5,
+          "HEADLINE": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
+          "HEAT": 3,
+          "HYPE_PENALTY": 0.3,
+          "IMPORTANCE": 3,
+          "KEEP_IN_DAILY_HOTSPOTS": false,
+          "KEY_TAKEAWAYS": [],
+          "LLM_STATUS": "candidate",
+          "OCCURRENCE_SCORE": 2.95,
+          "PRIMARY_CATEGORY": "Tooling",
+          "QUALITY": 4,
+          "SECONDARY_CATEGORIES": [],
+          "SHORT_COMMENT": "Senpex, a last-mile delivery platform operating in the US and Canada, built a self-serve logistics agent and MCP server on Amazon Bedrock AgentCore. Dispatchers now query live operational data in plain language.",
+          "SUBSTANCE_PENALTY": 0.0,
+          "TECHNICAL_DEPTH": 4.5,
+          "TOPIC_ID": "d47b02db18f3",
+          "WATCHLIST": false,
+          "WHY_IT_MATTERS": "This tooling surfaced across 1 independent source(s).",
+          "cluster_id": "d47b02db18f3",
+          "event_type": "tooling",
+          "items": [
+            {
+              "authors": [],
+              "canonical_url": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore",
+              "metadata": {
+                "is_official": true,
+                "publisher": "AWS AI Blog"
+              },
+              "provenance": "",
+              "published_at": "Wed, 30 Dec 2026 19:26:23 +0000",
+              "source_id": "aws_ai_blog",
+              "source_name": "AWS AI Blog",
+              "source_role": "official_news",
+              "source_type": "official_blog",
+              "summary": "Senpex, a last-mile delivery platform across the US and Canada, built a self-serve logistics agent on Amazon Bedrock AgentCore. Dispatchers now query live operational data in plain language, often in under 60 seconds, and driver performance reports generate automatically. See how New Math Data built the MCP server.",
+              "tags": [],
+              "title": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
+              "url": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore",
+              "verified_first_date": "Wed, 30 Dec 2026 19:26:23 +0000"
+            }
+          ],
+          "published_at": "Wed, 30 Dec 2026 19:26:23 +0000",
+          "source_ids": [
+            "aws_ai_blog"
+          ],
+          "source_names": [
+            "AWS AI Blog"
+          ],
+          "source_roles": [
+            "official_news"
+          ],
+          "source_types": [
+            "official_blog"
+          ],
+          "summary": "Senpex, a last-mile delivery platform operating in the US and Canada, built a self-serve logistics agent and MCP server on Amazon Bedrock AgentCore. Dispatchers now query live operational data in plain language.",
+          "tags": [],
+          "title": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore"
+        }
+      ]
+    },
+    {
+      "category": "Research",
+      "total_candidates": 29,
+      "topics": [
+        {
+          "ACTIONABILITY": 2.0,
+          "ARTIFACT_BOOST": 0.0,
+          "CONFIDENCE": 5.31,
+          "CROSS_SOURCE_RESONANCE": 1.5,
+          "DISPLAY_PRIORITY": 6.229,
+          "ENGINEERING_PENALTY": 0.0,
+          "EVIDENCE_STRENGTH": 4.1,
+          "FINAL_SCORE": 9.5,
+          "FRONTIERNESS": 8.75,
+          "HEADLINE": "LinMix: Data Mixing as Linear Domain Attribution",
+          "HEAT": 3,
+          "HYPE_PENALTY": 0.3,
+          "IMPORTANCE": 6,
+          "KEEP_IN_DAILY_HOTSPOTS": false,
+          "KEY_TAKEAWAYS": [],
+          "LLM_STATUS": "candidate",
+          "OCCURRENCE_SCORE": 2.95,
+          "PRIMARY_CATEGORY": "Research",
+          "QUALITY": 10,
+          "SECONDARY_CATEGORIES": [],
+          "SHORT_COMMENT": "The LinMix paper treats data mixing as linear domain attribution and proposes a theory-backed change to how pretraining data mixes are chosen. It reports sizeable benchmark gains in tests with 1B and 4B pretraining.",
+          "SUBSTANCE_PENALTY": 0.0,
+          "TECHNICAL_DEPTH": 6.75,
+          "TOPIC_ID": "1387a5cdaa5d",
+          "WATCHLIST": false,
+          "WHY_IT_MATTERS": "This research paper surfaced across 1 independent source(s).",
+          "cluster_id": "1387a5cdaa5d",
+          "event_type": "research_paper",
+          "items": [
+            {
+              "authors": [
+                "Hubert Baniecki",
+                "Przemyslaw Biecek",
+                "Martin Pawelczyk"
+              ],
+              "canonical_url": "https://arxiv.org/abs/2610.37390",
+              "metadata": {
+                "arxiv_id": "2610.37390",
+                "comment": "Replaces Dirichlet sampling of proxy data mixes with hyperparameter-free capped-simplex vertex sampling, making pretraining domain attribution a linear fit, even at 288 domains.",
+                "daily_score": 15,
+                "novelty": 7,
+                "primary_topic_id": "efficiency_scaling",
+                "primary_topic_label": "Efficiency, Compression, and Large-Scale Training",
+                "relevance": 8,
+                "spotlight_comment": "A simple, theory-backed change to how pretraining data mixes are chosen, tested with 1B and 4B pretraining and showing sizeable benchmark gains.",
+                "spotlight_kinds": [
+                  "daily_hot"
+                ],
+                "spotlight_primary_kind": "daily_hot",
+                "spotlight_primary_label": "Daily Hot Papers"
+              },
+              "provenance": "",
+              "published_at": "2026-12-31T00:00:00+00:00",
+              "source_id": "local_hotspot_papers",
+              "source_name": "Daily Hotspot Papers",
+              "source_role": "paper_trending",
+              "source_type": "paper",
+              "summary": "A simple, theory-backed change to how pretraining data mixes are chosen, tested with 1B and 4B pretraining and showing sizeable benchmark gains.",
+              "tags": [
+                "efficiency_scaling",
+                "Efficiency, Compression, and Large-Scale Training",
+                "daily_hot",
+                "Daily Hot Papers"
+              ],
+              "title": "LinMix: Data Mixing as Linear Domain Attribution",
+              "url": "https://arxiv.org/abs/2610.37390",
+              "verified_first_date": "2026-12-31T00:00:00+00:00"
+            }
+          ],
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "source_ids": [
+            "local_hotspot_papers"
+          ],
+          "source_names": [
+            "Daily Hotspot Papers"
+          ],
+          "source_roles": [
+            "paper_trending"
+          ],
+          "source_types": [
+            "paper"
+          ],
+          "summary": "The LinMix paper treats data mixing as linear domain attribution and proposes a theory-backed change to how pretraining data mixes are chosen. It reports sizeable benchmark gains in tests with 1B and 4B pretraining.",
+          "tags": [
+            "Daily Hot Papers",
+            "Efficiency, Compression, and Large-Scale Training",
+            "daily_hot",
+            "efficiency_scaling"
+          ],
+          "title": "LinMix: Data Mixing as Linear Domain Attribution"
+        },
+        {
+          "ACTIONABILITY": 2.0,
+          "ARTIFACT_BOOST": 0.0,
+          "CONFIDENCE": 5.31,
+          "CROSS_SOURCE_RESONANCE": 1.5,
+          "DISPLAY_PRIORITY": 6.229,
+          "ENGINEERING_PENALTY": 0.0,
+          "EVIDENCE_STRENGTH": 4.1,
+          "FINAL_SCORE": 9.5,
+          "FRONTIERNESS": 8.75,
+          "HEADLINE": "Nexus: Same Pretraining Loss, Better Downstream Generalization via Common Minima",
+          "HEAT": 3,
+          "HYPE_PENALTY": 0.3,
+          "IMPORTANCE": 6,
+          "KEEP_IN_DAILY_HOTSPOTS": false,
+          "KEY_TAKEAWAYS": [],
+          "LLM_STATUS": "candidate",
+          "OCCURRENCE_SCORE": 2.95,
+          "PRIMARY_CATEGORY": "Research",
+          "QUALITY": 10,
+          "SECONDARY_CATEGORIES": [],
+          "SHORT_COMMENT": "The Nexus paper reports better downstream generalization at the same pretraining loss through common minima. It questions pretraining loss as the sole proxy for model quality, with evidence from models of up to 3B parameters.",
+          "SUBSTANCE_PENALTY": 0.0,
+          "TECHNICAL_DEPTH": 6.75,
+          "TOPIC_ID": "cec3aae62e27",
+          "WATCHLIST": false,
+          "WHY_IT_MATTERS": "This research paper surfaced across 1 independent source(s).",
+          "cluster_id": "cec3aae62e27",
+          "event_type": "research_paper",
+          "items": [
+            {
+              "authors": [
+                "Huanran Chen",
+                "Huaqing Zhang",
+                "Xiao Li",
+                "Yinpeng Dong",
+                "Ke Shen",
+                "Jun Zhu"
+              ],
+              "canonical_url": "https://arxiv.org/abs/2604.09258",
+              "metadata": {
+                "arxiv_id": "2604.09258",
+                "comment": "Pretraining optimizer that holds pretraining loss fixed while downstream generalization improves, by pulling source-specific minima together through gradient similarity.",
+                "daily_score": 19,
+                "novelty": 9,
+                "primary_topic_id": "architecture_training",
+                "primary_topic_label": "Architecture and Training Dynamics",
+                "relevance": 10,
+                "spotlight_comment": "Directly questions pretraining loss as the sole proxy for model quality, with evidence up to 3B parameters.",
+                "spotlight_kinds": [
+                  "daily_hot"
+                ],
+                "spotlight_primary_kind": "daily_hot",
+                "spotlight_primary_label": "Daily Hot Papers"
+              },
+              "provenance": "",
+              "published_at": "2026-12-31T00:00:00+00:00",
+              "source_id": "local_hotspot_papers",
+              "source_name": "Daily Hotspot Papers",
+              "source_role": "paper_trending",
+              "source_type": "paper",
+              "summary": "Directly questions pretraining loss as the sole proxy for model quality, with evidence up to 3B parameters.",
+              "tags": [
+                "architecture_training",
+                "Architecture and Training Dynamics",
+                "daily_hot",
+                "Daily Hot Papers"
+              ],
+              "title": "Nexus: Same Pretraining Loss, Better Downstream Generalization via Common Minima",
+              "url": "https://arxiv.org/abs/2604.09258",
+              "verified_first_date": "2026-12-31T00:00:00+00:00"
+            }
+          ],
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "source_ids": [
+            "local_hotspot_papers"
+          ],
+          "source_names": [
+            "Daily Hotspot Papers"
+          ],
+          "source_roles": [
+            "paper_trending"
+          ],
+          "source_types": [
+            "paper"
+          ],
+          "summary": "The Nexus paper reports better downstream generalization at the same pretraining loss through common minima. It questions pretraining loss as the sole proxy for model quality, with evidence from models of up to 3B parameters.",
+          "tags": [
+            "Architecture and Training Dynamics",
+            "Daily Hot Papers",
+            "architecture_training",
+            "daily_hot"
+          ],
+          "title": "Nexus: Same Pretraining Loss, Better Downstream Generalization via Common Minima"
+        },
+        {
+          "ACTIONABILITY": 2.0,
+          "ARTIFACT_BOOST": 0.0,
+          "CONFIDENCE": 5.31,
+          "CROSS_SOURCE_RESONANCE": 1.5,
+          "DISPLAY_PRIORITY": 6.229,
+          "ENGINEERING_PENALTY": 0.0,
+          "EVIDENCE_STRENGTH": 4.1,
+          "FINAL_SCORE": 9.5,
+          "FRONTIERNESS": 8.75,
+          "HEADLINE": "Scaling Predictive Coding to Large Language Models",
+          "HEAT": 3,
+          "HYPE_PENALTY": 0.3,
+          "IMPORTANCE": 6,
+          "KEEP_IN_DAILY_HOTSPOTS": false,
+          "KEY_TAKEAWAYS": [],
+          "LLM_STATUS": "candidate",
+          "OCCURRENCE_SCORE": 2.95,
+          "PRIMARY_CATEGORY": "Research",
+          "QUALITY": 10,
+          "SECONDARY_CATEGORIES": [],
+          "SHORT_COMMENT": "The paper scales predictive coding from two-layer toy transformers to language-model pretraining. It is an early exploration of an alternative training method.",
+          "SUBSTANCE_PENALTY": 0.0,
+          "TECHNICAL_DEPTH": 6.75,
+          "TOPIC_ID": "485731737a56",
+          "WATCHLIST": false,
+          "WHY_IT_MATTERS": "This research paper surfaced across 1 independent source(s).",
+          "cluster_id": "485731737a56",
+          "event_type": "research_paper",
+          "items": [
+            {
+              "authors": [
+                "Matteo Forasassi",
+                "Chang Qi",
+                "Tommaso Salvatori"
+              ],
+              "canonical_url": "https://arxiv.org/abs/2612.49276",
+              "metadata": {
+                "arxiv_id": "2612.49276",
+                "comment": "Replaces backpropagation with local predictive-coding updates and pretrains Qwen3-0.6B on 1B tokens to backprop-level perplexity.",
+                "daily_score": 16,
+                "novelty": 8,
+                "primary_topic_id": "architecture_training",
+                "primary_topic_label": "Architecture and Training Dynamics",
+                "relevance": 8,
+                "spotlight_comment": "Takes predictive coding from two-layer toy transformers to language-model pretraining, an early but distinct alternative way to train.",
+                "spotlight_kinds": [
+                  "new_frontier"
+                ],
+                "spotlight_primary_kind": "new_frontier",
+                "spotlight_primary_label": "New Frontier Papers"
+              },
+              "provenance": "",
+              "published_at": "2026-12-31T00:00:00+00:00",
+              "source_id": "local_hotspot_papers",
+              "source_name": "Daily Hotspot Papers",
+              "source_role": "paper_trending",
+              "source_type": "paper",
+              "summary": "Takes predictive coding from two-layer toy transformers to language-model pretraining, an early but distinct alternative way to train.",
+              "tags": [
+                "architecture_training",
+                "Architecture and Training Dynamics",
+                "new_frontier",
+                "New Frontier Papers"
+              ],
+              "title": "Scaling Predictive Coding to Large Language Models",
+              "url": "https://arxiv.org/abs/2612.49276",
+              "verified_first_date": "2026-12-31T00:00:00+00:00"
+            }
+          ],
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "source_ids": [
+            "local_hotspot_papers"
+          ],
+          "source_names": [
+            "Daily Hotspot Papers"
+          ],
+          "source_roles": [
+            "paper_trending"
+          ],
+          "source_types": [
+            "paper"
+          ],
+          "summary": "The paper scales predictive coding from two-layer toy transformers to language-model pretraining. It is an early exploration of an alternative training method.",
+          "tags": [
+            "Architecture and Training Dynamics",
+            "New Frontier Papers",
+            "architecture_training",
+            "new_frontier"
+          ],
+          "title": "Scaling Predictive Coding to Large Language Models"
+        },
+        {
+          "ACTIONABILITY": 2.0,
+          "ARTIFACT_BOOST": 0.0,
+          "CONFIDENCE": 5.31,
+          "CROSS_SOURCE_RESONANCE": 1.5,
+          "DISPLAY_PRIORITY": 6.229,
+          "ENGINEERING_PENALTY": 0.0,
+          "EVIDENCE_STRENGTH": 4.1,
+          "FINAL_SCORE": 9.5,
+          "FRONTIERNESS": 8.75,
+          "HEADLINE": "When a Load-Balancing Loss Rewards Dead Experts: Sharp Global Geometry of Switch Routing",
+          "HEAT": 3,
+          "HYPE_PENALTY": 0.3,
+          "IMPORTANCE": 6,
+          "KEEP_IN_DAILY_HOTSPOTS": false,
+          "KEY_TAKEAWAYS": [],
+          "LLM_STATUS": "candidate",
+          "OCCURRENCE_SCORE": 2.95,
+          "PRIMARY_CATEGORY": "Research",
+          "QUALITY": 10,
+          "SECONDARY_CATEGORIES": [],
+          "SHORT_COMMENT": "The paper analyzes the global geometry of Switch routing and shows when its load-balancing loss, used in mixture-of-experts training, rewards dead experts. It supports the findings with Lean-verified proofs and observations from released models.",
+          "SUBSTANCE_PENALTY": 0.0,
+          "TECHNICAL_DEPTH": 6.75,
+          "TOPIC_ID": "38373a35da31",
+          "WATCHLIST": false,
+          "WHY_IT_MATTERS": "This research paper surfaced across 1 independent source(s).",
+          "cluster_id": "38373a35da31",
+          "event_type": "research_paper",
+          "items": [
+            {
+              "authors": [
+                "Kehan Liu",
+                "Zhaoyun Chen",
+                "Jingxi Wu",
+                "Xinqi Chen",
+                "Xianquan Yan"
+              ],
+              "canonical_url": "https://arxiv.org/abs/2612.49105",
+              "metadata": {
+                "arxiv_id": "2612.49105",
+                "comment": "MoE balance and expert collapse: proves the Switch auxiliary loss has an infimum of about 4/N rather than a minimum of 1, approached with roughly half the experts dead, and finds losses below 1 in released MoEs.",
+                "daily_score": 18,
+                "novelty": 9,
+                "primary_topic_id": "moe_training",
+                "primary_topic_label": "MoE Where It Changes the Design Space",
+                "relevance": 9,
+                "spotlight_comment": "Overturns a widely held belief about a standard MoE training loss, with Lean-verified proofs and observations from released models.",
+                "spotlight_kinds": [
+                  "daily_hot"
+                ],
+                "spotlight_primary_kind": "daily_hot",
+                "spotlight_primary_label": "Daily Hot Papers"
+              },
+              "provenance": "",
+              "published_at": "2026-12-31T00:00:00+00:00",
+              "source_id": "local_hotspot_papers",
+              "source_name": "Daily Hotspot Papers",
+              "source_role": "paper_trending",
+              "source_type": "paper",
+              "summary": "Overturns a widely held belief about a standard MoE training loss, with Lean-verified proofs and observations from released models.",
+              "tags": [
+                "moe_training",
+                "MoE Where It Changes the Design Space",
+                "daily_hot",
+                "Daily Hot Papers"
+              ],
+              "title": "When a Load-Balancing Loss Rewards Dead Experts: Sharp Global Geometry of Switch Routing",
+              "url": "https://arxiv.org/abs/2612.49105",
+              "verified_first_date": "2026-12-31T00:00:00+00:00"
+            }
+          ],
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "source_ids": [
+            "local_hotspot_papers"
+          ],
+          "source_names": [
+            "Daily Hotspot Papers"
+          ],
+          "source_roles": [
+            "paper_trending"
+          ],
+          "source_types": [
+            "paper"
+          ],
+          "summary": "The paper analyzes the global geometry of Switch routing and shows when its load-balancing loss, used in mixture-of-experts training, rewards dead experts. It supports the findings with Lean-verified proofs and observations from released models.",
+          "tags": [
+            "Daily Hot Papers",
+            "MoE Where It Changes the Design Space",
+            "daily_hot",
+            "moe_training"
+          ],
+          "title": "When a Load-Balancing Loss Rewards Dead Experts: Sharp Global Geometry of Switch Routing"
+        },
+        {
+          "ACTIONABILITY": 2.0,
+          "ARTIFACT_BOOST": 0.0,
+          "CONFIDENCE": 3.964,
+          "CROSS_SOURCE_RESONANCE": 1.5,
+          "DISPLAY_PRIORITY": 4.209,
+          "ENGINEERING_PENALTY": 0.0,
+          "EVIDENCE_STRENGTH": 4.1,
+          "FINAL_SCORE": 5.012,
+          "FRONTIERNESS": 6.506,
+          "HEADLINE": "Derail, Then Repair: How a Chat Template Inflates Reported RL Gains in Math Language Models",
+          "HEAT": 3,
+          "HYPE_PENALTY": 0.3,
+          "IMPORTANCE": 6,
+          "KEEP_IN_DAILY_HOTSPOTS": false,
+          "KEY_TAKEAWAYS": [],
+          "LLM_STATUS": "candidate",
+          "OCCURRENCE_SCORE": 2.95,
+          "PRIMARY_CATEGORY": "Research",
+          "QUALITY": 6,
+          "SECONDARY_CATEGORIES": [],
+          "SHORT_COMMENT": "A paper examines how a chat template can inflate reported reinforcement learning gains in math language models. It focuses on a common verifiable-reward setup that trains base models never taught to chat.",
+          "SUBSTANCE_PENALTY": 0.0,
+          "TECHNICAL_DEPTH": 4.506,
+          "TOPIC_ID": "8a4f429297b3",
+          "WATCHLIST": false,
+          "WHY_IT_MATTERS": "This research paper surfaced across 1 independent source(s).",
+          "cluster_id": "8a4f429297b3",
+          "event_type": "research_paper",
+          "items": [
+            {
+              "authors": [
+                "Tusher Bhomik",
+                "Soumik Bhattacharjee"
+              ],
+              "canonical_url": "https://arxiv.org/abs/2612.49352",
+              "metadata": {
+                "arxiv_id": "2612.49352",
+                "comment": "Evaluation validity audit: separates reported math RL gains into base-model prompt damage and fair gain, showing chat-template repair is half or more of the gain in some public checkpoints.",
+                "daily_score": 12,
+                "novelty": 6,
+                "primary_topic_id": "architecture_training",
+                "primary_topic_label": "Architecture and Training Dynamics",
+                "relevance": 6
+              },
+              "provenance": "",
+              "published_at": "2026-12-31T00:00:00+00:00",
+              "source_id": "local_papers",
+              "source_name": "Selected arXiv Papers",
+              "source_role": "research_backbone",
+              "source_type": "paper",
+              "summary": "Reinforcement learning with verifiable rewards (RLVR) is a standard way to improve language models at math. A common setup trains a base model (one never taught to chat) while showing it every problem inside a chat template (special markers that present the problem as a user message to a chatbot), then reports the gain under that same template. We show that this setup can make RL look far more effective than it is. The chat template by itself breaks Qwen base models: on the MATH-500 benchmark, Qwen2.5-Math-1.5B drops from 61.5% to 34.8% accuracy, as many answers drift into unrelated text (w...",
+              "tags": [
+                "architecture_training",
+                "Architecture and Training Dynamics"
+              ],
+              "title": "Derail, Then Repair: How a Chat Template Inflates Reported RL Gains in Math Language Models",
+              "url": "https://arxiv.org/abs/2612.49352",
+              "verified_first_date": "2026-12-30T21:03:41Z"
+            }
+          ],
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "source_ids": [
+            "local_papers"
+          ],
+          "source_names": [
+            "Selected arXiv Papers"
+          ],
+          "source_roles": [
+            "research_backbone"
+          ],
+          "source_types": [
+            "paper"
+          ],
+          "summary": "A paper examines how a chat template can inflate reported reinforcement learning gains in math language models. It focuses on a common verifiable-reward setup that trains base models never taught to chat.",
+          "tags": [
+            "Architecture and Training Dynamics",
+            "architecture_training"
+          ],
+          "title": "Derail, Then Repair: How a Chat Template Inflates Reported RL Gains in Math Language Models"
+        }
+      ]
+    }
+  ],
+  "long_tail_sections": [
+    {
+      "category": "Industry Update",
+      "total_candidates": 9,
+      "topics": [
+        {
+          "ACTIONABILITY": 2.0,
+          "ARTIFACT_BOOST": 0.0,
+          "CONFIDENCE": 3.688,
+          "CROSS_SOURCE_RESONANCE": 1.5,
+          "DISPLAY_PRIORITY": 3.795,
+          "ENGINEERING_PENALTY": 0.0,
+          "EVIDENCE_STRENGTH": 4.1,
+          "FINAL_SCORE": 4.092,
+          "FRONTIERNESS": 5.046,
+          "HEADLINE": "Google pulls yet another Pixel AI feature that it hyped at launch",
+          "HEAT": 3,
+          "HYPE_PENALTY": 0.3,
+          "IMPORTANCE": 4,
+          "KEEP_IN_DAILY_HOTSPOTS": false,
+          "KEY_TAKEAWAYS": [],
+          "LLM_STATUS": "candidate",
+          "OCCURRENCE_SCORE": 2.95,
+          "PRIMARY_CATEGORY": "Industry Update",
+          "QUALITY": 4,
+          "SECONDARY_CATEGORIES": [],
+          "SHORT_COMMENT": "Google is scrapping Camera Coach, an AI photography guidance feature that debuted on the Pixel 10. The company notified Pixel users by email.",
+          "SUBSTANCE_PENALTY": 0.0,
+          "TECHNICAL_DEPTH": 4.046,
+          "TOPIC_ID": "c537ad281554",
+          "WATCHLIST": false,
+          "WHY_IT_MATTERS": "This industry move surfaced across 1 independent source(s).",
+          "cluster_id": "c537ad281554",
+          "event_type": "industry_move",
+          "items": [
+            {
+              "authors": [],
+              "canonical_url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+              "metadata": {
+                "feed_id": "theverge_ai",
+                "feed_source": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+                "signal_tier": "trusted_analysis",
+                "source_quality": 1.3
+              },
+              "provenance": "",
+              "published_at": "2026-12-30T06:00:48-05:00",
+              "source_id": "analysis_theverge_ai",
+              "source_name": "The Verge AI",
+              "source_role": "editorial_depth",
+              "source_type": "blog_analysis",
+              "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, [&#8230;]",
+              "tags": [
+                "analysis",
+                "deep-read"
+              ],
+              "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+              "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+              "verified_first_date": "2026-12-30T06:00:48-05:00"
+            }
+          ],
+          "published_at": "2026-12-30T06:00:48-05:00",
+          "source_ids": [
+            "analysis_theverge_ai"
+          ],
+          "source_names": [
+            "The Verge AI"
+          ],
+          "source_roles": [
+            "editorial_depth"
+          ],
+          "source_types": [
+            "blog_analysis"
+          ],
+          "summary": "Google is scrapping Camera Coach, an AI photography guidance feature that debuted on the Pixel 10. The company notified Pixel users by email.",
+          "tags": [
+            "analysis",
+            "deep-read"
+          ],
+          "title": "Google pulls yet another Pixel AI feature that it hyped at launch"
+        },
+        {
+          "ACTIONABILITY": 2.0,
+          "ARTIFACT_BOOST": 0.0,
+          "CONFIDENCE": 3.643,
+          "CROSS_SOURCE_RESONANCE": 1.5,
+          "DISPLAY_PRIORITY": 3.728,
+          "ENGINEERING_PENALTY": 0.0,
+          "EVIDENCE_STRENGTH": 4.1,
+          "FINAL_SCORE": 3.942,
+          "FRONTIERNESS": 4.971,
+          "HEADLINE": "SpaceX used Anthropic AI to train Grok",
+          "HEAT": 3,
+          "HYPE_PENALTY": 0.3,
+          "IMPORTANCE": 6,
+          "KEEP_IN_DAILY_HOTSPOTS": false,
+          "KEY_TAKEAWAYS": [],
+          "LLM_STATUS": "candidate",
+          "OCCURRENCE_SCORE": 2.95,
+          "PRIMARY_CATEGORY": "Industry Update",
+          "QUALITY": 4,
+          "SECONDARY_CATEGORIES": [],
+          "SHORT_COMMENT": "A headline shared on Hacker News says SpaceX used Anthropic AI to train Grok. The item provides no details on how or when the technology was used.",
+          "SUBSTANCE_PENALTY": 0.0,
+          "TECHNICAL_DEPTH": 3.971,
+          "TOPIC_ID": "4f829529f04f",
+          "WATCHLIST": false,
+          "WHY_IT_MATTERS": "This industry move surfaced across 1 independent source(s).",
+          "cluster_id": "4f829529f04f",
+          "event_type": "industry_move",
+          "items": [
+            {
+              "authors": [
+                "mraniki"
+              ],
+              "canonical_url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+              "metadata": {
+                "hn_comments": 446,
+                "hn_id": "51121955",
+                "hn_score": 565,
+                "host": "www.nytimes.com"
+              },
+              "provenance": "",
+              "published_at": "2026-12-30T18:09:34Z",
+              "source_id": "hn_discussion",
+              "source_name": "Hacker News",
+              "source_role": "hn_discussion",
+              "source_type": "discussion",
+              "summary": "SpaceX used Anthropic AI to train Grok",
+              "tags": [],
+              "title": "SpaceX used Anthropic AI to train Grok",
+              "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+              "verified_first_date": "2026-12-30T18:09:34Z"
+            }
+          ],
+          "published_at": "2026-12-30T18:09:34Z",
+          "source_ids": [
+            "hn_discussion"
+          ],
+          "source_names": [
+            "Hacker News"
+          ],
+          "source_roles": [
+            "hn_discussion"
+          ],
+          "source_types": [
+            "discussion"
+          ],
+          "summary": "A headline shared on Hacker News says SpaceX used Anthropic AI to train Grok. The item provides no details on how or when the technology was used.",
+          "tags": [],
+          "title": "SpaceX used Anthropic AI to train Grok"
+        },
+        {
+          "ACTIONABILITY": 2.0,
+          "ARTIFACT_BOOST": 0.0,
+          "CONFIDENCE": 3.619,
+          "CROSS_SOURCE_RESONANCE": 1.5,
+          "DISPLAY_PRIORITY": 3.692,
+          "ENGINEERING_PENALTY": 0.0,
+          "EVIDENCE_STRENGTH": 4.1,
+          "FINAL_SCORE": 3.862,
+          "FRONTIERNESS": 4.931,
+          "HEADLINE": "Google’s Gemini AI code breach is being investigated by the FBI",
+          "HEAT": 3,
+          "HYPE_PENALTY": 0.3,
+          "IMPORTANCE": 8,
+          "KEEP_IN_DAILY_HOTSPOTS": false,
+          "KEY_TAKEAWAYS": [],
+          "LLM_STATUS": "candidate",
+          "OCCURRENCE_SCORE": 2.95,
+          "PRIMARY_CATEGORY": "Industry Update",
+          "QUALITY": 3,
+          "SECONDARY_CATEGORIES": [],
+          "SHORT_COMMENT": "The FBI is reportedly investigating a cyberattack on Google that enabled hackers to steal code from two recently released Gemini AI models. The report cites a person familiar with the matter.",
+          "SUBSTANCE_PENALTY": 0.0,
+          "TECHNICAL_DEPTH": 3.931,
+          "TOPIC_ID": "0d070234fe47",
+          "WATCHLIST": false,
+          "WHY_IT_MATTERS": "This other surfaced across 1 independent source(s).",
+          "cluster_id": "0d070234fe47",
+          "event_type": "other",
+          "items": [
+            {
+              "authors": [],
+              "canonical_url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+              "metadata": {
+                "feed_id": "theverge_ai",
+                "feed_source": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+                "signal_tier": "trusted_analysis",
+                "source_quality": 1.3
+              },
+              "provenance": "",
+              "published_at": "2026-12-30T09:28:47-05:00",
+              "source_id": "analysis_theverge_ai",
+              "source_name": "The Verge AI",
+              "source_role": "editorial_depth",
+              "source_type": "blog_analysis",
+              "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 [&#8230;]",
+              "tags": [
+                "analysis",
+                "deep-read"
+              ],
+              "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+              "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+              "verified_first_date": "2026-12-30T09:28:47-05:00"
+            }
+          ],
+          "published_at": "2026-12-30T09:28:47-05:00",
+          "source_ids": [
+            "analysis_theverge_ai"
+          ],
+          "source_names": [
+            "The Verge AI"
+          ],
+          "source_roles": [
+            "editorial_depth"
+          ],
+          "source_types": [
+            "blog_analysis"
+          ],
+          "summary": "The FBI is reportedly investigating a cyberattack on Google that enabled hackers to steal code from two recently released Gemini AI models. The report cites a person familiar with the matter.",
+          "tags": [
+            "analysis",
+            "deep-read"
+          ],
+          "title": "Google’s Gemini AI code breach is being investigated by the FBI"
+        },
+        {
+          "ACTIONABILITY": 2.0,
+          "ARTIFACT_BOOST": 0.0,
+          "CONFIDENCE": 3.462,
+          "CROSS_SOURCE_RESONANCE": 1.5,
+          "DISPLAY_PRIORITY": 3.457,
+          "ENGINEERING_PENALTY": 0.0,
+          "EVIDENCE_STRENGTH": 4.1,
+          "FINAL_SCORE": 3.341,
+          "FRONTIERNESS": 4.671,
+          "HEADLINE": "Anthropic is building a program to get right wing medias on board",
+          "HEAT": 3,
+          "HYPE_PENALTY": 0.3,
+          "IMPORTANCE": 4,
+          "KEEP_IN_DAILY_HOTSPOTS": false,
+          "KEY_TAKEAWAYS": [],
+          "LLM_STATUS": "candidate",
+          "OCCURRENCE_SCORE": 2.95,
+          "PRIMARY_CATEGORY": "Industry Update",
+          "QUALITY": 3,
+          "SECONDARY_CATEGORIES": [],
+          "SHORT_COMMENT": "A headline shared on Hacker News says Anthropic is building a program to bring right-wing media outlets on board. The item provides no details on the program's scope, timing or participants.",
+          "SUBSTANCE_PENALTY": 0.0,
+          "TECHNICAL_DEPTH": 3.671,
+          "TOPIC_ID": "13f88dd419b8",
+          "WATCHLIST": false,
+          "WHY_IT_MATTERS": "This industry move surfaced across 1 independent source(s).",
+          "cluster_id": "13f88dd419b8",
+          "event_type": "industry_move",
+          "items": [
+            {
+              "authors": [
+                "amarcheschi"
+              ],
+              "canonical_url": "https://www.reddit.com/r/Anthropic/comments/1yx9zvt/anthropic_is_building_a_program_to_get_rightwing",
+              "metadata": {
+                "hn_comments": 28,
+                "hn_id": "51119693",
+                "hn_score": 58,
+                "host": "www.reddit.com"
+              },
+              "provenance": "",
+              "published_at": "2026-12-30T15:05:26Z",
+              "source_id": "hn_discussion",
+              "source_name": "Hacker News",
+              "source_role": "hn_discussion",
+              "source_type": "discussion",
+              "summary": "Anthropic is building a program to get right wing medias on board",
+              "tags": [],
+              "title": "Anthropic is building a program to get right wing medias on board",
+              "url": "https://www.reddit.com/r/Anthropic/comments/1yx9zvt/anthropic_is_building_a_program_to_get_rightwing",
+              "verified_first_date": "2026-12-30T15:05:26Z"
+            }
+          ],
+          "published_at": "2026-12-30T15:05:26Z",
+          "source_ids": [
+            "hn_discussion"
+          ],
+          "source_names": [
+            "Hacker News"
+          ],
+          "source_roles": [
+            "hn_discussion"
+          ],
+          "source_types": [
+            "discussion"
+          ],
+          "summary": "A headline shared on Hacker News says Anthropic is building a program to bring right-wing media outlets on board. The item provides no details on the program's scope, timing or participants.",
+          "tags": [],
+          "title": "Anthropic is building a program to get right wing medias on board"
+        },
+        {
+          "ACTIONABILITY": 2.0,
+          "ARTIFACT_BOOST": 0.0,
+          "CONFIDENCE": 4.992,
+          "CROSS_SOURCE_RESONANCE": 2.9,
+          "DISPLAY_PRIORITY": 4.001,
+          "ENGINEERING_PENALTY": 0.0,
+          "EVIDENCE_STRENGTH": 5.4,
+          "FINAL_SCORE": 2.508,
+          "FRONTIERNESS": 4.254,
+          "HEADLINE": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+          "HEAT": 4,
+          "HYPE_PENALTY": 0.3,
+          "IMPORTANCE": 4,
+          "KEEP_IN_DAILY_HOTSPOTS": false,
+          "KEY_TAKEAWAYS": [],
+          "LLM_STATUS": "candidate",
+          "OCCURRENCE_SCORE": 4.7,
+          "PRIMARY_CATEGORY": "Industry Update",
+          "QUALITY": 2,
+          "SECONDARY_CATEGORIES": [],
+          "SHORT_COMMENT": "The Verge reports that neoclouds, which buy Nvidia chips and rent compute to AI developers, are poised for a tumultuous 2027. The article says the industry was built with substantial support and that Nvidia might now leave these companies hanging.",
+          "SUBSTANCE_PENALTY": 0.0,
+          "TECHNICAL_DEPTH": 3.254,
+          "TOPIC_ID": "67f86429d79f",
+          "WATCHLIST": false,
+          "WHY_IT_MATTERS": "This industry move surfaced across 2 independent source(s).",
+          "cluster_id": "67f86429d79f",
+          "event_type": "industry_move",
+          "items": [
+            {
+              "authors": [],
+              "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+              "metadata": {
+                "feed_id": "theverge_ai",
+                "feed_source": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+                "signal_tier": "trusted_analysis",
+                "source_quality": 1.3
+              },
+              "provenance": "",
+              "published_at": "2026-12-30T08:00:00-05:00",
+              "source_id": "analysis_theverge_ai",
+              "source_name": "The Verge AI",
+              "source_role": "editorial_depth",
+              "source_type": "blog_analysis",
+              "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among [&#8230;]",
+              "tags": [
+                "analysis",
+                "deep-read"
+              ],
+              "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+              "verified_first_date": "2026-12-30T08:00:00-05:00"
+            },
+            {
+              "authors": [],
+              "canonical_url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments",
+              "metadata": {
+                "feed_id": "techcrunch_ai",
+                "feed_source": "https://techcrunch.com/category/artificial-intelligence/feed/",
+                "signal_tier": "trusted_analysis",
+                "source_quality": 1.3
+              },
+              "provenance": "",
+              "published_at": "Tue, 29 Dec 2026 16:05:00 +0000",
+              "source_id": "analysis_techcrunch_ai",
+              "source_name": "TechCrunch AI",
+              "source_role": "editorial_depth",
+              "source_type": "blog_analysis",
+              "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+              "tags": [
+                "analysis",
+                "deep-read"
+              ],
+              "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+              "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments",
+              "verified_first_date": "Tue, 29 Dec 2026 16:05:00 +0000"
+            }
+          ],
+          "published_at": "Tue, 29 Dec 2026 16:05:00 +0000",
+          "source_ids": [
+            "analysis_techcrunch_ai",
+            "analysis_theverge_ai"
+          ],
+          "source_names": [
+            "TechCrunch AI",
+            "The Verge AI"
+          ],
+          "source_roles": [
+            "editorial_depth"
+          ],
+          "source_types": [
+            "blog_analysis"
+          ],
+          "summary": "The Verge reports that neoclouds, which buy Nvidia chips and rent compute to AI developers, are poised for a tumultuous 2027. The article says the industry was built with substantial support and that Nvidia might now leave these companies hanging.",
+          "tags": [
+            "analysis",
+            "deep-read"
+          ],
+          "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging"
+        },
+        {
+          "ACTIONABILITY": 2.0,
+          "ARTIFACT_BOOST": 0.0,
+          "CONFIDENCE": 3.109,
+          "CROSS_SOURCE_RESONANCE": 1.5,
+          "DISPLAY_PRIORITY": 2.927,
+          "ENGINEERING_PENALTY": 0.0,
+          "EVIDENCE_STRENGTH": 4.1,
+          "FINAL_SCORE": 2.163,
+          "FRONTIERNESS": 4.082,
+          "HEADLINE": "How to get the AI pop-ups in your Google Docs to go away",
+          "HEAT": 3,
+          "HYPE_PENALTY": 0.3,
+          "IMPORTANCE": 3,
+          "KEEP_IN_DAILY_HOTSPOTS": false,
+          "KEY_TAKEAWAYS": [],
+          "LLM_STATUS": "candidate",
+          "OCCURRENCE_SCORE": 2.95,
+          "PRIMARY_CATEGORY": "Industry Update",
+          "QUALITY": 2,
+          "SECONDARY_CATEGORIES": [],
+          "SHORT_COMMENT": "TechCrunch published a guide to removing the \"write with Gemini\" pop-ups in Google Docs. The article explains what users need to do to make the prompts go away.",
+          "SUBSTANCE_PENALTY": 0.0,
+          "TECHNICAL_DEPTH": 3.082,
+          "TOPIC_ID": "7fb132a40352",
+          "WATCHLIST": false,
+          "WHY_IT_MATTERS": "This tutorial surfaced across 1 independent source(s).",
+          "cluster_id": "7fb132a40352",
+          "event_type": "tutorial",
+          "items": [
+            {
+              "authors": [],
+              "canonical_url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs",
+              "metadata": {
+                "feed_id": "techcrunch_ai",
+                "feed_source": "https://techcrunch.com/category/artificial-intelligence/feed/",
+                "signal_tier": "trusted_analysis",
+                "source_quality": 1.3
+              },
+              "provenance": "",
+              "published_at": "Wed, 30 Dec 2026 15:27:00 +0000",
+              "source_id": "analysis_techcrunch_ai",
+              "source_name": "TechCrunch AI",
+              "source_role": "editorial_depth",
+              "source_type": "blog_analysis",
+              "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+              "tags": [
+                "analysis",
+                "deep-read"
+              ],
+              "title": "How to get the AI pop-ups in your Google Docs to go away",
+              "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs",
+              "verified_first_date": "Wed, 30 Dec 2026 15:27:00 +0000"
+            }
+          ],
+          "published_at": "Wed, 30 Dec 2026 15:27:00 +0000",
+          "source_ids": [
+            "analysis_techcrunch_ai"
+          ],
+          "source_names": [
+            "TechCrunch AI"
+          ],
+          "source_roles": [
+            "editorial_depth"
+          ],
+          "source_types": [
+            "blog_analysis"
+          ],
+          "summary": "TechCrunch published a guide to removing the \"write with Gemini\" pop-ups in Google Docs. The article explains what users need to do to make the prompts go away.",
+          "tags": [
+            "analysis",
+            "deep-read"
+          ],
+          "title": "How to get the AI pop-ups in your Google Docs to go away"
+        },
+        {
+          "ACTIONABILITY": 2.0,
+          "ARTIFACT_BOOST": 0.0,
+          "CONFIDENCE": 3.108,
+          "CROSS_SOURCE_RESONANCE": 1.5,
+          "DISPLAY_PRIORITY": 2.926,
+          "ENGINEERING_PENALTY": 0.0,
+          "EVIDENCE_STRENGTH": 4.1,
+          "FINAL_SCORE": 2.161,
+          "FRONTIERNESS": 4.08,
+          "HEADLINE": "Shrooms.md – recreational drugs for your agent",
+          "HEAT": 3,
+          "HYPE_PENALTY": 0.3,
+          "IMPORTANCE": 2,
+          "KEEP_IN_DAILY_HOTSPOTS": false,
+          "KEY_TAKEAWAYS": [],
+          "LLM_STATUS": "candidate",
+          "OCCURRENCE_SCORE": 2.95,
+          "PRIMARY_CATEGORY": "Industry Update",
+          "QUALITY": 2,
+          "SECONDARY_CATEGORIES": [],
+          "SHORT_COMMENT": "A Hacker News post presents Shrooms.md, billed as 'recreational drugs for your agent'. The listing gives no further detail on what it does.",
+          "SUBSTANCE_PENALTY": 0.0,
+          "TECHNICAL_DEPTH": 3.08,
+          "TOPIC_ID": "4131ca1f1648",
+          "WATCHLIST": false,
+          "WHY_IT_MATTERS": "This other surfaced across 1 independent source(s).",
+          "cluster_id": "4131ca1f1648",
+          "event_type": "other",
+          "items": [
+            {
+              "authors": [
+                "idempotent_"
+              ],
+              "canonical_url": "https://github.com/xraymemory/shrooms.md",
+              "metadata": {
+                "hn_comments": 191,
+                "hn_id": "51120843",
+                "hn_score": 705,
+                "host": "github.com"
+              },
+              "provenance": "",
+              "published_at": "2026-12-30T16:34:35Z",
+              "source_id": "hn_discussion",
+              "source_name": "Hacker News",
+              "source_role": "hn_discussion",
+              "source_type": "discussion",
+              "summary": "Shrooms.md – recreational drugs for your agent",
+              "tags": [],
+              "title": "Shrooms.md – recreational drugs for your agent",
+              "url": "https://github.com/xraymemory/shrooms.md",
+              "verified_first_date": "2026-12-30T16:34:35Z"
+            }
+          ],
+          "published_at": "2026-12-30T16:34:35Z",
+          "source_ids": [
+            "hn_discussion"
+          ],
+          "source_names": [
+            "Hacker News"
+          ],
+          "source_roles": [
+            "hn_discussion"
+          ],
+          "source_types": [
+            "discussion"
+          ],
+          "summary": "A Hacker News post presents Shrooms.md, billed as 'recreational drugs for your agent'. The listing gives no further detail on what it does.",
+          "tags": [],
+          "title": "Shrooms.md – recreational drugs for your agent"
+        },
+        {
+          "ACTIONABILITY": 2.0,
+          "ARTIFACT_BOOST": 0.0,
+          "CONFIDENCE": 3.015,
+          "CROSS_SOURCE_RESONANCE": 1.5,
+          "DISPLAY_PRIORITY": 2.787,
+          "ENGINEERING_PENALTY": 0.0,
+          "EVIDENCE_STRENGTH": 4.1,
+          "FINAL_SCORE": 1.851,
+          "FRONTIERNESS": 3.925,
+          "HEADLINE": "How LLMs work, an intuitive and visual guide",
+          "HEAT": 3,
+          "HYPE_PENALTY": 0.3,
+          "IMPORTANCE": 3,
+          "KEEP_IN_DAILY_HOTSPOTS": false,
+          "KEY_TAKEAWAYS": [],
+          "LLM_STATUS": "candidate",
+          "OCCURRENCE_SCORE": 2.95,
+          "PRIMARY_CATEGORY": "Industry Update",
+          "QUALITY": 2,
+          "SECONDARY_CATEGORIES": [],
+          "SHORT_COMMENT": "A guide shared on Hacker News explains how large language models work. It takes an intuitive, visual approach.",
+          "SUBSTANCE_PENALTY": 0.0,
+          "TECHNICAL_DEPTH": 2.925,
+          "TOPIC_ID": "8b682b5dda73",
+          "WATCHLIST": false,
+          "WHY_IT_MATTERS": "This tutorial surfaced across 1 independent source(s).",
+          "cluster_id": "8b682b5dda73",
+          "event_type": "tutorial",
+          "items": [
+            {
+              "authors": [
+                "jonathanhuang"
+              ],
+              "canonical_url": "https://www.jonathanlhuang.com/llms",
+              "metadata": {
+                "hn_comments": 244,
+                "hn_id": "51120884",
+                "hn_score": 1136,
+                "host": "www.jonathanlhuang.com"
+              },
+              "provenance": "",
+              "published_at": "2026-12-30T16:38:29Z",
+              "source_id": "hn_discussion",
+              "source_name": "Hacker News",
+              "source_role": "hn_discussion",
+              "source_type": "discussion",
+              "summary": "How LLMs work, an intuitive and visual guide",
+              "tags": [],
+              "title": "How LLMs work, an intuitive and visual guide",
+              "url": "https://www.jonathanlhuang.com/llms",
+              "verified_first_date": "2026-12-30T16:38:29Z"
+            }
+          ],
+          "published_at": "2026-12-30T16:38:29Z",
+          "source_ids": [
+            "hn_discussion"
+          ],
+          "source_names": [
+            "Hacker News"
+          ],
+          "source_roles": [
+            "hn_discussion"
+          ],
+          "source_types": [
+            "discussion"
+          ],
+          "summary": "A guide shared on Hacker News explains how large language models work. It takes an intuitive, visual approach.",
+          "tags": [],
+          "title": "How LLMs work, an intuitive and visual guide"
+        }
+      ]
+    }
+  ],
+  "paper_spotlight": [
+    {
+      "kind": "new_frontier",
+      "label": "New Frontier Papers",
+      "description": "Papers that appear to open a genuinely new direction, paradigm, or field.",
+      "items": [
+        {
+          "title": "Scaling Predictive Coding to Large Language Models",
+          "summary": "Takes predictive coding from two-layer toy transformers to language-model pretraining, an early but distinct alternative way to train.",
+          "url": "https://arxiv.org/abs/2612.49276",
+          "canonical_url": "https://arxiv.org/abs/2612.49276",
+          "source_id": "local_hotspot_papers",
+          "source_name": "Daily Hotspot Papers",
+          "source_role": "paper_trending",
+          "arxiv_id": "2612.49276",
+          "authors": [
+            "Matteo Forasassi",
+            "Chang Qi",
+            "Tommaso Salvatori"
+          ],
+          "primary_topic_id": "architecture_training",
+          "primary_topic_label": "Architecture and Training Dynamics",
+          "spotlight_primary_kind": "new_frontier",
+          "spotlight_primary_label": "New Frontier Papers",
+          "spotlight_comment": "Takes predictive coding from two-layer toy transformers to language-model pretraining, an early but distinct alternative way to train.",
+          "daily_score": 16,
+          "relevance": 8,
+          "novelty": 8,
+          "s2_influential_citations": 0,
+          "s2_citations": 0
+        }
+      ]
+    },
+    {
+      "kind": "daily_hot",
+      "label": "Daily Hot Papers",
+      "description": "Papers that feel broadly important to the day and belong in the hotspot paper feed.",
+      "items": [
+        {
+          "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+          "summary": "Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we evaluate. We introduce WoRV-0, a compact 9B VLM trained in simulation to remember, reason and act. It remembers evidence that is no longer visible, infers rules from the outcomes of its actions and controls the robot through Adaptive Keypose, a text-based action representation that specifies how to move and when to request fe...",
+          "url": "https://huggingface.co/papers/2612.47164",
+          "canonical_url": "https://arxiv.org/abs/2612.47164",
+          "source_id": "hf_papers",
+          "source_name": "Hugging Face Trending Papers",
+          "source_role": "paper_trending",
+          "arxiv_id": "2612.47164",
+          "authors": [
+            "Suhwan Choi",
+            "Jaeyoon Jung",
+            "Seonghu Jeon",
+            "Woojin Cheong",
+            "MinSeo Kim",
+            "Tongmin Kim",
+            "Jin Hyeon Kim",
+            "Junsu Kim",
+            "Kyochul Jang",
+            "Junhyeok Choi",
+            "Hyunkoo Lee",
+            "Seungryong Kim",
+            "Youngjae Yu",
+            "Sunghwan Hong",
+            "Yunsung Lee"
+          ],
+          "primary_topic_id": "",
+          "primary_topic_label": "",
+          "spotlight_primary_kind": "daily_hot",
+          "spotlight_primary_label": "Daily Hot Papers",
+          "spotlight_comment": "Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we evaluate. We introduce WoRV...",
+          "daily_score": 109,
+          "relevance": 0,
+          "novelty": 0,
+          "s2_influential_citations": 0,
+          "s2_citations": 0
+        },
+        {
+          "title": "Omni Agents' Last Exam",
+          "summary": "While multimodal foundation models and autonomous agents advance rapidly in joint audio-visual perception and tool execution, their ability to independently complete real-world professional audio-visual workflows remains largely unexplored. Existing benchmarks focus mainly on audio-visual question answering, software tasks without joint audio-visual necessity, or isolated media edits, failing to capture the interdependent decisions and production standards required in practice. To bridge this gap, we introduce Omni Agents' Last Exam (OmniALE), a benchmark of 88 long-horizon professional aud...",
+          "url": "https://huggingface.co/papers/2612.48994",
+          "canonical_url": "https://arxiv.org/abs/2612.48994",
+          "source_id": "hf_papers",
+          "source_name": "Hugging Face Trending Papers",
+          "source_role": "paper_trending",
+          "arxiv_id": "2612.48994",
+          "authors": [
+            "Jiahao Wang",
+            "Yize Zhang",
+            "Yukai Huang",
+            "Tong Wu",
+            "Qize Yang",
+            "Jiafu Tang",
+            "Zhongmou Ji",
+            "Jiaming Wang",
+            "An Ping",
+            "Junxian Zhang",
+            "Yinlong Zhou",
+            "Siyi Xie",
+            "Bofan Hua",
+            "Yiyan Ji",
+            "Jiangtao Wu",
+            "Yuxuan Wang",
+            "Jin Xu",
+            "Dayiheng Liu",
+            "Jiaheng Liu"
+          ],
+          "primary_topic_id": "",
+          "primary_topic_label": "",
+          "spotlight_primary_kind": "daily_hot",
+          "spotlight_primary_label": "Daily Hot Papers",
+          "spotlight_comment": "While multimodal foundation models and autonomous agents advance rapidly in joint audio-visual perception and tool execution, their ability to independently complete real-world professional audio-visual workflows remains largely unexplored. Existing benchmarks focus mainly on audio-visual questio...",
+          "daily_score": 94,
+          "relevance": 0,
+          "novelty": 0,
+          "s2_influential_citations": 0,
+          "s2_citations": 0
+        },
+        {
+          "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+          "summary": "Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of under-following and over-following. The generated video may deviate from the interaction timing specified in code while faithfully reproducing the proxy video's crude appearance. This makes it difficult to handcraft a general strategy for deciding what code should explicitly control, to what extent, and how to convey these constraints to the video model. Thus, we propose Reelvolve, a framework fo...",
+          "url": "https://huggingface.co/papers/2612.45391",
+          "canonical_url": "https://arxiv.org/abs/2612.45391",
+          "source_id": "hf_papers",
+          "source_name": "Hugging Face Trending Papers",
+          "source_role": "paper_trending",
+          "arxiv_id": "2612.45391",
+          "authors": [
+            "Merrick Lei",
+            "Yujia Zhang",
+            "Longbin Ji",
+            "Kaifei Wang",
+            "Xiaodi Li",
+            "Le Wang",
+            "Quande Liu",
+            "Xi Chen"
+          ],
+          "primary_topic_id": "",
+          "primary_topic_label": "",
+          "spotlight_primary_kind": "daily_hot",
+          "spotlight_primary_label": "Daily Hot Papers",
+          "spotlight_comment": "Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of under-following and over-following. The generated video may deviate from the interaction timing spe...",
+          "daily_score": 76,
+          "relevance": 0,
+          "novelty": 0,
+          "s2_influential_citations": 0,
+          "s2_citations": 0
+        },
+        {
+          "title": "Learning the dynamics of clinical trajectories during hospitalization",
+          "summary": "Modern healthcare generates vast amounts of heterogeneous clinical data, yet integrating these data into unified patient representations that generalize across clinical tasks remains a fundamental challenge. During hospitalization, this challenge is compounded by the high temporal density and irregular timing of diverse clinical observations and therapeutic interventions. Here we present LYNIC, a medical world model that learns the dynamics of inpatient clinical trajectories. We assembled a corpus of 506.4 million clinical events, and pretrained LYNIC on 2.09 million stays from 1.49 million...",
+          "url": "https://huggingface.co/papers/2612.47620",
+          "canonical_url": "https://arxiv.org/abs/2612.47620",
+          "source_id": "hf_papers",
+          "source_name": "Hugging Face Trending Papers",
+          "source_role": "paper_trending",
+          "arxiv_id": "2612.47620",
+          "authors": [
+            "The LYNIC Project Team"
+          ],
+          "primary_topic_id": "",
+          "primary_topic_label": "",
+          "spotlight_primary_kind": "daily_hot",
+          "spotlight_primary_label": "Daily Hot Papers",
+          "spotlight_comment": "Modern healthcare generates vast amounts of heterogeneous clinical data, yet integrating these data into unified patient representations that generalize across clinical tasks remains a fundamental challenge. During hospitalization, this challenge is compounded by the high temporal density and irr...",
+          "daily_score": 66,
+          "relevance": 0,
+          "novelty": 0,
+          "s2_influential_citations": 0,
+          "s2_citations": 0
+        },
+        {
+          "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+          "summary": "Computer-use agents rely on vision-language models to map screenshots to actions. Generating a reasoning trace before every click delays execution. We introduce SkyCUA, a dual-speed framework that learns direct action prediction while preserving explicit reasoning on a shared frozen backbone. First, learned thinking slots and structured heads let a fast policy predict clicks in one forward pass. Second, we distill a slow teacher's pre-action hidden state into the fast action slot so the fast policy can act without generating a rationale. Third, fast-slow collaboration routes difficult steps...",
+          "url": "https://huggingface.co/papers/2612.48821",
+          "canonical_url": "https://arxiv.org/abs/2612.48821",
+          "source_id": "hf_papers",
+          "source_name": "Hugging Face Trending Papers",
+          "source_role": "paper_trending",
+          "arxiv_id": "2612.48821",
+          "authors": [
+            "Yuhan Guo",
+            "Pengfei Wang",
+            "Qiankun Shi",
+            "Feng Ji",
+            "Wang Qi",
+            "Yidong He",
+            "Sicong Xie",
+            "Guannan Zhang",
+            "Xin Jin",
+            "Wenjun Zeng"
+          ],
+          "primary_topic_id": "",
+          "primary_topic_label": "",
+          "spotlight_primary_kind": "daily_hot",
+          "spotlight_primary_label": "Daily Hot Papers",
+          "spotlight_comment": "Computer-use agents rely on vision-language models to map screenshots to actions. Generating a reasoning trace before every click delays execution. We introduce SkyCUA, a dual-speed framework that learns direct action prediction while preserving explicit reasoning on a shared frozen backbone. Fir...",
+          "daily_score": 50,
+          "relevance": 0,
+          "novelty": 0,
+          "s2_influential_citations": 0,
+          "s2_citations": 0
+        },
+        {
+          "title": "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use",
+          "summary": "We present Youtu-VL-GUI, an open GUI-only computer-use agent that uses a compact model and controls macOS, Windows, and Ubuntu through screenshots, a mouse, and a keyboard alone. Large language models are increasingly asked not only to answer questions but to operate computers, and existing efforts follow two routes: CLI-oriented agents act through shells, scripts, and command-line tools, whereas GUI-oriented agents perceive the screen and act with a mouse and keyboard. We pursue the GUI route because it requires nothing beyond the interface software already offers to humans, while placing...",
+          "url": "https://huggingface.co/papers/2612.48633",
+          "canonical_url": "https://arxiv.org/abs/2612.48633",
+          "source_id": "hf_papers",
+          "source_name": "Hugging Face Trending Papers",
+          "source_role": "paper_trending",
+          "arxiv_id": "2612.48633",
+          "authors": [
+            "Zhixiang Wei",
+            "Yongxiang Hua",
+            "Yunhang Shen",
+            "Zhangquan Chen",
+            "Mingkong Tang",
+            "Haodong Lin",
+            "Zewen Ding",
+            "Zhouyang Jiang",
+            "Kai Wang",
+            "Deqiang Jiang",
+            "Yinsong Liu",
+            "Xin Li",
+            "Haoyu Cao",
+            "Zhengye Zhang",
+            "Shizhuo Hou",
+            "Cankun Guo",
+            "Jinliang Zeng",
+            "Hongze Shen",
+            "Xinghua Jiang",
+            "Shuangyin Liu",
+            "Kun Yin",
+            "Ke Li",
+            "Di Yin",
+            "Qianyu Li",
+            "Zhongpeng Cai",
+            "Bing Liu",
+            "Yunfei Wu",
+            "Xiaotian Li",
+            "Yanqiu Qu",
+            "Peng Li",
+            "Yi Zhang",
+            "Zhaoxu Zhong",
+            "Shunxing Zhong",
+            "Kaijing Chen",
+            "Huijun Cheng"
+          ],
+          "primary_topic_id": "",
+          "primary_topic_label": "",
+          "spotlight_primary_kind": "daily_hot",
+          "spotlight_primary_label": "Daily Hot Papers",
+          "spotlight_comment": "We present Youtu-VL-GUI, an open GUI-only computer-use agent that uses a compact model and controls macOS, Windows, and Ubuntu through screenshots, a mouse, and a keyboard alone. Large language models are increasingly asked not only to answer questions but to operate computers, and existing effor...",
+          "daily_score": 46,
+          "relevance": 0,
+          "novelty": 0,
+          "s2_influential_citations": 0,
+          "s2_citations": 0
+        }
+      ]
+    }
+  ],
+  "x_buzz": [
+    {
+      "title": "清华三兄弟：Skydive还需要更本质的创新",
+      "summary": "时空稀疏视觉大模型XeeAGI，面世了",
+      "url": "https://www.qbitai.com/2026/12/520348.html",
+      "source_id": "analysis_qbitai",
+      "source_name": "量子位 (QbitAI)",
+      "source_role": "editorial_depth",
+      "linked_topic": "清华三兄弟：Skydive还需要更本质的创新"
+    },
+    {
+      "title": "Introducing Grok 5",
+      "summary": "Product Dec 31, 2026",
+      "url": "https://x.ai/news/grok-5",
+      "source_id": "xai_blog",
+      "source_name": "xAI Blog",
+      "source_role": "official_news",
+      "linked_topic": "Introducing Grok 5"
+    },
+    {
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards. Humans are so [&#8230;]",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "source_id": "analysis_theverge_ai",
+      "source_name": "The Verge AI",
+      "source_role": "editorial_depth",
+      "linked_topic": ""
+    },
+    {
+      "title": "Datasette video advent calendar retrospective",
+      "summary": "<p>From December 1st to 25th I published <a href=\"https://datasette.io/advent#2026\">a short daily video</a> illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project.</p> <p><img alt=\"A grid of 25 video thumbnails - day one is Large CSV imports in Datasette, then Datasette Charts, all the way through to day 25 which is How I build and release Datasette plugins\" src=\"https://static.simonwillison.net/static/2026/datasette-advent-grid.webp\" /></p> <ul> <li><a href=\"https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/#project-goals\">Project goals</a></li> <li><a href=\"https://simonwillison.net/2026/D...",
+      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective",
+      "source_id": "analysis_simon_willison",
+      "source_name": "Simon Willison's Blog",
+      "source_role": "editorial_depth",
+      "linked_topic": ""
+    },
+    {
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, [&#8230;]",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "source_id": "analysis_theverge_ai",
+      "source_name": "The Verge AI",
+      "source_role": "editorial_depth",
+      "linked_topic": ""
+    }
+  ],
+  "watchlist": [],
+  "resurgence": []
+}

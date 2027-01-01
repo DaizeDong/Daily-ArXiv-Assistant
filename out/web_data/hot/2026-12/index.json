@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "month": "2026-12",
+  "year": "2026",
+  "paper_routes": {
+    "home": "../../",
+    "month": "../../archive/2026-12/",
+    "year": "../../archive/2026/"
+  },
+  "totals": {
+    "days": 1,
+    "featured_topics": 3,
+    "source_items": 42,
+    "topic_summary": 2
+  },
+  "source_section_totals": {
+    "official": 10,
+    "market-signals": 1,
+    "analysis": 8,
+    "papers": 12,
+    "github": 6,
+    "industry": 5
+  },
+  "days": [
+    {
+      "date": "2026-12-31",
+      "summary": "• [Product Release] Introducing Grok 5 — This product release surfaced across 1 independent source(s).\n• [Product Release] 清华三兄弟：Skydive还需要更本质的创新 — This product release surfaced across 1 independent source(s).\n• [Research] Learning When to Forget at Long Contexts — This research paper surfaced across 1 independent source(s).",
+      "featured_topics": 3,
+      "source_items": 42,
+      "topic_summary": 2,
+      "source_section_counts": {
+        "official": 10,
+        "market-signals": 1,
+        "analysis": 8,
+        "papers": 12,
+        "github": 6,
+        "industry": 5
+      },
+      "route": "/hot/2026-12-31/"
+    }
+  ]
+}

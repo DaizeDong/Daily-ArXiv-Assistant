@@ -8,20 +8,468 @@
     "year": "../../archive/2026/"
   },
   "totals": {
-    "days": 1,
-    "featured_topics": 5,
-    "source_items": 46,
-    "topic_summary": 6
+    "days": 29,
+    "featured_topics": 145,
+    "source_items": 1068,
+    "topic_summary": 86
   },
   "source_section_totals": {
-    "official": 10,
-    "market-signals": 4,
-    "analysis": 8,
-    "papers": 12,
-    "github": 6,
-    "industry": 6
+    "official": 206,
+    "market-signals": 40,
+    "analysis": 215,
+    "papers": 274,
+    "github": 172,
+    "industry": 161
   },
   "days": [
+    {
+      "date": "2026-04-01",
+      "summary": "• [Product Release] Build a FinOps agent using Amazon Bedrock AgentCore — This product release surfaced across 1 independent source(s).\n• [Product Release] Scaling multilingual diplomacy during the Polish presidency of the Council of the EU — This product release surfaced across 1 independent source(s).\n• [Product Release] Safeguarding cryptocurrency by disclosing quantum vulnerabilities responsibly — This product release surfaced across 1 independent source(s).\n• [Product Release] Can your governance keep pace with your AI ambitions? AI risk intelligence in the agentic era — This product release surfaced across 1 independent source(s).\n• [Product Release] Build with Veo 3.1 Lite, our most cost-effective video generation model — This product release surfaced across 1 independent source(s).",
+      "featured_topics": 5,
+      "source_items": 38,
+      "topic_summary": 1,
+      "source_section_counts": {
+        "official": 10,
+        "market-signals": 1,
+        "analysis": 4,
+        "papers": 12,
+        "github": 5,
+        "industry": 6
+      },
+      "route": "/hot/2026-04-01/"
+    },
+    {
+      "date": "2026-04-02",
+      "summary": "• [Product Release] Run Gemma 4 on Intel® Arc™ GPUs Out-Of-the-Box — This product release surfaced across 1 independent source(s).\n• [Product Release] Ensemble Brings Agentic AI to RCM Platform with Cohere — This product release surfaced across 1 independent source(s).\n• [Product Release] Deepgram speech-to-text and voice models now available natively on Together AI — This product release surfaced across 1 independent source(s).\n• [Product Release] The latest AI news we announced in March 2026 — This product release surfaced across 1 independent source(s).\n• [Product Release] We’re creating a new satellite imagery map to help protect Brazil’s forests. — This product release surfaced across 1 independent source(s).",
+      "featured_topics": 5,
+      "source_items": 32,
+      "topic_summary": 4,
+      "source_section_counts": {
+        "official": 7,
+        "market-signals": 0,
+        "analysis": 1,
+        "papers": 12,
+        "github": 6,
+        "industry": 6
+      },
+      "route": "/hot/2026-04-02/"
+    },
+    {
+      "date": "2026-04-03",
+      "summary": "• [Product Release] YC-Bench: Can Your AI Agent Run a Startup Without Going Bankrupt? — This product release surfaced across 1 independent source(s).\n• [Product Release] AI for Systems: Using LLMs to Optimize Database Query Execution — This product release surfaced across 1 independent source(s).\n• [Product Release] Wan 2.7 now available on Together AI — This product release surfaced across 1 independent source(s).\n• [Product Release] Evaluating alignment of behavioral dispositions in LLMs — This product release surfaced across 1 independent source(s).\n• [Product Release] Scaling seismic foundation models on AWS: Distributed training with Amazon SageMaker HyperPod and expanding context windows — This product release surfaced across 1 independent source(s).",
+      "featured_topics": 5,
+      "source_items": 34,
+      "topic_summary": 1,
+      "source_section_counts": {
+        "official": 10,
+        "market-signals": 0,
+        "analysis": 3,
+        "papers": 10,
+        "github": 5,
+        "industry": 6
+      },
+      "route": "/hot/2026-04-03/"
+    },
+    {
+      "date": "2026-04-04",
+      "summary": "• [Product Release] openedclaude/claude-reviews-claude — This product release surfaced across 1 independent source(s).\n• [Tooling] Windy3f3f3f3f/how-claude-code-works — This tooling surfaced across 1 independent source(s).\n• [Market Signal] OpenAI takes on another \"side quest,\" buys tech-focused talk show TBPN — This acquisition surfaced across 1 independent source(s).\n• [Tooling] OpenClaw gives users yet another reason to be freaked out about security — This tooling surfaced across 1 independent source(s).\n• [Industry Update] Working to advance the nuclear renaissance — This other surfaced across 1 independent source(s).",
+      "featured_topics": 5,
+      "source_items": 16,
+      "topic_summary": 0,
+      "source_section_counts": {
+        "official": 0,
+        "market-signals": 0,
+        "analysis": 7,
+        "papers": 0,
+        "github": 6,
+        "industry": 3
+      },
+      "route": "/hot/2026-04-04/"
+    },
+    {
+      "date": "2026-04-05",
+      "summary": "ByteDance Seed officially launched Seed 2.0 and also exposed a Dola-Seed-2.0-Preview build on Arena, marking the clearest product artifact in the current set. Anthropic changed Claude Code economics by requiring extra payment for third-party harness usage such as OpenClaw starting April 4, while AgentScope 1.0 and VibeVoice surfaced as notable new research artifacts but without the benchmark evidence needed to rank them as clear breakthroughs.",
+      "featured_topics": 5,
+      "source_items": 35,
+      "topic_summary": 2,
+      "source_section_counts": {
+        "official": 2,
+        "market-signals": 2,
+        "analysis": 8,
+        "papers": 12,
+        "github": 6,
+        "industry": 5
+      },
+      "route": "/hot/2026-04-05/"
+    },
+    {
+      "date": "2026-04-06",
+      "summary": "ByteDance officially launched Seed 2.0 and separately exposed Dola-Seed-2.0-Preview on Arena, marking a concrete new foundation-model release from one of China’s largest AI investors. Google also shipped AI Edge Gallery, an official mobile app for running Gemma 4 and Gemma 3-family models on-device, while AgentScope 1.0 emerged as a notable agent framework release aimed at large-scale multi-agent simulation and production agentic applications.",
+      "featured_topics": 5,
+      "source_items": 37,
+      "topic_summary": 1,
+      "source_section_counts": {
+        "official": 2,
+        "market-signals": 3,
+        "analysis": 8,
+        "papers": 12,
+        "github": 6,
+        "industry": 6
+      },
+      "route": "/hot/2026-04-06/"
+    },
+    {
+      "date": "2026-04-07",
+      "summary": "Anthropic unveiled Project Glasswing, a cybersecurity-focused model developed with Nvidia, Google, AWS, Apple, and Microsoft that reportedly found security flaws across every major operating system and web browser. Google also shipped AI Edge Gallery, an offline app running Gemma models on-device for dictation and other tasks, while ByteDance officially launched Seed 2.0 and previewed Dola-Seed-2.0-Preview. On the infrastructure side, Intel joined Elon Musk’s Terafab AI chip factory effort in Texas, signaling continued vertical integration around AI compute supply.",
+      "featured_topics": 5,
+      "source_items": 43,
+      "topic_summary": 5,
+      "source_section_counts": {
+        "official": 10,
+        "market-signals": 1,
+        "analysis": 8,
+        "papers": 12,
+        "github": 6,
+        "industry": 6
+      },
+      "route": "/hot/2026-04-07/"
+    },
+    {
+      "date": "2026-04-09",
+      "summary": "ByteDance Seed officially launched Seed 2.0 and previewed Dola-Seed-2.0-Preview alongside a new Full-Duplex Speech LLM, signaling a broader push into multimodal and real-time voice AI. Meta also introduced Muse Spark, the first model from Meta Superintelligence Labs, now powering Meta AI with multimodal reasoning and tool use. Google Research added two academic-workflow agents for figure generation and peer review, while OpenAI published a Child Safety Blueprint that could shape enterprise and regulatory expectations for AI safeguards.",
+      "featured_topics": 5,
+      "source_items": 43,
+      "topic_summary": 3,
+      "source_section_counts": {
+        "official": 10,
+        "market-signals": 1,
+        "analysis": 8,
+        "papers": 12,
+        "github": 6,
+        "industry": 6
+      },
+      "route": "/hot/2026-04-09/"
+    },
+    {
+      "date": "2026-04-10",
+      "summary": "OpenAI introduced a new $100/month ChatGPT Pro tier, creating a mid-market price point between Plus at $20 and the existing $200 plan while offering 5x more Codex usage for heavier coding workflows. ByteDance Seed simultaneously surfaced multiple model artifacts — Dola-Seed-2.0-Preview and Seed Full-Duplex Speech LLM — signaling continued competition in multimodal and speech-native systems. On the research side, the DMax paper proposed a new decoding method for diffusion language models aimed at much higher parallelism without the usual quality collapse, a potentially important efficiency lever if results hold up.",
+      "featured_topics": 5,
+      "source_items": 42,
+      "topic_summary": 6,
+      "source_section_counts": {
+        "official": 10,
+        "market-signals": 0,
+        "analysis": 8,
+        "papers": 12,
+        "github": 6,
+        "industry": 6
+      },
+      "route": "/hot/2026-04-10/"
+    },
+    {
+      "date": "2026-04-11",
+      "summary": "Runway expanded from model provider to platform builder with three named launches: Runway Builders, Runway Characters, and Runway Fund, signaling a broader push into creator tooling and ecosystem development. ByteDance Seed also shipped two concrete model artifacts — Dola-Seed-2.0-Preview and Seed Full-Duplex Speech LLM — adding both preview reasoning capacity and real-time speech interaction. Zhipu, now listed in Hong Kong as 02513.HK, published its first earnings report and said it will release full-year 2025 results on March 31, 2026, giving investors a new public-market data point on a major Chinese AI company.",
+      "featured_topics": 5,
+      "source_items": 30,
+      "topic_summary": 0,
+      "source_section_counts": {
+        "official": 10,
+        "market-signals": 0,
+        "analysis": 8,
+        "papers": 0,
+        "github": 6,
+        "industry": 6
+      },
+      "route": "/hot/2026-04-11/"
+    },
+    {
+      "date": "2026-04-12",
+      "summary": "ByteDance Seed surfaced the clearest concrete artifact set, releasing Dola-Seed-2.0-Preview on Arena and introducing Seed Full-Duplex Speech LLM for more natural, interruption-robust voice interaction. Anthropic also appeared to unveil a new Claude Mythos model, while a separate Lyptus Research paper on offensive cyber task horizons points to growing investor and policy focus on measuring where frontier models can automate higher-risk security work.",
+      "featured_topics": 5,
+      "source_items": 21,
+      "topic_summary": 1,
+      "source_section_counts": {
+        "official": 1,
+        "market-signals": 0,
+        "analysis": 8,
+        "papers": 0,
+        "github": 6,
+        "industry": 6
+      },
+      "route": "/hot/2026-04-12/"
+    },
+    {
+      "date": "2026-04-13",
+      "summary": "ByteDance Seed surfaced the clearest product artifact of the day with Dola-Seed-2.0-Preview on Arena and a new Seed Full-Duplex Speech LLM aimed at real-time conversational interaction. On the research side, LMGenDrive proposed an end-to-end driving stack that combines multimodal understanding with generative world modeling for long-tail autonomy, while the paper \"Large Language Models Generate Harmful Content Using a Distinct, Unified Mechanism\" argues harmful generation may arise from a single internal mechanism with implications for alignment and jailbreak defense.",
+      "featured_topics": 5,
+      "source_items": 33,
+      "topic_summary": 2,
+      "source_section_counts": {
+        "official": 2,
+        "market-signals": 0,
+        "analysis": 8,
+        "papers": 12,
+        "github": 6,
+        "industry": 5
+      },
+      "route": "/hot/2026-04-13/"
+    },
+    {
+      "date": "2026-04-14",
+      "summary": "ByteDance Seed surfaced the clearest product artifact with Dola-Seed-2.0-Preview released on Arena alongside its new Seed Full-Duplex Speech LLM, signaling continued investment in multimodal and real-time voice systems. On the research side, \"Introspective Diffusion Language Models\" targets a core quality gap versus autoregressive models by introducing an introspective acceptance rate objective, while \"ReSpinQuant\" proposes more efficient layer-wise LLM quantization for lower-cost deployment. Anthropic’s reported Claude Mythos model is notable but remains weakly sourced and light on official technical detail.",
+      "featured_topics": 5,
+      "source_items": 40,
+      "topic_summary": 2,
+      "source_section_counts": {
+        "official": 6,
+        "market-signals": 2,
+        "analysis": 8,
+        "papers": 12,
+        "github": 6,
+        "industry": 6
+      },
+      "route": "/hot/2026-04-14/"
+    },
+    {
+      "date": "2026-04-15",
+      "summary": "Google shipped Chrome Skills, a new Gemini-powered browser feature that turns reusable prompts into one-click workflows across selected tabs, extending AI automation directly inside Chrome. ByteDance Seed introduced Seed Full-Duplex Speech LLM for more natural real-time voice interaction, while AWS made the Spring AI SDK for Amazon Bedrock AgentCore generally available to speed enterprise agent deployment. On the research side, the paper \"Rethinking On-Policy Distillation of Large Language Models\" offers a potentially important recipe for improving post-training efficiency, though it remains early-stage academic work.",
+      "featured_topics": 5,
+      "source_items": 44,
+      "topic_summary": 4,
+      "source_section_counts": {
+        "official": 10,
+        "market-signals": 2,
+        "analysis": 8,
+        "papers": 12,
+        "github": 6,
+        "industry": 6
+      },
+      "route": "/hot/2026-04-15/"
+    },
+    {
+      "date": "2026-04-16",
+      "summary": "Google shipped Gemini 3.1 Flash TTS, a new speech model with granular audio tags for fine-grained control over expressive voice generation, extending Gemini’s multimodal product stack into higher-quality audio output. ByteDance Seed unveiled Seed Full-Duplex Speech LLM for real-time, interruption-tolerant voice interaction, while Zhipu AI and Intel expanded their partnership to put on-device Qingyan and CodeGeeX on AI PCs—signaling continued competition around edge AI assistants and speech interfaces.",
+      "featured_topics": 5,
+      "source_items": 42,
+      "topic_summary": 4,
+      "source_section_counts": {
+        "official": 8,
+        "market-signals": 2,
+        "analysis": 8,
+        "papers": 12,
+        "github": 6,
+        "industry": 6
+      },
+      "route": "/hot/2026-04-16/"
+    },
+    {
+      "date": "2026-04-17",
+      "summary": "Anthropic shipped Claude Opus 4.7, positioning it as its newest flagship model with improved long-running task performance, instruction following, self-verification, and computer-use workflows, alongside a tokenizer update that can increase token counts by roughly 1.0–1.35x depending on content. Google expanded AI Mode into Chrome, a strategic move to embed AI-native web exploration directly into the browser, while OpenAI broadened Codex on macOS and Windows with computer use, browsing, image generation, memory, and plugins. ByteDance Seed also unveiled Seed 2.0 artifacts including Dola-Seed-2.0-Preview and a Full-Duplex Speech LLM, signaling continued competition in multimodal and real-time voice systems.",
+      "featured_topics": 5,
+      "source_items": 43,
+      "topic_summary": 6,
+      "source_section_counts": {
+        "official": 10,
+        "market-signals": 1,
+        "analysis": 8,
+        "papers": 12,
+        "github": 6,
+        "industry": 6
+      },
+      "route": "/hot/2026-04-17/"
+    },
+    {
+      "date": "2026-04-18",
+      "summary": "Anthropic launched Claude Design, a new product for generating designs, prototypes, slides, and one-pagers with Claude, extending the company from chat and coding into visual creation workflows. ByteDance Seed also surfaced multiple concrete model artifacts — Dola-Seed-2.0-Preview and Seed Full-Duplex Speech LLM — while Baidu’s open-weight ERNIE-Image claimed state-of-the-art text-to-image performance with an 8B-parameter DiT, signaling continued competition in multimodal foundation models.",
+      "featured_topics": 5,
+      "source_items": 41,
+      "topic_summary": 4,
+      "source_section_counts": {
+        "official": 8,
+        "market-signals": 2,
+        "analysis": 8,
+        "papers": 12,
+        "github": 6,
+        "industry": 5
+      },
+      "route": "/hot/2026-04-18/"
+    },
+    {
+      "date": "2026-04-19",
+      "summary": "Baidu’s ERNIE-Image emerged as the strongest concrete artifact in the set: an open 8B-parameter text-to-image model built on a single-stream Diffusion Transformer that claims state-of-the-art performance among open-weight image generators. ByteDance Seed also introduced Seed Full-Duplex Speech LLM for real-time conversational audio, while Epoch AI’s MirrorCode added evidence that frontier models can complete some weeks-long software tasks, a meaningful signal for coding-agent roadmaps.",
+      "featured_topics": 5,
+      "source_items": 21,
+      "topic_summary": 2,
+      "source_section_counts": {
+        "official": 2,
+        "market-signals": 2,
+        "analysis": 8,
+        "papers": 0,
+        "github": 6,
+        "industry": 3
+      },
+      "route": "/hot/2026-04-19/"
+    },
+    {
+      "date": "2026-04-20",
+      "summary": "ByteDance Seed surfaced the clearest product artifact of the day with Dola-Seed-2.0-Preview and a new Seed Full-Duplex Speech LLM aimed at real-time, interruption-tolerant voice interaction. Zhipu AI expanded its Intel partnership to put Qingyan and CodeGeeX on AI PCs, while new research on transformer hallucinations and billion-parameter interatomic potentials pointed to potentially important advances in model reliability and scientific AI infrastructure.",
+      "featured_topics": 5,
+      "source_items": 31,
+      "topic_summary": 0,
+      "source_section_counts": {
+        "official": 2,
+        "market-signals": 1,
+        "analysis": 8,
+        "papers": 12,
+        "github": 6,
+        "industry": 2
+      },
+      "route": "/hot/2026-04-20/"
+    },
+    {
+      "date": "2026-04-21",
+      "summary": "Amazon reportedly committed another $5 billion to Anthropic, alongside a massive AWS capacity and spending arrangement that includes up to 5 GW of compute and a reported $100 billion cloud commitment, making it the clearest strategic capex signal in frontier AI. AWS also launched SageMaker G7e instances built on NVIDIA RTX PRO 6000 Blackwell Server Edition GPUs with 96 GB GDDR7 per GPU, while ByteDance Seed previewed Seed 2.0 and introduced Seed Full-Duplex Speech LLM as it expands its multimodal model lineup.",
+      "featured_topics": 5,
+      "source_items": 39,
+      "topic_summary": 3,
+      "source_section_counts": {
+        "official": 6,
+        "market-signals": 1,
+        "analysis": 8,
+        "papers": 12,
+        "github": 6,
+        "industry": 6
+      },
+      "route": "/hot/2026-04-21/"
+    },
+    {
+      "date": "2026-04-22",
+      "summary": "Google Research introduced ReasoningBank, a new framework for letting agents learn from prior experience, signaling continued movement toward memory-augmented, self-improving agent systems. Anthropic and AWS expanded enterprise distribution by bringing Claude Cowork and Claude Code Desktop to Amazon Bedrock, while ByteDance Seed surfaced multiple new artifacts including Dola-Seed-2.0-Preview and Seed Full-Duplex Speech LLM. On the research side, a new arXiv paper reported that harmful intent can be linearly recovered from residual streams across 12 models, a potentially important result for model monitoring and safety tooling.",
+      "featured_topics": 5,
+      "source_items": 43,
+      "topic_summary": 4,
+      "source_section_counts": {
+        "official": 9,
+        "market-signals": 2,
+        "analysis": 8,
+        "papers": 12,
+        "github": 6,
+        "industry": 6
+      },
+      "route": "/hot/2026-04-22/"
+    },
+    {
+      "date": "2026-04-23",
+      "summary": "OpenAI launched ChatGPT workspace agents, a Codex-powered enterprise feature for shared, long-running workflows across tools and teams, marking a deeper push into agentic productivity software. Google also unveiled its eighth-generation TPU lineup as two specialized chips—one for training and one for inference—while ByteDance Seed officially released Seed 2.0, adding another major frontier-model entrant from China. AWS rounded out the day with new Amazon Bedrock AgentCore capabilities, including persistent company-specific memory built with Amazon Neptune and Mem0.",
+      "featured_topics": 5,
+      "source_items": 43,
+      "topic_summary": 9,
+      "source_section_counts": {
+        "official": 10,
+        "market-signals": 1,
+        "analysis": 8,
+        "papers": 12,
+        "github": 6,
+        "industry": 6
+      },
+      "route": "/hot/2026-04-23/"
+    },
+    {
+      "date": "2026-04-24",
+      "summary": "OpenAI shipped GPT-5.5, positioning it as a new agent-oriented model for ChatGPT and Codex that can understand complex goals, use tools, check its own work, and carry tasks further to completion. DeepSeek open-sourced DeepSeek-V4 Preview with up to 1M-token context, including DeepSeek-V4-Pro at 1.6T total parameters with 49B active and DeepSeek-V4-Flash at 284B total with 13B active. xAI also launched Grok Voice Think Fast 1.0, claiming the top spot on Tau Voice Bench for complex multi-step voice workflows.",
+      "featured_topics": 5,
+      "source_items": 46,
+      "topic_summary": 5,
+      "source_section_counts": {
+        "official": 10,
+        "market-signals": 4,
+        "analysis": 8,
+        "papers": 12,
+        "github": 6,
+        "industry": 6
+      },
+      "route": "/hot/2026-04-24/"
+    },
+    {
+      "date": "2026-04-25",
+      "summary": "OpenAI made GPT-5.5 and GPT-5.5 Pro available in the API, extending its flagship model line into developer workflows and quickly triggering downstream distribution through products like Cursor and Perplexity. DeepSeek also released its V4 preview models as open weights with a 1M-token context window, reinforcing pressure on frontier labs with a lower-cost long-context alternative. ByteDance Seed added new model artifacts with Dola-Seed-2.0-Preview and a Full-Duplex Speech LLM, signaling continued competition in multimodal and voice-native foundation models.",
+      "featured_topics": 5,
+      "source_items": 33,
+      "topic_summary": 3,
+      "source_section_counts": {
+        "official": 10,
+        "market-signals": 3,
+        "analysis": 8,
+        "papers": 0,
+        "github": 6,
+        "industry": 6
+      },
+      "route": "/hot/2026-04-25/"
+    },
+    {
+      "date": "2026-04-26",
+      "summary": "ByteDance Seed surfaced the strongest concrete artifact with Dola-Seed-2.0-Preview on Arena alongside its new Seed Full-Duplex Speech LLM, signaling continued competition in multimodal and voice-native foundation models. Zhipu AI expanded its Intel partnership to ship on-device Zhipu Qingyan and CodeGeeX for AI PCs, while NVIDIA positioned Dynamo as a new inference stack for agentic coding workloads where repeated API calls and KV-cache inefficiency drive cost.",
+      "featured_topics": 5,
+      "source_items": 27,
+      "topic_summary": 0,
+      "source_section_counts": {
+        "official": 6,
+        "market-signals": 1,
+        "analysis": 8,
+        "papers": 0,
+        "github": 6,
+        "industry": 6
+      },
+      "route": "/hot/2026-04-26/"
+    },
+    {
+      "date": "2026-04-27",
+      "summary": "ByteDance Seed launched Seed 2.0 and introduced a Full-Duplex Speech LLM aimed at more natural real-time voice interaction, alongside a Dola-Seed-2.0-Preview release on Arena. DeepSeek cut input-cache-hit pricing across its entire API lineup to 10% of prior levels while keeping a 75% discount live for DeepSeek-V4-Pro, signaling continued price pressure in model serving. On the research side, the HGQ-LUT paper proposed faster LUT-aware training for FPGA inference, while a separate constrained-LQR paper reported near-optimal regret guarantees for safe adaptive control.",
+      "featured_topics": 5,
+      "source_items": 37,
+      "topic_summary": 1,
+      "source_section_counts": {
+        "official": 5,
+        "market-signals": 0,
+        "analysis": 8,
+        "papers": 12,
+        "github": 6,
+        "industry": 6
+      },
+      "route": "/hot/2026-04-27/"
+    },
+    {
+      "date": "2026-04-28",
+      "summary": "ByteDance Seed launched Seed Full-Duplex Speech LLM, a voice model positioned around full-duplex interaction, interference suppression, and more natural conversational turn-taking. Separately, reports said China blocked Meta’s $2B Manus acquisition, a notable geopolitical constraint on cross-border AI dealmaking, while the Microsoft-OpenAI partnership drew heavy attention but lacked a clean, source-grounded artifact in the supplied evidence.",
+      "featured_topics": 5,
+      "source_items": 45,
+      "topic_summary": 4,
+      "source_section_counts": {
+        "official": 10,
+        "market-signals": 3,
+        "analysis": 8,
+        "papers": 12,
+        "github": 6,
+        "industry": 6
+      },
+      "route": "/hot/2026-04-28/"
+    },
+    {
+      "date": "2026-04-29",
+      "summary": "NVIDIA’s Nemotron 3 Nano Omni emerged as the clearest product artifact, launching as an open multimodal model across Together AI and Amazon SageMaker JumpStart on day one for video, image, audio, and text workloads. ByteDance Seed also surfaced with Dola-Seed-2.0-Preview and a new Full-Duplex Speech LLM, while Glean introduced Waldo, its first agentic search model, signaling continued enterprise competition around multimodal and workflow-native AI systems.",
+      "featured_topics": 5,
+      "source_items": 43,
+      "topic_summary": 3,
+      "source_section_counts": {
+        "official": 10,
+        "market-signals": 1,
+        "analysis": 8,
+        "papers": 12,
+        "github": 6,
+        "industry": 6
+      },
+      "route": "/hot/2026-04-29/"
+    },
     {
       "date": "2026-04-30",
       "summary": "Mistral shipped Mistral Medium 3.5, a 128B dense text-vision model that NVIDIA said scored 77.6% on SWE-Bench Verified, alongside remote coding agents in Vibe and a new Work mode in Le Chat. ByteDance Seed introduced Seed Full-Duplex Speech LLM for more natural, interruption-tolerant voice interaction, while OpenAI published a postmortem on GPT-5 “goblin” behavior that exposed deployment and alignment lessons relevant to frontier model operations.",
