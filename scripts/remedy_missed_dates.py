@@ -514,7 +514,8 @@ def run_remedy_plan(plan: RemedyPlan, output_root: str, build_site: bool, skip_l
             )
             hotspot_paper_bundle = build_hotspot_paper_bundle(
                 remedy_date,
-                scored_results_for_hotspot,
+                # With hotspots off there is no page to divert papers to, so they stay in the daily list.
+                scored_results_for_hotspot if CONFIG["HOTSPOTS"].getboolean("enabled", fallback=False) else {},
                 max_daily_hot=CONFIG["HOTSPOTS"].getint("paper_spotlight_max_daily_hot", fallback=6),
                 max_new_frontier=CONFIG["HOTSPOTS"].getint("paper_spotlight_max_new_frontier", fallback=4),
                 daily_hot_score_cutoff=CONFIG["HOTSPOTS"].getint("paper_spotlight_daily_hot_score_cutoff", fallback=15),

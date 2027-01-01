@@ -1,6 +1,6 @@
 """Produce one day on this machine with the keyless agent chain, then publish it.
 
-Papers, hotspots, translations and the Monday digest all run here, because the model chain is a set of
+Papers, the monthly summary and the Monday digest all run here, because the model chain is a set of
 logged-in local programs. The result is pushed to auto_update and the Pages workflow is started; that
 workflow calls no model. Each stage runs even if an earlier one failed, and the exit code is non-zero
 if any did. Log: deploy-state/daily.log (the last run) and deploy-state/last-run.json.
@@ -65,8 +65,6 @@ def main() -> int:
             last_month = datetime.date.today().replace(day=1) - datetime.timedelta(days=1)
             run("monthly summary", [python, "scripts/generate_monthly_summaries.py", "--output-root", "out",
                                     "--month", f"{last_month:%Y-%m}"])
-            run("hotspots", [python, "scripts/generate_daily_hotspots.py", "--output-root", "out", "--mode", "auto"])
-            run("translate", [python, "scripts/translate_hotspot_web_data.py"])
             shutil.copytree(ROOT / "out", ARCHIVE / "out", dirs_exist_ok=True)
             if datetime.date.today().weekday() == 0:
                 run("weekly digest", [python, "scripts/generate_weekly_digest.py", "--archive-root", ARCHIVE,

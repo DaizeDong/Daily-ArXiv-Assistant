@@ -21,7 +21,7 @@ class TestHotspotConfig(unittest.TestCase):
     def test_load_repo_config_reads_hotspot_sections(self) -> None:
         config = load_repo_config(Path("configs") / "config.ini")
         self.assertIn("HOTSPOTS", config.sections())
-        self.assertTrue(config["HOTSPOTS"].getboolean("enabled"))
+        self.assertFalse(config["HOTSPOTS"].getboolean("enabled"))
 
 
     def test_stage2_dedup_keys_present_with_defaults(self) -> None:
