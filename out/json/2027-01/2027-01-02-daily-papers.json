@@ -1,0 +1,409 @@
+{
+    "schema_version": 2,
+    "meta": {
+        "date": "2027-01-02",
+        "sort": [
+            "score",
+            "relevance"
+        ],
+        "topic_schema_version": 2,
+        "total_papers": 7,
+        "usage": {
+            "model": "llmcall:cc",
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "prompt_cost": 0.0,
+            "completion_cost": 0.0,
+            "total_arxiv_papers": 334,
+            "total_scanned_papers": 160,
+            "total_relevant_papers": 7,
+            "filter_health": {
+                "status": "ok",
+                "scanned_papers": 160,
+                "selected_papers": 7,
+                "llm_tokens": 0,
+                "message": "Scored 160 papers with 7/7 successful model calls; 7 selected."
+            },
+            "llm": {
+                "backend": "LLM backend: llmcall chain=cc->claude->codex",
+                "attempted": 7,
+                "succeeded": 7,
+                "failed": 0,
+                "by_backend": {
+                    "llmcall": 7
+                },
+                "by_provider": {
+                    "cc": 7
+                },
+                "errors": [],
+                "seconds": 455.6,
+                "trace": [
+                    "cc: ran without Windows tree ownership (Windows wrapper supervision is unavailable; rerun the wrapper setup to refresh its lifecycle receipt (launcher implementation changed since installation))",
+                    "cc: answered in 36.9s of 382.5s",
+                    "cc: ran without Windows tree ownership (Windows wrapper supervision is unavailable; rerun the wrapper setup to refresh its lifecycle receipt (launcher implementation changed since installation))",
+                    "cc: answered in 38.8s of 382.5s",
+                    "cc: ran without Windows tree ownership (Windows wrapper supervision is unavailable; rerun the wrapper setup to refresh its lifecycle receipt (launcher implementation changed since installation))",
+                    "cc: answered in 32.7s of 382.5s",
+                    "cc: ran without Windows tree ownership (Windows wrapper supervision is unavailable; rerun the wrapper setup to refresh its lifecycle receipt (launcher implementation changed since installation))",
+                    "cc: answered in 30.0s of 382.5s",
+                    "cc: ran without Windows tree ownership (Windows wrapper supervision is unavailable; rerun the wrapper setup to refresh its lifecycle receipt (launcher implementation changed since installation))",
+                    "cc: answered in 29.9s of 382.5s",
+                    "cc: ran without Windows tree ownership (Windows wrapper supervision is unavailable; rerun the wrapper setup to refresh its lifecycle receipt (launcher implementation changed since installation))",
+                    "cc: answered in 121.9s of 382.5s",
+                    "cc: ran without Windows tree ownership (Windows wrapper supervision is unavailable; rerun the wrapper setup to refresh its lifecycle receipt (launcher implementation changed since installation))",
+                    "cc: answered in 165.3s of 382.5s"
+                ]
+            }
+        }
+    },
+    "topic_order": [
+        "frontier_models",
+        "architecture_training",
+        "training_systems",
+        "moe_training",
+        "efficiency_scaling",
+        "representation_structure",
+        "memory_systems",
+        "world_models_open_ended_rl"
+    ],
+    "diagnostics": {
+        "total_papers": 7,
+        "topic_counts": [
+            {
+                "topic_id": "frontier_models",
+                "topic_label": "Frontier Model Releases and Technical Reports",
+                "paper_count": 2
+            },
+            {
+                "topic_id": "architecture_training",
+                "topic_label": "Architecture and Training Dynamics",
+                "paper_count": 5
+            },
+            {
+                "topic_id": "training_systems",
+                "topic_label": "Training Algorithms That Change What Is Possible",
+                "paper_count": 0
+            },
+            {
+                "topic_id": "moe_training",
+                "topic_label": "MoE Where It Changes the Design Space",
+                "paper_count": 0
+            },
+            {
+                "topic_id": "efficiency_scaling",
+                "topic_label": "Efficiency, Compression, and Large-Scale Training",
+                "paper_count": 0
+            },
+            {
+                "topic_id": "representation_structure",
+                "topic_label": "Representation Learning Theory and Structure",
+                "paper_count": 0
+            },
+            {
+                "topic_id": "memory_systems",
+                "topic_label": "Memory Structures and Agent Memory Systems",
+                "paper_count": 0
+            },
+            {
+                "topic_id": "world_models_open_ended_rl",
+                "topic_label": "World Models, Exploration, and Open-Ended Reinforcement Learning",
+                "paper_count": 0
+            }
+        ],
+        "assignment_source_counts": {
+            "llm_exact": 7
+        },
+        "llm_assignment_count": 7,
+        "heuristic_assignment_count": 0,
+        "default_assignment_count": 0,
+        "invalid_primary_topic_fallback_count": 0,
+        "missing_primary_topic_fallback_count": 0,
+        "hotspot_paper_kind_counts": {
+            "new_frontier": 0,
+            "daily_hot": 1
+        },
+        "hotspot_paper_assignment_source_counts": {
+            "default": 6,
+            "llm_exact": 1
+        }
+    },
+    "papers": {
+        "2612.49633": {
+            "ARXIVID": "2612.49633",
+            "COMMENT": "Byte-level stack that keeps BPE only as a patch-boundary prior, removing BPE tokens as input and prediction units, shown at 1B parameters.",
+            "RELEVANCE": 9,
+            "NOVELTY": 7,
+            "EVIDENCE": 7,
+            "LOAD": 4,
+            "PROXIMITY": 7,
+            "PRIMARY_TOPIC_ID": "architecture_training",
+            "MATCHED_TOPIC_IDS": [
+                "architecture_training"
+            ],
+            "TOPIC_MATCH_COMMENT": "A byte-level hierarchical model with a new causal patching mechanism.",
+            "HOTSPOT_PAPER_TAGS": [],
+            "HOTSPOT_PAPER_COMMENT": "",
+            "SCORE": 16,
+            "READ_SCORE": 21.0,
+            "authors": [
+                "Hyunwoong Bae",
+                "Jihwan Kwak",
+                "Taesup Moon"
+            ],
+            "title": "BPEByte: Reusing BPE Vocabulary Priors for Robust Patching in Hierarchical Byte-Level Language Models",
+            "abstract": "Modern language models use Byte Pair Encoding (BPE) tokens as both input and prediction units, which makes their behavior depend on tokenizer-specific segmentation and causes sensitivity to prompt boundaries and character-level perturbations. Hierarchical byte-level models avoid this issue by operating on raw bytes while grouping them into patches for global processing. However, they typically place patch boundaries either from learned parser based on hidden states or heuristic rules based on whitespace. The former requires a neural forward pass to determine boundaries, whereas the latter is brittle under perturbation and undefined without word delimiters. As an alternative, we introduce BPEByte, a byte-level language model that repurposes a pretrained BPE vocabulary solely as a statistical prior for patch boundaries. Its parser, OnlineBPE, walks a byte trie built from this vocabulary and commits boundaries causally with O(1) CPU work per byte. At the 1B-parameter scale, BPEByte exhibits the smallest degradation under diverse byte-level perturbations among its matched counterparts while matching a subword Transformer on standard downstream and retrieval benchmarks. It also applies to Chinese and genomic sequences without handcrafted segmentation rules.",
+            "arxiv_id": "2612.49633",
+            "PRIMARY_TOPIC_LABEL": "Architecture and Training Dynamics",
+            "MATCHED_TOPIC_LABELS": [
+                "Architecture and Training Dynamics"
+            ],
+            "TOPIC_ASSIGNMENT_SOURCE": "llm_exact",
+            "HOTSPOT_PAPER_LABELS": [],
+            "HOTSPOT_PAPER_PRIMARY_KIND": null,
+            "HOTSPOT_PAPER_PRIMARY_LABEL": "",
+            "HOTSPOT_PAPER_ASSIGNMENT_SOURCE": "default"
+        },
+        "2612.50218": {
+            "ARXIVID": "2612.50218",
+            "COMMENT": "Parameterisation for hyperparameter transfer: decouples maximal feature learning from muP's 1/n attention multiplier, allowing 1/sqrt(n) with smaller query and key scales.",
+            "RELEVANCE": 9,
+            "NOVELTY": 7,
+            "EVIDENCE": 4,
+            "LOAD": 8,
+            "PROXIMITY": 8,
+            "PRIMARY_TOPIC_ID": "architecture_training",
+            "MATCHED_TOPIC_IDS": [
+                "architecture_training"
+            ],
+            "TOPIC_MATCH_COMMENT": "Infinite-width theory of attention scaling and training dynamics.",
+            "HOTSPOT_PAPER_TAGS": [],
+            "HOTSPOT_PAPER_COMMENT": "",
+            "SCORE": 16,
+            "READ_SCORE": 17.0,
+            "authors": [
+                "Tansheng Zhu",
+                "Jian Li"
+            ],
+            "title": "$\\mu$AP: Feature Learning with Standard Attention in the Infinite-Width Limit",
+            "abstract": "The maximal update parametrization ($\\mu$P) enables hyperparameter transfer from smaller to wider neural networks (Yang & Hu, 2021; Yang et al., 2021). It scales initial weights and learning rates with width to control signal propagation both at initialization and during training. In Transformers, however, the original $\\mu$P formulation uses the attention multiplier $1/n$---i.e., $q^{\\mathsf{T}}k/n$, where $n$ is the head dimension---rather than the standard multiplier $1/\\sqrt{n}$ (Vaswani et al., 2017) to keep attention logits bounded. For single-layer attention trained by SGD, we show that the criteria used to derive $\\mu$P uniquely select $1/n$, whereas under the same stability criterion, $1/\\sqrt{n}$ scaling forces changes in the input representation to vanish as $n$ grows. To extend $\\mu$P beyond $1/n$ scaling, we propose the generalized Maximal Feature Learning Principle (generalized $\\mu$-Principle), which relaxes the requirements on query and key scales and on the contributions of weight updates to attention logits. The resulting $\\mu$-attention parametrization ($\\mu$AP) covers all multipliers $n^{-\\gamma}$ with $0\\le\\gamma\\le1$ and recovers $\\mu$P at $\\gamma=1$. At $\\gamma=1/2$, $\\mu$AP enables maximal feature learning as in $\\mu$P by reducing the scale of queries and keys. The generalized $\\mu$-Principle also recovers $\\mu$P for deep MLPs and gives sufficient scaling conditions for deep Transformers. We conduct extensive synthetic experiments to support these theoretical findings.",
+            "arxiv_id": "2612.50218",
+            "PRIMARY_TOPIC_LABEL": "Architecture and Training Dynamics",
+            "MATCHED_TOPIC_LABELS": [
+                "Architecture and Training Dynamics"
+            ],
+            "TOPIC_ASSIGNMENT_SOURCE": "llm_exact",
+            "HOTSPOT_PAPER_LABELS": [],
+            "HOTSPOT_PAPER_PRIMARY_KIND": null,
+            "HOTSPOT_PAPER_PRIMARY_LABEL": "",
+            "HOTSPOT_PAPER_ASSIGNMENT_SOURCE": "default"
+        },
+        "2612.50054": {
+            "ARXIVID": "2612.50054",
+            "COMMENT": "Discrete-diffusion LMs: matched-pair analysis shows how tokenization creates a mismatch between training-time masking and inference-time decoding order.",
+            "RELEVANCE": 7,
+            "NOVELTY": 6,
+            "EVIDENCE": 6,
+            "LOAD": 4,
+            "PROXIMITY": 6,
+            "PRIMARY_TOPIC_ID": "architecture_training",
+            "MATCHED_TOPIC_IDS": [
+                "architecture_training"
+            ],
+            "TOPIC_MATCH_COMMENT": "Concerns masked diffusion generation and its interaction with the tokenizer.",
+            "HOTSPOT_PAPER_TAGS": [],
+            "HOTSPOT_PAPER_COMMENT": "",
+            "SCORE": 13,
+            "READ_SCORE": 17.0,
+            "authors": [
+                "Ekaterina Alimaskina",
+                "Vsevolod Piskunov",
+                "Gleb Molodtsov",
+                "Aleksandr Beznosikov"
+            ],
+            "title": "Hidden Tokenization Tax in Masked Diffusion Language Models",
+            "abstract": "Masked diffusion language models generate text by revealing masked tokens, often several at once. Tokens revealed together can strongly depend on one another, especially when they belong to the same word. We study how tokenization shapes these dependencies and identify words as dependency groups. Revealing one token reduces the prediction loss of its partner more for within-word pairs than for cross-word pairs matched on confidence, exact token distance, and decoding state. During training, independent masking often leaves words partially visible, and models learn to use these fragments. In contrast, during inference, confidence-ordered oracle reconstruction tends to leave words either fully visible or fully masked. Finer tokenization widens this mismatch and increases the loss gap between parallel and sequential reconstruction. Missed within-word conditioning is the largest component of this gap. Motivated by this, we test a simple rule that discourages revealing multiple pieces of the same predicted word in a single decoding step. In text infilling, it improves exact multi-piece word recovery and reduces external-LM conditional perplexity over confidence-based selection and matched shuffled groups. Thus, we motivate co-designing tokenization, masking, and decoding order, especially for multilingual models.",
+            "arxiv_id": "2612.50054",
+            "PRIMARY_TOPIC_LABEL": "Architecture and Training Dynamics",
+            "MATCHED_TOPIC_LABELS": [
+                "Architecture and Training Dynamics"
+            ],
+            "TOPIC_ASSIGNMENT_SOURCE": "llm_exact",
+            "HOTSPOT_PAPER_LABELS": [],
+            "HOTSPOT_PAPER_PRIMARY_KIND": null,
+            "HOTSPOT_PAPER_PRIMARY_LABEL": "",
+            "HOTSPOT_PAPER_ASSIGNMENT_SOURCE": "default"
+        },
+        "2612.50862": {
+            "ARXIVID": "2612.50862",
+            "COMMENT": "Organisation of trained computation: independently trained VLMs can be linearly spliced within the first third of depth but not where frames are related, and similarity does not mark that boundary.",
+            "RELEVANCE": 6,
+            "NOVELTY": 7,
+            "EVIDENCE": 7,
+            "LOAD": 4,
+            "PROXIMITY": 5,
+            "PRIMARY_TOPIC_ID": "architecture_training",
+            "MATCHED_TOPIC_IDS": [
+                "architecture_training"
+            ],
+            "TOPIC_MATCH_COMMENT": "A splicing test of which layer bands are shared across model families, shown on video question answering.",
+            "HOTSPOT_PAPER_TAGS": [],
+            "HOTSPOT_PAPER_COMMENT": "",
+            "SCORE": 13,
+            "READ_SCORE": 16.0,
+            "authors": [
+                "Qiang Zhou",
+                "Heng Zhang",
+                "Jingtong Hu"
+            ],
+            "title": "Splice: Vision-Language Models Share Perception, Not Reasoning",
+            "abstract": "Independently trained vision-language models (VLMs) come to represent the world alike, but similarity does not say whether one model can continue a computation that another has begun. We test this on video question answering with closed-form linear maps alone: a source VLM watches the video, and a frozen target from another family answers without seeing a pixel. A target accepts the source's hidden state anywhere in the first third of its depth, but the third that follows, where it relates the frames to one another, it has to compute for itself. Splice therefore stops the source after a third of its layers, maps one hidden state into the target, and lets the target run the rest. With Splice and sources from four families, an 8B target keeps 79-97% of the gain it gets from watching the video itself on VSI-Bench and RoboMME; prior closed-form transfer of its key-value cache, layer by layer, keeps 34-72%. One 2B source serves four targets from three families, up to 32B, and three answer as well as when they watch the video themselves. The target sets where the models meet and the source sets how much is kept; neither similarity nor predictability marks the boundary. With the source's state, the target even answers questions that the source itself gets wrong. VLMs thus share what they perceive, up to a linear map, but not the computation that follows: a small model can watch once, and larger models from other families can think.",
+            "arxiv_id": "2612.50862",
+            "PRIMARY_TOPIC_LABEL": "Architecture and Training Dynamics",
+            "MATCHED_TOPIC_LABELS": [
+                "Architecture and Training Dynamics"
+            ],
+            "TOPIC_ASSIGNMENT_SOURCE": "llm_exact",
+            "HOTSPOT_PAPER_LABELS": [],
+            "HOTSPOT_PAPER_PRIMARY_KIND": null,
+            "HOTSPOT_PAPER_PRIMARY_LABEL": "",
+            "HOTSPOT_PAPER_ASSIGNMENT_SOURCE": "default"
+        },
+        "2612.50036": {
+            "ARXIVID": "2612.50036",
+            "COMMENT": "Attention mechanism analysis: separates the summary grid from the raw-selection grid to expose routing misses in compressed sparse attention.",
+            "RELEVANCE": 7,
+            "NOVELTY": 6,
+            "EVIDENCE": 5,
+            "LOAD": 5,
+            "PROXIMITY": 6,
+            "PRIMARY_TOPIC_ID": "architecture_training",
+            "MATCHED_TOPIC_IDS": [
+                "architecture_training"
+            ],
+            "TOPIC_MATCH_COMMENT": "Diagnoses and modifies candidate routing inside a sparse attention variant.",
+            "HOTSPOT_PAPER_TAGS": [],
+            "HOTSPOT_PAPER_COMMENT": "",
+            "SCORE": 13,
+            "READ_SCORE": 15.5,
+            "authors": [
+                "Jin Kang",
+                "Lin Tian"
+            ],
+            "title": "Routing by Block Summaries Can Miss High-Scoring Keys in Compressed Sparse Attention",
+            "abstract": "A compressed block can rank below a router's cutoff even when it contains a key that the query needs. We isolate this effect by varying the grid used to build stored summaries independently of the grid used to select raw tokens. At a fixed summary-grid origin, changing the routing grid changes final-word predictions on 24.46% of natural documents on average. We then test Axis16, which scores retained keys on 16 query-selected coordinates and reranks 32 candidates for 16 attention links. Across three fixed Qwen3-0.6B checkpoints and 512 retrieval examples at 8K context, worst-phase accuracy reaches 98.57%, compared with 95.51% for the original block router and 93.62% for a control that admits every closed block overlapping the 48 nonlocal raw positions. The gain after boundary repair is 4.95 percentage points. With the same weights, stored history and final link budget, how the router discovers candidates determines which retained evidence the model can use.",
+            "arxiv_id": "2612.50036",
+            "PRIMARY_TOPIC_LABEL": "Architecture and Training Dynamics",
+            "MATCHED_TOPIC_LABELS": [
+                "Architecture and Training Dynamics"
+            ],
+            "TOPIC_ASSIGNMENT_SOURCE": "llm_exact",
+            "HOTSPOT_PAPER_LABELS": [],
+            "HOTSPOT_PAPER_PRIMARY_KIND": null,
+            "HOTSPOT_PAPER_PRIMARY_LABEL": "",
+            "HOTSPOT_PAPER_ASSIGNMENT_SOURCE": "default"
+        },
+        "2612.50941": {
+            "ARXIVID": "2612.50941",
+            "COMMENT": "Benchmark audit: measures the auditor's own recall on documented flaws (70% vs 51% for a one-line prompt), audits 15 agent benchmarks, and shows that dropping flagged tasks is a weak robustness check.",
+            "RELEVANCE": 7,
+            "NOVELTY": 6,
+            "EVIDENCE": 7,
+            "LOAD": 4,
+            "PROXIMITY": 3,
+            "PRIMARY_TOPIC_ID": "frontier_models",
+            "MATCHED_TOPIC_IDS": [
+                "frontier_models"
+            ],
+            "TOPIC_MATCH_COMMENT": "Nearest slot; a benchmark-validity audit of benchmarks that labs cite in model releases.",
+            "HOTSPOT_PAPER_TAGS": [
+                "daily_hot"
+            ],
+            "HOTSPOT_PAPER_COMMENT": "Reports model-upheld serious grading flaws in 17-96% of tasks across 15 benchmarks used in model release claims.",
+            "SCORE": 13,
+            "READ_SCORE": 15.0,
+            "authors": [
+                "Dingjie Song (Gradient Network",
+                "Lehigh University)",
+                "Yaoyao Qian (Gradient Network)",
+                "Lichao Sun (Lehigh University)",
+                "Tianyu Shi (Gradient Network)",
+                "Eric Yang (Gradient Network)"
+            ],
+            "title": "Verifying the Verifiers: A Calibrated Audit of 15 Agent Benchmarks",
+            "abstract": "A score on an agent benchmark is only as good as the verifier that decides whether each task was solved. Recent audits find verifiers that fail correct work or pass incorrect work, but each audit uses its own instrument, so it is unclear how far a report can be trusted and how benchmarks compare. We present Verifier$^2$, an audit agent that reads a task's statement, tests, reference solution and agent runs and reports grading flaws, which a second model then upholds or rejects. We first measure how many flaws it finds among those that maintainers and reviewers have already documented, so that its reports on other benchmarks can be interpreted. It finds 70% of the known flaws in our test split, against 51% for the same model with a one-sentence prompt. We then audit 15 benchmarks that AI labs cite in model releases. Depending on the benchmark, between 17% and 96% of tasks have an upheld serious flaw. On eight leaderboards, flipping the outcomes that our model judge considers misgraded would move average scores by -5.0 to +9.7 points. On three of them, re-grading the same submissions with a changed verifier changes 0.7% to 4.4% of outcomes but does not confirm these shifts. Removing the flagged tasks, a common robustness check, reorders models no more than removing random tasks in our main analysis. In simulations, however, this check reaches 80% power only once flaws cost half of the models 9 to 16 points on average, and on three of the eight boards it never does.",
+            "arxiv_id": "2612.50941",
+            "PRIMARY_TOPIC_LABEL": "Frontier Model Releases and Technical Reports",
+            "MATCHED_TOPIC_LABELS": [
+                "Frontier Model Releases and Technical Reports"
+            ],
+            "TOPIC_ASSIGNMENT_SOURCE": "llm_exact",
+            "HOTSPOT_PAPER_LABELS": [
+                "Daily Hot Papers"
+            ],
+            "HOTSPOT_PAPER_PRIMARY_KIND": "daily_hot",
+            "HOTSPOT_PAPER_PRIMARY_LABEL": "Daily Hot Papers",
+            "HOTSPOT_PAPER_ASSIGNMENT_SOURCE": "llm_exact"
+        },
+        "2612.49496": {
+            "ARXIVID": "2612.49496",
+            "COMMENT": "Benchmark validity: LLM-built environments drift from reference verdicts in correlated ways, with eight builders counting as about 1.5 independent ones, so majority voting does not beat the best builder.",
+            "RELEVANCE": 6,
+            "NOVELTY": 6,
+            "EVIDENCE": 7,
+            "LOAD": 4,
+            "PROXIMITY": 3,
+            "PRIMARY_TOPIC_ID": "frontier_models",
+            "MATCHED_TOPIC_IDS": [
+                "frontier_models"
+            ],
+            "TOPIC_MATCH_COMMENT": "Nearest slot; a fidelity audit of machine-generated evaluators.",
+            "HOTSPOT_PAPER_TAGS": [],
+            "HOTSPOT_PAPER_COMMENT": "",
+            "SCORE": 12,
+            "READ_SCORE": 14.0,
+            "authors": [
+                "Sixue Xing",
+                "Haoyu He",
+                "Haibo Tong",
+                "Yipin Guo",
+                "Ching-Hao Chiu",
+                "Kerui Wu",
+                "Qi R. Wang",
+                "Yiyu Shi"
+            ],
+            "title": "How Faithful Is Environment Generation? Shared Drift in LLM-Built Benchmarks",
+            "abstract": "LLM agents are evaluated and trained in environments that turn their attempts into verdicts, and building these environments is increasingly shared with agents. A generated environment may run without error yet reward behavior that its authors never intended, and this is rarely checked. We ask how faithful environment generation is. We take the maintained version of each benchmark as the reference and call any difference from its verdicts drift, which lets us measure fidelity without human labels. Eight models from six vendors build 14 environments of six kinds, from tool-use apps to hardware design and formal mathematics, and their builds judge 13,409 held-out answers. Builders drift together: the eight count as about one and a half independent ones, so no majority vote beats the best builder alone. Used once, a generated environment rarely has a significant effect on how solvers score, but when solvers refine against its verdicts, some builds lead them away from the reference while reporting success. Information from the reference lowers drift, and which kind helps depends on what is built: a verifier gains most, on average, from being told how to judge, and a whole environment also gains from seeing how the tools behave. A generated environment's own verdicts and other builders' votes thus miss drift that the reference reveals.",
+            "arxiv_id": "2612.49496",
+            "PRIMARY_TOPIC_LABEL": "Frontier Model Releases and Technical Reports",
+            "MATCHED_TOPIC_LABELS": [
+                "Frontier Model Releases and Technical Reports"
+            ],
+            "TOPIC_ASSIGNMENT_SOURCE": "llm_exact",
+            "HOTSPOT_PAPER_LABELS": [],
+            "HOTSPOT_PAPER_PRIMARY_KIND": null,
+            "HOTSPOT_PAPER_PRIMARY_LABEL": "",
+            "HOTSPOT_PAPER_ASSIGNMENT_SOURCE": "default"
+        }
+    },
+    "topic_sections": [
+        {
+            "topic_id": "frontier_models",
+            "topic_label": "Frontier Model Releases and Technical Reports",
+            "paper_ids": [
+                "2612.50941",
+                "2612.49496"
+            ]
+        },
+        {
+            "topic_id": "architecture_training",
+            "topic_label": "Architecture and Training Dynamics",
+            "paper_ids": [
+                "2612.49633",
+                "2612.50218",
+                "2612.50054",
+                "2612.50862",
+                "2612.50036"
+            ]
+        }
+    ]
+}

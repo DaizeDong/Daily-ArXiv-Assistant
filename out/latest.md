@@ -1,4 +1,4 @@
-# Personalized Daily ArXiv Papers 2026-09-29
+# Personalized Daily ArXiv Papers 2027-01-02
 
 <table>
     <thead>
@@ -24,9 +24,9 @@
             <td align="center">not reported</td>
             <td align="center">not reported</td>
             <td align="center">not reported</td>
-            <td rowspan="2" align="center">663</td>
-            <td rowspan="2" align="center">403</td>
-            <td rowspan="2" align="center">12</td>
+            <td rowspan="2" align="center">334</td>
+            <td rowspan="2" align="center">160</td>
+            <td rowspan="2" align="center">7</td>
         </tr>
         <tr>
             <td align="center"><strong>Cost</strong></td>
@@ -44,285 +44,173 @@
         <tr><th>Topic</th><th>Papers</th></tr>
     </thead>
     <tbody>
-        <tr><td><a href="#topic-architecture-training">Architecture and Training Dynamics</a></td><td align="center">11</td></tr>
-        <tr><td><a href="#topic-efficiency-scaling">Efficiency, Compression, and Large-Scale Training</a></td><td align="center">1</td></tr>
+        <tr><td><a href="#topic-frontier-models">Frontier Model Releases and Technical Reports</a></td><td align="center">2</td></tr>
+        <tr><td><a href="#topic-architecture-training">Architecture and Training Dynamics</a></td><td align="center">5</td></tr>
     </tbody>
 </table>
 
 **Table of contents by topic:**
 
-## [Architecture and Training Dynamics](#topic-architecture-training) (11)
+## [Frontier Model Releases and Technical Reports](#topic-frontier-models) (2)
 
-1. [Programs-of-Layers in LLMs through the Lens of Cortical Areas](#paper-2609-31360)
-**Authors:** Justus Westerhoff, Stephan Olbrich, Hatem Oraby, Matthew Evan Larkum, Felix Alexander Gers
+1. [Verifying the Verifiers: A Calibrated Audit of 15 Agent Benchmarks](#paper-2612-50941)
+**Authors:** Dingjie Song (Gradient Network, Lehigh University), Yaoyao Qian (Gradient Network), Lichao Sun (Lehigh University), Tianyu Shi (Gradient Network), Eric Yang (Gradient Network)
 
-2. [Manifold Projection and Iterative Autoencoder Refinement for Masked Language Modeling](#paper-2609-30288)
-**Authors:** Narges Mokhtari, Farzan Haddadi, Ebrahim Rezaii
+2. [How Faithful Is Environment Generation? Shared Drift in LLM-Built Benchmarks](#paper-2612-49496)
+**Authors:** Sixue Xing, Haoyu He, Haibo Tong, Yipin Guo, Ching-Hao Chiu, Kerui Wu, Qi R. Wang, Yiyu Shi
 
-3. [MoSAR: Mixture of Semantic Attention Regimes for Learning Adaptive and Approximable Attention Geometries](#paper-2609-31261)
-**Authors:** Michele Paolicelli, Alessandro Petruzzelli, Alessandro Franceso Maria Martina, Cataldo Musto, Giovanni Semeraro
+## [Architecture and Training Dynamics](#topic-architecture-training) (5)
 
-4. [Low-Rank Friction for Memory-Efficient Transformer Pretraining](#paper-2609-30342)
-**Authors:** Rajit Rajpal, Benedict Leimkuhler
+1. [BPEByte: Reusing BPE Vocabulary Priors for Robust Patching in Hierarchical Byte-Level Language Models](#paper-2612-49633)
+**Authors:** Hyunwoong Bae, Jihwan Kwak, Taesup Moon
 
-5. [FTB Graph: Determining and Validating First-token Broadcasters and Language-Identity Head Circuits in Multilingual Language Models](#paper-2609-30954)
-**Authors:** Arjun Pillai, Christian Hoang, Anjelo Laroza
+2. [$\mu$AP: Feature Learning with Standard Attention in the Infinite-Width Limit](#paper-2612-50218)
+**Authors:** Tansheng Zhu, Jian Li
 
-6. [Convergence guarantees for Muon: New parameter regimes and generalizations](#paper-2609-30546)
-**Authors:** Arthur C. B. de Oliveira, Dhruv D. Jatkar, Guilherme S. Vicinansa, Eduardo D. Sontag
+3. [Hidden Tokenization Tax in Masked Diffusion Language Models](#paper-2612-50054)
+**Authors:** Ekaterina Alimaskina, Vsevolod Piskunov, Gleb Molodtsov, Aleksandr Beznosikov
 
-7. [Decodable In-Context State and Model Output Across Training](#paper-2609-31401)
-**Authors:** Manas Venkata Sai Ravulapalli, Samrath Singh Chadha
+4. [Splice: Vision-Language Models Share Perception, Not Reasoning](#paper-2612-50862)
+**Authors:** Qiang Zhou, Heng Zhang, Jingtong Hu
 
-8. [Auditing and Repairing LLM-as-Judge Failures in a Production Text-to-SQL Pipeline](#paper-2609-30290)
-**Authors:** Haowei Liu, Hsin-Tai Wu, Yi Fang
-
-9. [When Is a Multi-Agent Code Judge Actually Grounded? Two Label-Free Measurements, and a Judge That Declines to Guess](#paper-2609-30328)
-**Authors:** Salma Roshdy Aly, Hussein Assaf, Ziad Kobti
-
-10. [DIAL: Position-Debiased LLM Judges with Adaptive Human Preference Calibration](#paper-2609-31215)
-**Authors:** Zesheng Cai, Yingqi Fan, Sichang Chen, Jin-Hong Du
-
-11. [CARGO: Context-Aware Retrieval-Gated Evaluation of Agentic AI in Production](#paper-2609-30471)
-**Authors:** Mukul Chhabra, Shail Patel, Luigi Medrano
-
-## [Efficiency, Compression, and Large-Scale Training](#topic-efficiency-scaling) (1)
-
-1. [Accounting for Bias Enables Sustainable LLM Evaluation](#paper-2609-31184)
-**Authors:** Harshita Katoch, David Antony Selby, Gerrit Gro{\ss}mann, Sebastian Vollmer
+5. [Routing by Block Summaries Can Miss High-Scoring Keys in Compressed Sparse Attention](#paper-2612-50036)
+**Authors:** Jin Kang, Lin Tian
 
 ---
 
-## Architecture and Training Dynamics (11) <a id="topic-architecture-training"></a>
+## Frontier Model Releases and Technical Reports (2) <a id="topic-frontier-models"></a>
 
-### 1. [Programs-of-Layers in LLMs through the Lens of Cortical Areas](https://arxiv.org/abs/2609.31360) <a id="paper-2609-31360"></a>
+### 1. [Verifying the Verifiers: A Calibrated Audit of 15 Agent Benchmarks](https://arxiv.org/abs/2612.50941) <a id="paper-2612-50941"></a>
 
-**ArXiv ID:** 2609.31360
+**ArXiv ID:** 2612.50941
 
-**Primary Topic:** Architecture and Training Dynamics
+**Primary Topic:** Frontier Model Releases and Technical Reports
 
-**Authors:** Justus Westerhoff, Stephan Olbrich, Hatem Oraby, Matthew Evan Larkum, Felix Alexander Gers
+**Authors:** Dingjie Song (Gradient Network, Lehigh University), Yaoyao Qian (Gradient Network), Lichao Sun (Lehigh University), Tianyu Shi (Gradient Network), Eric Yang (Gradient Network)
 
-**Abstract:** Inference in LLMs is conventionally a fixed-depth, fixed-order forward pass through every layer, regardless of how difficult the input is. The human brain does not work this way: using the thalamus as a central hub, it routes information flexibly to all regions of the cortex according to demand. Li et al. (2026) recently showed, with a system they call program-of-layers (PoLar), that transformers can be given an analogous flexibility if their layers are treated as a library of functions rather than a fixed sequence. Performance improves over the standard forward pass when each input is dynamically routed through an adaptive sequence of skipped or repeated contiguous layer blocks. We reconstructed PoLar's diagnostic MCTS in more detail than the original paper and applied it across 5 models. We reproduced several of PoLar's findings: skipping outperformed the standard pass, repeating outperformed skipping, and combining both outperformed either alone. Shorter programs sufficed for easier questions, while harder questions required more layer repeats. However, we failed to replicate the main claim regarding their learned router for single-shot inference: its top-ranked prediction consistently collapsed back to the standard pass, even though its top-k predicted programs, taken together, did show a real accuracy gain. Beyond reproduction, we find that a small number of generic programs are enough to solve most of the questions. We also provide a much deeper analysis of these programs' structure and robustness: for example, we found that programs that correct errors are highly brittle: undoing even a single edit inside a program typically breaks the correction. Connecting this to the brain's routing mechanisms, PoLar mirrors principles of thalamo-cortical coordination between cortical-area-like transformer layers. We publicly release the code at https://datexis.github.io/RE-PoLar/
+**Abstract:** A score on an agent benchmark is only as good as the verifier that decides whether each task was solved. Recent audits find verifiers that fail correct work or pass incorrect work, but each audit uses its own instrument, so it is unclear how far a report can be trusted and how benchmarks compare. We present Verifier$^2$, an audit agent that reads a task's statement, tests, reference solution and agent runs and reports grading flaws, which a second model then upholds or rejects. We first measure how many flaws it finds among those that maintainers and reviewers have already documented, so that its reports on other benchmarks can be interpreted. It finds 70% of the known flaws in our test split, against 51% for the same model with a one-sentence prompt. We then audit 15 benchmarks that AI labs cite in model releases. Depending on the benchmark, between 17% and 96% of tasks have an upheld serious flaw. On eight leaderboards, flipping the outcomes that our model judge considers misgraded would move average scores by -5.0 to +9.7 points. On three of them, re-grading the same submissions with a changed verifier changes 0.7% to 4.4% of outcomes but does not confirm these shifts. Removing the flagged tasks, a common robustness check, reorders models no more than removing random tasks in our main analysis. In simulations, however, this check reaches 80% power only once flaws cost half of the models 9 to 16 points on average, and on three of the eight boards it never does.
 
-**Comment:** Tests learned replacement of fixed layer order, exposing top-ranked router collapse and brittle corrective layer programs.
+**Comment:** Benchmark audit: measures the auditor's own recall on documented flaws (70% vs 51% for a one-line prompt), audits 15 agent benchmarks, and shows that dropping flagged tasks is a weak robustness check.
 
-**Topic Match:** Controlled layer skipping and repetition directly test how transformer computation is organized and whether adaptive routing delivers its claimed benefit.
-
-**Relevance:** 9
-**Novelty:** 6
-
----
-
-### 2. [Manifold Projection and Iterative Autoencoder Refinement for Masked Language Modeling](https://arxiv.org/abs/2609.30288) <a id="paper-2609-30288"></a>
-
-**ArXiv ID:** 2609.30288
-
-**Primary Topic:** Architecture and Training Dynamics
-
-**Authors:** Narges Mokhtari, Farzan Haddadi, Ebrahim Rezaii
-
-**Abstract:** In Transformer-based masked language models, attention is the primary mechanism for context mixing, but there are other ways to mix data across tokens. Recent attention-free mixers replace attention with fixed or hypernetwork-generated MLPs, alternating their dynamic, content-dependent weighting for computational simplicity. We build an alternative that gets the same property from a low-rank bottleneck autoencoder. We replace attention with a stack of autoencoder-based mixing modules, one operating over local neighborhoods, one over the full sequence, and one across attention heads, each compressing and reconstructing its input through a bottleneck, and its width is a hyperparameter rather than a training effect. In masked positions, we introduce an iterative refinement procedure that has two distinct steps. A pulling step that pulls an embedding representation toward a weighted average of its neighbors, and a correcting step that projects the result back to the learned manifold via an autoencoder. Our architecture achieves a significant portion of attention's performance at about $1.9 \times$ fewer FLOPs when pretrained on C4 and evaluated with parameter-matched BERT baselines. Our model equals parameter-matched BERT and TinyBERT baselines on the rarest-token frequency bucket using a frequency-aware training schedule that samples rare tokens more than uniformly for the masking tasks.
-
-**Comment:** Replaces self-attention with bottleneck autoencoder mixers and compares against BERT at fixed parameter count.
-
-**Topic Match:** Attention replacement is directly central to layer design. Overall quality remains below attention baselines, and rare-token parity additionally depends on frequency-aware masking.
-
-**Relevance:** 9
-**Novelty:** 7
-
----
-
-### 3. [MoSAR: Mixture of Semantic Attention Regimes for Learning Adaptive and Approximable Attention Geometries](https://arxiv.org/abs/2609.31261) <a id="paper-2609-31261"></a>
-
-**ArXiv ID:** 2609.31261
-
-**Primary Topic:** Architecture and Training Dynamics
-
-**Authors:** Michele Paolicelli, Alessandro Petruzzelli, Alessandro Franceso Maria Martina, Cataldo Musto, Giovanni Semeraro
-
-**Abstract:** The quadratic complexity of dense self-attention remains a central bottleneck for long-context language modeling. Many efficient alternatives address this cost by deciding in advance where attention should be sparse or local. We argue that attention approximation should instead be approached as a geometric problem, with the relevant interaction geometry learned from data: natural-language dependencies are input-dependent and difficult to prescribe in advance, so the model should learn where positional relevance can decay and where broader interactions must be preserved. We introduce Mixture of Semantic Attention Regimes (MoSAR), which learns such an adaptive, controlled-decay geometry over query--key interactions. Input-conditioned query and key routers, applied after positional encoding, select mixtures over short, medium, and global regimes, inducing a continuous distance-dependent attention field rather than a fixed sparsity pattern. This geometry is learned during training and can subsequently be discretized through top-1 routing. In controlled pre-training experiments with matched 500M-parameter models, MoSAR learns a substantially lower-reach attention geometry without degrading language-modeling quality, improving perplexity over dense RoPE at the training context length. Under length extrapolation, MoSAR achieves the best perplexity among all evaluated variants, including strong baselines such as ALiBi. Moreover, the learned geometry remains stable under deterministic top-1 discretization, suggesting that it is not only adaptive, but also amenable to low-cost approximation at inference time.
-
-**Comment:** Learns input-dependent query-key decay regimes during pretraining, with matched 500M-model comparisons and stable top-1 discretization.
-
-**Topic Match:** The core contribution changes the trainable attention geometry and improves training-context perplexity; length extrapolation provides additional validation of that mechanism.
-
-**Relevance:** 9
-**Novelty:** 7
-
----
-
-### 4. [Low-Rank Friction for Memory-Efficient Transformer Pretraining](https://arxiv.org/abs/2609.30342) <a id="paper-2609-30342"></a>
-
-**ArXiv ID:** 2609.30342
-
-**Primary Topic:** Architecture and Training Dynamics
-
-**Also Matches:** Efficiency, Compression, and Large-Scale Training
-
-**Authors:** Rajit Rajpal, Benedict Leimkuhler
-
-**Abstract:** iKFAD is a recently proposed optimiser that replaces adaptive learning rates with adaptive friction in the momentum dynamics, yet performs as well as Adam. Its limitation is that the full friction tensor $\xi\in\mathbb{R}^{m\times n}$ carries the same $\mathcal{O}(mn)$ memory overhead per layer as Adam's second-moment buffer. Here we replace iKFAD's friction tensor $\xi$ with a rank-1 outer-product factorisation built from row and column momentum statistics, resulting in Rank-1 iKFAD (R-iKFAD). This reduces the friction memory footprint from $\mathcal{O}(mn)$ to $\mathcal{O}(m+n)$ per layer, which approximately halves iKFAD's total optimiser state. Despite this reduction, R-iKFAD maintains parity in performance with iKFAD: experiments on GPT2-Nano, TinyViT, DistilBERT and GPT2-S confirm that it matches or exceeds iKFAD while nearly halving the memory footprint and remaining comparably robust to hyperparameters. We analyse the continuous-time dynamics in two damping regimes. For linear damping ($\gamma>0$) we prove exponential convergence under strong convexity. For $\gamma=0$, the preferred option in our experiments, the friction is generated entirely from past momentum and switches off as the momentum vanishes, so geometric convergence cannot be shown. We nonetheless prove convergence to the minimiser, together with matching upper and lower bounds on the energy: of order $t^{-1}$ when the regularisation scale $\epsilon_{\mathrm{stab}}$ is zero, and of order $t^{-1/2}$ when it is positive. To our knowledge this is the first convergence rate for a rank-1 factored optimiser in continuous time, and the first such result that does not require positive damping.
-
-**Comment:** Factorizes an optimizer's adaptive friction into row and column statistics, reducing state memory while testing pretraining performance against the unfactored optimizer.
-
-**Topic Match:** The primary contribution changes optimizer parameterization and dynamics; its reduction in optimizer-state memory also matches training efficiency.
-
-**Relevance:** 9
-**Novelty:** 6
-
----
-
-### 5. [FTB Graph: Determining and Validating First-token Broadcasters and Language-Identity Head Circuits in Multilingual Language Models](https://arxiv.org/abs/2609.30954) <a id="paper-2609-30954"></a>
-
-**ArXiv ID:** 2609.30954
-
-**Primary Topic:** Architecture and Training Dynamics
-
-**Authors:** Arjun Pillai, Christian Hoang, Anjelo Laroza
-
-**Abstract:** Large language models operating in multilingual contexts must resolve target response languages early in generation, yet the causal circuitry governing first-token language identity decisions remains poorly mapped. We present an end-to-end structural circuit analysis across six model architectures spanning four families: GPT-2, BLOOM-560M, Pythia-1B/2.8B, and Qwen2.5-1.5B Base/Instruct. Using Edge Attribution Patching (EAP) with FP16 active clamping, followed by exact activation patching verification with a 2,000-candidate-edge search ceiling, we extract directed acyclic graphs driving first-token language broadcasting. Across the standalone models, we observe deep or mid-to-deep broadcasting hubs, though the evidence is strongest for Pythia-2.8B and BLOOM-560M because GPT-2 and Pythia-1B leave few out-of-graph heads for comparison, while both Qwen2.5-1.5B variants invert the necessity check. Scaling from Pythia-1B to 2.8B expands node participation while maintaining a similar verified edge budget, producing sparser topology. The Qwen2.5-1.5B base and instruct circuits retain 84.7% Jaccard similarity, including the Layer 27 hub, indicating that first-token routing is largely established during pretraining and preserved by instruction tuning. Finally, EAP scores correlate weakly with exact patching deltas across most models, showing that linear gradient approximations can diverge from causal interventions in FP16 and motivating exact-patching verification for reliable circuit discovery.
-
-**Comment:** Tests first-token language-selection circuits with exact activation patching and model-specific necessity checks.
-
-**Topic Match:** Analyzes what attention-head circuits compute through causal interventions; failed necessity checks limit the cross-model conclusion.
-
-**Relevance:** 8
-**Novelty:** 7
-
----
-
-### 6. [Convergence guarantees for Muon: New parameter regimes and generalizations](https://arxiv.org/abs/2609.30546) <a id="paper-2609-30546"></a>
-
-**ArXiv ID:** 2609.30546
-
-**Primary Topic:** Architecture and Training Dynamics
-
-**Authors:** Arthur C. B. de Oliveira, Dhruv D. Jatkar, Guilherme S. Vicinansa, Eduardo D. Sontag
-
-**Abstract:** In this paper, we establish the first asymptotic convergence guarantees for the Muon algorithm through a more accurate proxy for the Newton-Schultz iteration than the typical matrix sign function. We prove that, for appropriate choices of hyperparameters, the iterates satisfy $\lim_{k\to\infty}\|\nabla f(x_k)\|=0$, and, under a global Polyak-\L{}ojasiewicz condition, that the sequence of function values converges linearly. The key insight is that the regularization, implicit in Muon's Newton-Schulz implementation, induces a bounded preconditioner, exposing Muon as a \emph{preconditioned Polyak heavy-ball} method and enabling a classical Lyapunov analysis. This observation naturally motivates applying the same preconditioning structure to the Nesterov gradient evaluation. We formalize this idea by introducing \emph{Muesterov}, a Nesterov-based variant of Muon, and prove that it enjoys the same convergence guarantees, extending the theoretical framework beyond the heavy-ball setting. Numerical experiments on a scalar cross-entropy problem corroborate the theory and illuminate the joint role of the learning rate and the Newton-Schulz regularizer in controlling convergence. Preliminary numerical simulations training the nanoGPT dataset provide intuition regarding the relevance of the observations in this paper to practical applications.
-
-**Comment:** Explains Muon's Newton-Schulz regularization as a bounded preconditioner and derives convergence regimes.
-
-**Topic Match:** Directly analyzes an optimizer's implemented mechanism and motivates a Nesterov variant; practical language-model training evidence remains preliminary.
-
-**Relevance:** 8
-**Novelty:** 7
-
----
-
-### 7. [Decodable In-Context State and Model Output Across Training](https://arxiv.org/abs/2609.31401) <a id="paper-2609-31401"></a>
-
-**ArXiv ID:** 2609.31401
-
-**Primary Topic:** Architecture and Training Dynamics
-
-**Authors:** Manas Venkata Sai Ravulapalli, Samrath Singh Chadha
-
-**Abstract:** Prior work established that a probe can decode an in-context binding on model errors and that probe-guided steering can repair some of them. We follow probe accuracy, model output, and steering response across public pretraining and post-training checkpoints. Probe accuracy rises during Pythia pretraining, while probe-guided steering moves from negligible all-trial benefit to a larger benefit at two model sizes. Saved scores distinguish probe-correct errors with low and above-uniform model probability for the correct candidate. Oracle-target steering already repairs many early errors, but saved aggregates cannot separate target quality from intervention sensitivity. A held-out comparison of decoders trained on the final state or candidate logits finds no detected final-state advantage on late-checkpoint model errors. An information-theoretic counterexample explains why decodability on errors alone cannot establish discarded output information. The connection to downstream omissions remains open.
-
-**Comment:** Tracks changes in decodable state and steering efficacy across pretraining, comparing final-state decoders with candidate-logit decoders.
-
-**Topic Match:** Checkpoint comparisons connect representation development to output behavior, although the causal source of changing steering efficacy remains unresolved.
+**Topic Match:** Nearest slot; a benchmark-validity audit of benchmarks that labs cite in model releases.
 
 **Relevance:** 7
 **Novelty:** 6
 
 ---
 
-### 8. [Auditing and Repairing LLM-as-Judge Failures in a Production Text-to-SQL Pipeline](https://arxiv.org/abs/2609.30290) <a id="paper-2609-30290"></a>
+### 2. [How Faithful Is Environment Generation? Shared Drift in LLM-Built Benchmarks](https://arxiv.org/abs/2612.49496) <a id="paper-2612-49496"></a>
 
-**ArXiv ID:** 2609.30290
+**ArXiv ID:** 2612.49496
 
-**Primary Topic:** Architecture and Training Dynamics
+**Primary Topic:** Frontier Model Releases and Technical Reports
 
-**Authors:** Haowei Liu, Hsin-Tai Wu, Yi Fang
+**Authors:** Sixue Xing, Haoyu He, Haibo Tong, Yipin Guo, Ching-Hao Chiu, Kerui Wu, Qi R. Wang, Yiyu Shi
 
-**Abstract:** Production text-to-SQL pipelines often end with an LLM-as-judge whose agreement with human annotators has never actually been measured. When we checked ours, the deployed gpt-4o-mini judge agreed with two-author gold at only Cohen's kappa = 0.04 on a disagreement-enriched set and 0.42 on a uniform-random spot-check, over-flagging 77.1% of the human-FAITHFUL cases in the enriched set. Most of its over-flags trace back to a single mechanism we call GRADE-HALLUCINATION. A self-hosted Qwen3.6-27B replacement (kappa = 0.72) lands in the same range as Claude Opus 4.7 (kappa = 0.71); the head-to-head is underpowered at n = 96, but for the deployment decision that hardly matters, since Qwen costs roughly 1/300 as much per call. Ensembling does not help for free. Pairing the weak judge with a stronger one degrades agreement, whereas three strong judges under unanimity routing reach kappa = 0.79 at 89.7% auto-coverage. Applied out-of-domain, the same audit recipe flags 25.5% of BIRD-financial's expert-authored gold SQLs as candidate gold-SQL issues under our annotation protocol. Code and pre-registration are at https://github.com/JamesL404/synca-audit.
+**Abstract:** LLM agents are evaluated and trained in environments that turn their attempts into verdicts, and building these environments is increasingly shared with agents. A generated environment may run without error yet reward behavior that its authors never intended, and this is rarely checked. We ask how faithful environment generation is. We take the maintained version of each benchmark as the reference and call any difference from its verdicts drift, which lets us measure fidelity without human labels. Eight models from six vendors build 14 environments of six kinds, from tool-use apps to hardware design and formal mathematics, and their builds judge 13,409 held-out answers. Builders drift together: the eight count as about one and a half independent ones, so no majority vote beats the best builder alone. Used once, a generated environment rarely has a significant effect on how solvers score, but when solvers refine against its verdicts, some builds lead them away from the reference while reporting success. Information from the reference lowers drift, and which kind helps depends on what is built: a verifier gains most, on average, from being told how to judge, and a whole environment also gains from seeing how the tools behave. A generated environment's own verdicts and other builders' votes thus miss drift that the reference reveals.
 
-**Comment:** Audits deployed-judge agreement against human annotations, exposing systematic over-flagging and near-chance agreement on the enriched sample.
+**Comment:** Benchmark validity: LLM-built environments drift from reference verdicts in correlated ways, with eight builders counting as about 1.5 independent ones, so majority voting does not beat the best builder.
 
-**Topic Match:** Retained under the explicit judge-reliability audit exception. The registry lacks an audit category, so architecture_training is the nearest available label.
+**Topic Match:** Nearest slot; a fidelity audit of machine-generated evaluators.
 
-**Relevance:** 8
+**Relevance:** 6
 **Novelty:** 6
 
 ---
 
-### 9. [When Is a Multi-Agent Code Judge Actually Grounded? Two Label-Free Measurements, and a Judge That Declines to Guess](https://arxiv.org/abs/2609.30328) <a id="paper-2609-30328"></a>
+## Architecture and Training Dynamics (5) <a id="topic-architecture-training"></a>
 
-**ArXiv ID:** 2609.30328
+### 1. [BPEByte: Reusing BPE Vocabulary Priors for Robust Patching in Hierarchical Byte-Level Language Models](https://arxiv.org/abs/2612.49633) <a id="paper-2612-49633"></a>
+
+**ArXiv ID:** 2612.49633
 
 **Primary Topic:** Architecture and Training Dynamics
 
-**Authors:** Salma Roshdy Aly, Hussein Assaf, Ziad Kobti
+**Authors:** Hyunwoong Bae, Jihwan Kwak, Taesup Moon
 
-**Abstract:** When one language model judges whether another's code is correct, it does not report the absence of evidence. It returns a confident verdict with reasoning attached, indistinguishable from a verdict it had grounds for. Multi-agent verification, which decomposes a judgment into checkable claims and verifies each against evidence, is a promising response and works well when the evidence is a set of retrieved documents.   We argue such methods require two things of their evidence: it must be independent of the answer under review, and it must differ between the two candidates being compared. The second condition holds automatically with retrieved documents and stops holding in code judging.   Running MARCH, a published framework unmodified over 80 condition-by-cell measurements on two code judging benchmarks, we find it declares both solutions equally good on 78 to 95% of comparisons, reaching 4.4% accuracy where the same model asked directly reaches 43.7%. Neither easier problems nor a larger judge changes this. Two measurements taken from the pipeline's own logs explain it without needing labels.   Gating on one of them, the pipeline declines the comparisons it cannot make and raises its accuracy from 20.7 to 36.9% while still answering half of all comparisons. The contribution is not a more accurate judge, but a label-free way to tell when a judge has no basis for its answer.
+**Abstract:** Modern language models use Byte Pair Encoding (BPE) tokens as both input and prediction units, which makes their behavior depend on tokenizer-specific segmentation and causes sensitivity to prompt boundaries and character-level perturbations. Hierarchical byte-level models avoid this issue by operating on raw bytes while grouping them into patches for global processing. However, they typically place patch boundaries either from learned parser based on hidden states or heuristic rules based on whitespace. The former requires a neural forward pass to determine boundaries, whereas the latter is brittle under perturbation and undefined without word delimiters. As an alternative, we introduce BPEByte, a byte-level language model that repurposes a pretrained BPE vocabulary solely as a statistical prior for patch boundaries. Its parser, OnlineBPE, walks a byte trie built from this vocabulary and commits boundaries causally with O(1) CPU work per byte. At the 1B-parameter scale, BPEByte exhibits the smallest degradation under diverse byte-level perturbations among its matched counterparts while matching a subword Transformer on standard downstream and retrieval benchmarks. It also applies to Chinese and genomic sequences without handcrafted segmentation rules.
 
-**Comment:** Audits LLM-as-judge reliability by measuring whether a code-verification pipeline has evidence that distinguishes candidates.
+**Comment:** Byte-level stack that keeps BPE only as a patch-boundary prior, removing BPE tokens as input and prediction units, shown at 1B parameters.
 
-**Topic Match:** Qualifies through the explicit judge-reliability audit exception; architecture_training is a required fallback because the registry has no audit topic.
+**Topic Match:** A byte-level hierarchical model with a new causal patching mechanism.
 
-**Relevance:** 8
+**Relevance:** 9
 **Novelty:** 7
 
 ---
 
-### 10. [DIAL: Position-Debiased LLM Judges with Adaptive Human Preference Calibration](https://arxiv.org/abs/2609.31215) <a id="paper-2609-31215"></a>
+### 2. [$\mu$AP: Feature Learning with Standard Attention in the Infinite-Width Limit](https://arxiv.org/abs/2612.50218) <a id="paper-2612-50218"></a>
 
-**ArXiv ID:** 2609.31215
+**ArXiv ID:** 2612.50218
 
 **Primary Topic:** Architecture and Training Dynamics
 
-**Authors:** Zesheng Cai, Yingqi Fan, Sichang Chen, Jin-Hong Du
+**Authors:** Tansheng Zhu, Jian Li
 
-**Abstract:** Large language models (LLMs) as a judge enable scalable evaluation, but their judgments can be sensitive to response order and, even after removing such position effects, can still diverge systematically from human preferences.We introduce DIAL, a unified framework that combines abundant LLM comparisons with limited human comparisons to separate judge-specific position effects, learn shared structure in position-debiased LLM preferences, and adaptively calibrate that structure toward the human preference target. Theoretically, we study three aspects of DIAL: (i) identification of latent LLM preferences, position effects, and human calibration; (ii) adaptive estimation that balances LLM anchoring against limited human evidence; and (iii) fixed-weight uncertainty quantification for the calibrated human preference. Empirically, we evaluate position debiasing and human alignment separately in controlled simulations and on three human-preference benchmarks, showing that DIAL remains robust to unbalanced response order, achieves strong human-aligned rankings with limited labels, and adapts toward human evidence when LLM information is imperfect. Our real-data study collects over 410K judgments from 21 LLM judges in both display orders, providing a resource for future studies of LLM-judge bias, heterogeneity, and human alignment.
+**Abstract:** The maximal update parametrization ($\mu$P) enables hyperparameter transfer from smaller to wider neural networks (Yang & Hu, 2021; Yang et al., 2021). It scales initial weights and learning rates with width to control signal propagation both at initialization and during training. In Transformers, however, the original $\mu$P formulation uses the attention multiplier $1/n$---i.e., $q^{\mathsf{T}}k/n$, where $n$ is the head dimension---rather than the standard multiplier $1/\sqrt{n}$ (Vaswani et al., 2017) to keep attention logits bounded. For single-layer attention trained by SGD, we show that the criteria used to derive $\mu$P uniquely select $1/n$, whereas under the same stability criterion, $1/\sqrt{n}$ scaling forces changes in the input representation to vanish as $n$ grows. To extend $\mu$P beyond $1/n$ scaling, we propose the generalized Maximal Feature Learning Principle (generalized $\mu$-Principle), which relaxes the requirements on query and key scales and on the contributions of weight updates to attention logits. The resulting $\mu$-attention parametrization ($\mu$AP) covers all multipliers $n^{-\gamma}$ with $0\le\gamma\le1$ and recovers $\mu$P at $\gamma=1$. At $\gamma=1/2$, $\mu$AP enables maximal feature learning as in $\mu$P by reducing the scale of queries and keys. The generalized $\mu$-Principle also recovers $\mu$P for deep MLPs and gives sufficient scaling conditions for deep Transformers. We conduct extensive synthetic experiments to support these theoretical findings.
 
-**Comment:** Separates LLM-judge position bias from disagreement with human preferences using paired-order judgments.
+**Comment:** Parameterisation for hyperparameter transfer: decouples maximal feature learning from muP's 1/n attention multiplier, allowing 1/sqrt(n) with smaller query and key scales.
 
-**Topic Match:** Qualifies under the explicit LLM-judge reliability exception; architecture_training is a required registry fallback because evaluation validity has no topic ID.
+**Topic Match:** Infinite-width theory of attention scaling and training dynamics.
 
-**Relevance:** 8
+**Relevance:** 9
 **Novelty:** 7
 
 ---
 
-### 11. [CARGO: Context-Aware Retrieval-Gated Evaluation of Agentic AI in Production](https://arxiv.org/abs/2609.30471) <a id="paper-2609-30471"></a>
+### 3. [Hidden Tokenization Tax in Masked Diffusion Language Models](https://arxiv.org/abs/2612.50054) <a id="paper-2612-50054"></a>
 
-**ArXiv ID:** 2609.30471
+**ArXiv ID:** 2612.50054
 
 **Primary Topic:** Architecture and Training Dynamics
 
-**Authors:** Mukul Chhabra, Shail Patel, Luigi Medrano
+**Authors:** Ekaterina Alimaskina, Vsevolod Piskunov, Gleb Molodtsov, Aleksandr Beznosikov
 
-**Abstract:** Reference-based LLM-as-a-judge evaluation assumes the reference answer is the target. In deployed agentic systems that operate over dynamic entities (support cases, assets, accounts), the closest available reference typically applies the correct procedure to a different entity, so a literal judge penalizes different identifiers, dates, and statuses as errors or hallucinations. We name this failure mode reference-instance divergence (RID). We propose CARGO, a framework that (i) treats retrieved references as procedural exemplars and grounds factual judgments in the live instance's observed context, (ii) assigns each claim a three-way status (supported, contradicted, unverifiable) and penalizes only contradictions, and (iii) gates evaluation by retrieval confidence, casting production evaluation as selective prediction. We introduce CARGO-Bench, a perturbation-based diagnostic suite with ground truth by construction that separates leniency from discrimination. On CARGO-Bench (246 items, two judge models, 7,872 judgments), the standard reference-based judge penalizes 100% of correct entity-transplanted answers and is uninformative (discrimination index DI ~ 0); supplying the live facts without reframing changes nothing. CARGO eliminates these false penalties (0/50) while retaining near-complete contradiction recall (50/50 and 49/50), raising DI to 0.58 [0.48, 0.68]; a rubric-swap control attributes most of the effect to context-grounded dimension definitions. CARGO also exposes a limitation of its own design: the leniency that protects entity values suppresses detection of procedural corruptions (20% recall). A post-hoc fix does not close the gap, and an LLM-as-annotator study with written guidelines and adjudication shows the same blind spot. We release a preregistered protocol for extending the evaluation to expert agreement, risk-coverage, and cost on production traffic.
+**Abstract:** Masked diffusion language models generate text by revealing masked tokens, often several at once. Tokens revealed together can strongly depend on one another, especially when they belong to the same word. We study how tokenization shapes these dependencies and identify words as dependency groups. Revealing one token reduces the prediction loss of its partner more for within-word pairs than for cross-word pairs matched on confidence, exact token distance, and decoding state. During training, independent masking often leaves words partially visible, and models learn to use these fragments. In contrast, during inference, confidence-ordered oracle reconstruction tends to leave words either fully visible or fully masked. Finer tokenization widens this mismatch and increases the loss gap between parallel and sequential reconstruction. Missed within-word conditioning is the largest component of this gap. Motivated by this, we test a simple rule that discourages revealing multiple pieces of the same predicted word in a single decoding step. In text infilling, it improves exact multi-piece word recovery and reduces external-LM conditional perplexity over confidence-based selection and matched shuffled groups. Thus, we motivate co-designing tokenization, masking, and decoding order, especially for multilingual models.
 
-**Comment:** Uses entity-swap and rubric-swap controls to expose invalid judge penalties caused by mismatched reference instances.
+**Comment:** Discrete-diffusion LMs: matched-pair analysis shows how tokenization creates a mismatch between training-time masking and inference-time decoding order.
 
-**Topic Match:** The controlled judge-failure audit fits the explicit reliability exception, despite the accompanying benchmark proposal. architecture_training is the nearest available registry label.
+**Topic Match:** Concerns masked diffusion generation and its interaction with the tokenizer.
 
 **Relevance:** 7
 **Novelty:** 6
 
 ---
 
-## Efficiency, Compression, and Large-Scale Training (1) <a id="topic-efficiency-scaling"></a>
+### 4. [Splice: Vision-Language Models Share Perception, Not Reasoning](https://arxiv.org/abs/2612.50862) <a id="paper-2612-50862"></a>
 
-### 1. [Accounting for Bias Enables Sustainable LLM Evaluation](https://arxiv.org/abs/2609.31184) <a id="paper-2609-31184"></a>
+**ArXiv ID:** 2612.50862
 
-**ArXiv ID:** 2609.31184
+**Primary Topic:** Architecture and Training Dynamics
 
-**Primary Topic:** Efficiency, Compression, and Large-Scale Training
+**Authors:** Qiang Zhou, Heng Zhang, Jingtong Hu
 
-**Authors:** Harshita Katoch, David Antony Selby, Gerrit Gro{\ss}mann, Sebastian Vollmer
+**Abstract:** Independently trained vision-language models (VLMs) come to represent the world alike, but similarity does not say whether one model can continue a computation that another has begun. We test this on video question answering with closed-form linear maps alone: a source VLM watches the video, and a frozen target from another family answers without seeing a pixel. A target accepts the source's hidden state anywhere in the first third of its depth, but the third that follows, where it relates the frames to one another, it has to compute for itself. Splice therefore stops the source after a third of its layers, maps one hidden state into the target, and lets the target run the rest. With Splice and sources from four families, an 8B target keeps 79-97% of the gain it gets from watching the video itself on VSI-Bench and RoboMME; prior closed-form transfer of its key-value cache, layer by layer, keeps 34-72%. One 2B source serves four targets from three families, up to 32B, and three answer as well as when they watch the video themselves. The target sets where the models meet and the source sets how much is kept; neither similarity nor predictability marks the boundary. With the source's state, the target even answers questions that the source itself gets wrong. VLMs thus share what they perceive, up to a linear map, but not the computation that follows: a small model can watch once, and larger models from other families can think.
 
-**Abstract:** LLM-as-a-judge has become the de facto standard for scalable, subjective evaluation, yet current leaderboards compensate for systematic measurement bias by running ever more comparisons, an approach that is both statistically unsound and computationally wasteful. The root cause is an incomplete measurement model, treating LLM judges as neutral, interchangeable instruments ignores documented biases like position bias, verbosity bias, judge severity, and self-enhancement, that no volume of additional data can eliminate. We propose a unified latent variable framework that jointly models pairwise and ordinal data while explicitly correcting for these confounders, recovering reliable rankings from substantially fewer comparisons. Because fitting this model costs negligible compute relative to a single round of LLM inference, bias correction is not only more statistically rigorous but also a more sustainable approach to trustworthy evaluation.
+**Comment:** Organisation of trained computation: independently trained VLMs can be linearly spliced within the first third of depth but not where frames are related, and similarity does not mark that boundary.
 
-**Comment:** Corrects position, verbosity and judge-specific biases in LLM-as-judge rankings.
+**Topic Match:** A splicing test of which layer bands are shared across model families, shown on video question answering.
 
-**Topic Match:** Kept through the explicit judge-reliability exception. Comparison efficiency supplies the closest required registry label; the abstract names no empirical validation setting.
+**Relevance:** 6
+**Novelty:** 7
 
-**Relevance:** 8
+---
+
+### 5. [Routing by Block Summaries Can Miss High-Scoring Keys in Compressed Sparse Attention](https://arxiv.org/abs/2612.50036) <a id="paper-2612-50036"></a>
+
+**ArXiv ID:** 2612.50036
+
+**Primary Topic:** Architecture and Training Dynamics
+
+**Authors:** Jin Kang, Lin Tian
+
+**Abstract:** A compressed block can rank below a router's cutoff even when it contains a key that the query needs. We isolate this effect by varying the grid used to build stored summaries independently of the grid used to select raw tokens. At a fixed summary-grid origin, changing the routing grid changes final-word predictions on 24.46% of natural documents on average. We then test Axis16, which scores retained keys on 16 query-selected coordinates and reranks 32 candidates for 16 attention links. Across three fixed Qwen3-0.6B checkpoints and 512 retrieval examples at 8K context, worst-phase accuracy reaches 98.57%, compared with 95.51% for the original block router and 93.62% for a control that admits every closed block overlapping the 48 nonlocal raw positions. The gain after boundary repair is 4.95 percentage points. With the same weights, stored history and final link budget, how the router discovers candidates determines which retained evidence the model can use.
+
+**Comment:** Attention mechanism analysis: separates the summary grid from the raw-selection grid to expose routing misses in compressed sparse attention.
+
+**Topic Match:** Diagnoses and modifies candidate routing inside a sparse attention variant.
+
+**Relevance:** 7
 **Novelty:** 6
 
 ---
